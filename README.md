@@ -1,7 +1,7 @@
 # DAPS supplementary material
 
 Code, frozen pre-registration, run records and analysis outputs for the paper *Per-Node Verification and Fair
-Settlement of Partitioned Diffusion Workflows on Untrusted Idle GPUs* by Anjas Risky Maradita and Pujianto
+Settlement of Partitioned Diffusion Workflows on Untrusted Decentralized GPUs* by Anjas Risky Maradita and Pujianto
 Yugopuspito (Graduate Informatics Program, Universitas Pelita Harapan). The manuscript is not part of this repository.
 
 Every number in the paper's results comes from a JSON file in `daps/experiments/analysis/`. Each of those files names
@@ -81,4 +81,4 @@ Code (`daps/daps/`, `daps/comfyui_daps/`, `daps/tools/`, `daps/tests/`, `daps/pr
 
 ## Citation
 
-Please cite the paper and this archive: Maradita, A. R., & Yugopuspito, P. (2026). *Supplementary material for "Per-Node Verification and Fair Settlement of Partitioned Diffusion Workflows on Untrusted Idle GPUs"* (v1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24768233
+Please cite the paper and this archive: Maradita, A. R., & Yugopuspito, P. (2026). *Supplementary material for "Per-Node Verification and Fair Settlement of Partitioned Diffusion Workflows on Untrusted Decentralized GPUs"* (v1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24768233
