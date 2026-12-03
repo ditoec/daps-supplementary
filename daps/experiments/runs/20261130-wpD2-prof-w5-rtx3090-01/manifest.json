@@ -1,0 +1,51 @@
+{
+ "run_id": "20261130-wpD2-prof-w5-rtx3090-01",
+ "wp": "wpD2",
+ "purpose": "per-node profile of W5 on rtx3090 at 23.0 GB (runbook 3.3)",
+ "git_commit": "e23bfbceb29f3f920f360230c4bc09a4ca1daf2e",
+ "git_dirty": false,
+ "trajver_version": "0.1.0",
+ "comfyui_commit": "8b25bbc371b73e876996cf14c917d075d78de2ee",
+ "cli_flags": [],
+ "node": {
+  "hostname": "26cadacbb47b",
+  "os": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+  "cpu_isa": "x86_64",
+  "cpu_model": "x86_64",
+  "python": "3.12.13",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu_name": "NVIDIA GeForce RTX 3090",
+  "compute_capability": [
+   8,
+   6
+  ],
+  "gpu_uuid": "ca346bcc-6a2b-8a41-3d09-a2371abda438",
+  "driver": "595.112.07"
+ },
+ "start_time": "2026-11-30T23:13:32.590534+00:00",
+ "cold": 2,
+ "warm": 4,
+ "daps_commit": "e23bfbceb29f3f920f360230c4bc09a4ca1daf2e",
+ "trajver_commit": "10a800730714b4ff6c9b6cdf6295ff0801939081",
+ "policy": "none",
+ "policy_params": {},
+ "workflow_id": "W5",
+ "workflow_sha256": "41fb943c85ab5b28a7d3dea621659d83eea00aa66fa0808419fe7c6eb5086913",
+ "profiles_sha256": null,
+ "links_sha256": null,
+ "link_profile": {},
+ "mem_cap_gb": {
+  "rtx3090": 23.0
+ },
+ "request_trace_sha256": null,
+ "arrival_rate": null,
+ "verification_config_sha256": null,
+ "checks_freeze_sha256": null,
+ "availability_trace_sha256": null,
+ "reclaim_source": "none",
+ "power_sampling_ms": 100,
+ "power_log_sha256": "87e3b1a86599b25d5b8b62a8fa7b37bc61b3db45fa2bc49764e5ca8fe5eb82da",
+ "evidence_level": "testbed",
+ "end_time": "2026-11-30T23:15:22.991856+00:00"
+}

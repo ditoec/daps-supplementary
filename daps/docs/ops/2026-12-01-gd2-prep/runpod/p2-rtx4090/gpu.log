@@ -1,0 +1,20 @@
+2026-12-01T01:16:05Z [rtx4090] start; host 80870d9d47db
+2026-12-01T01:16:08Z [rtx4090] code e23bfbceb29f3f920f360230c4bc09a4ca1daf2e
+2026-12-01T01:17:38Z [rtx4090] env ok: 2.14.1+cu130 NVIDIA GeForce RTX 4090
+2026-12-01T02:16:18Z [rtx4090] models in 3520s: 11/11 ok
+2026-12-01T02:16:18Z [rtx4090] run 20261201-wpD2-hvwrap-inputs-w3-rtx4090-01
+2026-12-01T02:29:32Z [rtx4090] end 20261201-wpD2-hvwrap-inputs-w3-rtx4090-01 rc=0
+2026-12-01T02:34:32Z [rtx4090] inputs w3 uploaded
+2026-12-01T02:34:33Z [rtx4090] run 20261201-wpD2-hvwrap-run-w3-rtx4090-01
+2026-12-01T02:39:55Z [rtx4090] end 20261201-wpD2-hvwrap-run-w3-rtx4090-01 rc=0
+2026-12-01T02:46:05Z [rtx4090] reference w3 uploaded
+2026-12-01T02:46:12Z [rtx4090] run 20261201-wpD2-hvwrap-run-w2g-rtx4090-01
+2026-12-01T02:52:26Z [rtx4090] end 20261201-wpD2-hvwrap-run-w2g-rtx4090-01 rc=0
+2026-12-01T02:53:12Z [rtx4090] pair w2-spark4-vs-rtx4090 ok
+2026-12-01T02:53:12Z [rtx4090] disk after w2/spark: 109G free
+2026-12-01T02:53:47Z [rtx4090] run 20261201-wpD2-hvwrap-run-w4g-rtx4090-01
+2026-12-01T02:57:55Z [rtx4090] end 20261201-wpD2-hvwrap-run-w4g-rtx4090-01 rc=0
+2026-12-01T03:09:35Z [rtx4090] pair w4-spark4-vs-rtx4090 ok
+2026-12-01T03:09:35Z [rtx4090] disk after w4/spark: 108G free
+2026-12-01T03:09:35Z [rtx4090] finishing: DONE (pass 2)
+2026-12-01T03:09:38Z [rtx4090] put runs-meta.tar

@@ -1,0 +1,19 @@
+{
+ "cmd": [
+  "/opt/esj/venv-main/bin/python",
+  "/opt/esj/ComfyUI/main.py",
+  "--listen",
+  "127.0.0.1",
+  "--port",
+  "47102",
+  "--output-directory",
+  "/runs/20261130-wpD1-gpuit-spark4-01/raw/output_B",
+  "--extra-model-paths-config",
+  "/runs/20261130-wpD1-gpuit-spark4-01/extra_model_paths.yaml",
+  "--disable-auto-launch",
+  "--disable-metadata",
+  "--reserve-vram",
+  "105.625"
+ ],
+ "cap_gb": 16.0
+}

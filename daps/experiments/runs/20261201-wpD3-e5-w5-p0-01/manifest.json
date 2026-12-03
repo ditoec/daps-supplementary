@@ -1,0 +1,78 @@
+{
+ "run_id": "20261201-wpD3-e5-w5-p0-01",
+ "wp": "wpD3",
+ "purpose": "testbed cell e5-w5-p0: W5, policy P0, links fabric, 10 requests (closed loop)",
+ "git_commit": "a2013f08f303a9d8b2859e0af173cf14552ee7c5",
+ "git_dirty": false,
+ "trajver_version": "0.1.0",
+ "comfyui_commit": "8b25bbc371b73e876996cf14c917d075d78de2ee",
+ "cli_flags": [],
+ "node": {
+  "hostname": "spark1-esj",
+  "os": "Linux-7.0.0-1019-nvidia-aarch64-with-glibc2.39",
+  "cpu_isa": "aarch64",
+  "cpu_model": "aarch64",
+  "python": "3.12.13",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu_name": "NVIDIA GB10",
+  "compute_capability": [
+   12,
+   1
+  ],
+  "gpu_uuid": "504ba5a0-09da-8f4f-0a80-d7c4411d23af",
+  "driver": "580.178.04"
+ },
+ "start_time": "2026-12-01T15:49:30.601404+00:00",
+ "prompt_set": {
+  "file": "prompts_dev.txt",
+  "sha256": "01548d99259781bb0cae4ef02802f55afa2eb7e5c456cce80190da7b6ac8c646"
+ },
+ "seed": 11,
+ "freeze_sha256": null,
+ "cell": {
+  "name": "e5-w5-p0",
+  "workflow": "W5",
+  "policy": "P0",
+  "link_profile": "fabric",
+  "reps": 10
+ },
+ "grid": {
+  "file": "grid_e5.json",
+  "sha256": "36206847896c92540007d24324b787b0378bb196660144603703798bc0e32c29",
+  "shuffle_seed": 20261201
+ },
+ "daps_commit": "a2013f08f303a9d8b2859e0af173cf14552ee7c5",
+ "trajver_commit": "10a800730714b4ff6c9b6cdf6295ff0801939081",
+ "policy": "P0",
+ "policy_params": {},
+ "workflow_id": "W5",
+ "workflow_sha256": "c5eb4749d1f8137947bcd09a08ffb1fffd23af4999fa2c8768b83033ad813bd4",
+ "profiles_sha256": "167380dac5caa46dd762d9b6ade3fa26db3fa08d49f86795f1edfbe7e8742eac",
+ "links_sha256": "fe105d3df965516b0dce9e3cc4a81892529155c258533fd081f9dc01f9c5c224",
+ "link_profile": {
+  "spark1": "fabric",
+  "spark2": "fabric",
+  "rtx4090": "fabric",
+  "rtx3090": "fabric",
+  "rtx5090": "fabric"
+ },
+ "mem_cap_gb": {
+  "spark1": 32.0,
+  "spark2": 32.0,
+  "rtx4090": 32.0,
+  "rtx3090": 32.0,
+  "rtx5090": 32.0
+ },
+ "request_trace_sha256": "d3f1a5261b9bc66ecddf418e67b61b834523fcf838e3a0a0637634c34b7e1565",
+ "arrival_rate": 0.0,
+ "verification_config_sha256": "6312dc96d2f56c700fb93b4591efd7ea15549a13585131d71bdda9e54bf0d7af",
+ "checks_freeze_sha256": null,
+ "availability_trace_sha256": null,
+ "reclaim_source": "none",
+ "power_sampling_ms": null,
+ "power_log_sha256": null,
+ "evidence_level": "testbed",
+ "image_digest": "sha256:5a4781c0b6041dedc2ebf42c75c4ce91899b9e3c5aca968ada3a8e28e3814c7f",
+ "end_time": "2026-12-01T15:49:34.062208+00:00"
+}

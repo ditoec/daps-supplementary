@@ -1,0 +1,83 @@
+{
+ "run_id": "20261201-wpD3-d3-w5-c32-p4-01",
+ "policy": "P4",
+ "workflow": "W5",
+ "link_profile": "home100m40ms",
+ "evidence_level": "testbed",
+ "requests": [
+  {
+   "id": "j11-00000",
+   "workflow": "W5",
+   "status": "done",
+   "latency": 9.329011344350874,
+   "K": 4,
+   "est_makespan_s": 12.971322720404714,
+   "assign": {
+    "s0": "spark5",
+    "s1": "spark4",
+    "s2": "spark3",
+    "s3": "spark3"
+   }
+  },
+  {
+   "id": "j11-00001",
+   "workflow": "W5",
+   "status": "done",
+   "latency": 9.518864836078137,
+   "K": 4,
+   "est_makespan_s": 12.971322720404714,
+   "assign": {
+    "s0": "spark5",
+    "s1": "spark4",
+    "s2": "spark3",
+    "s3": "spark3"
+   }
+  },
+  {
+   "id": "j11-00002",
+   "workflow": "W5",
+   "status": "done",
+   "latency": 9.522589214146137,
+   "K": 4,
+   "est_makespan_s": 12.971322720404714,
+   "assign": {
+    "s0": "spark5",
+    "s1": "spark4",
+    "s2": "spark3",
+    "s3": "spark3"
+   }
+  },
+  {
+   "id": "j11-00003",
+   "workflow": "W5",
+   "status": "done",
+   "latency": 9.666355839930475,
+   "K": 4,
+   "est_makespan_s": 12.971322720404714,
+   "assign": {
+    "s0": "spark5",
+    "s1": "spark4",
+    "s2": "spark3",
+    "s3": "spark3"
+   }
+  },
+  {
+   "id": "j11-00004",
+   "workflow": "W5",
+   "status": "done",
+   "latency": 9.601957838051021,
+   "K": 4,
+   "est_makespan_s": 12.971322720404714,
+   "assign": {
+    "s0": "spark5",
+    "s1": "spark4",
+    "s2": "spark3",
+    "s3": "spark3"
+   }
+  }
+ ],
+ "n": 5,
+ "n_done": 5,
+ "latency_median_s": 9.522589214146137,
+ "closed_loop": true
+}

@@ -1,0 +1,45 @@
+{
+ "purpose": "wpD3 compressed testbed grid (freeze_wpD.json grids.wpD3_testbed), block: worker cap 32 GB; test split; order randomized within the block, seed 20261201",
+ "cells": [
+  {
+   "name": "d3-w5-c32-p0",
+   "workflow": "W5",
+   "policy": "P0",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 32,
+   "reps": 5
+  },
+  {
+   "name": "d3-w5-c32-p4",
+   "workflow": "W5",
+   "policy": "P4",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 32,
+   "reps": 5
+  },
+  {
+   "name": "d3-w5-c32-d",
+   "workflow": "W5",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 32,
+   "reps": 5
+  },
+  {
+   "name": "d3-w5-c32-d-res",
+   "workflow": "W5",
+   "policy": "D-res",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 32,
+   "reps": 5
+  },
+  {
+   "name": "d3-w5-c32-d-ver",
+   "workflow": "W5",
+   "policy": "D-ver",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 32,
+   "reps": 5
+  }
+ ]
+}

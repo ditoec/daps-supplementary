@@ -1,0 +1,8 @@
+{
+ "workflow_id": "W1",
+ "items": 80,
+ "errors": 0,
+ "role": "provider",
+ "split": true,
+ "freeze_sha256": "7014c5d1bff7227453c954c9cc562cbacf77c21a64bb8f24269470507de384b8"
+}

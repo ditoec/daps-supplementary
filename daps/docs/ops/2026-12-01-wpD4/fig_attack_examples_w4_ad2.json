@@ -1,0 +1,29 @@
+{
+ "job": "W4-p000",
+ "subjob": "u26",
+ "ref": "20261201-wpD4-atk-ref-w4b-spark2-01",
+ "crop": 1024,
+ "panels": [
+  {
+   "panel": "verifier re-execution",
+   "shape": [
+    1,
+    8192,
+    8192,
+    3
+   ]
+  },
+  {
+   "panel": "AD2 Lanczos for ESRGAN",
+   "shape": [
+    1,
+    8192,
+    8192,
+    3
+   ],
+   "verdict": "fail",
+   "metric": "psnr",
+   "score": 25.679097980146235
+  }
+ ]
+}

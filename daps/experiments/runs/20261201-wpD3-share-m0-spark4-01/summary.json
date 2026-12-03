@@ -1,0 +1,15 @@
+{
+ "mode": "M0",
+ "label": "M0x1",
+ "slots": 1,
+ "n_jobs": 5,
+ "n_ok": 5,
+ "n_failed": 0,
+ "images_per_job": 1,
+ "wall_s": 68.30263185501099,
+ "throughput_per_s": 0.07320362135698842,
+ "latency_p50_s": 12.375195503234863,
+ "latency_p95_s": 18.79543685913086,
+ "jobs": "jobs.jsonl",
+ "note": "throughput = images finished / wall span of all jobs; latency per job (submit to finish); a timing result only if run in a quiet window"
+}

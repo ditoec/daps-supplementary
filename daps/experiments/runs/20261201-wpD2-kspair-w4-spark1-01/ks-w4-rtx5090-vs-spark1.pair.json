@@ -1,0 +1,28 @@
+{
+ "a": "20261201-wpD2-ks-w4-rtx5090-01",
+ "b": "20261201-wpD2-ks-w4-spark1-01",
+ "rows": [
+  {
+   "node_type": "KSampler",
+   "device_a": "rtx5090",
+   "device_b": "spark1",
+   "n": 10,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs": {
+    "min": 0.5859901905059814,
+    "median": 1.4292068481445312,
+    "max": 7.4341747760772705,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 0.0027735036317291222,
+    "median": 0.0035989314504498923,
+    "max": 0.005144201127096099,
+    "n_inf": 0
+   },
+   "psnr": null,
+   "ssim": null,
+   "cosine": null
+  }
+ ]
+}

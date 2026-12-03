@@ -1,0 +1,170 @@
+{
+ "run_id": "20261201-wpD3-d3-rc-mid-sampler-w4-c32-d-01",
+ "policy": "D",
+ "workflow": "W4",
+ "link_profile": "home100m40ms",
+ "evidence_level": "testbed",
+ "requests": [
+  {
+   "id": "j11-00000",
+   "workflow": "W4",
+   "status": "done",
+   "latency": 108.26863671513274,
+   "K": 5,
+   "est_makespan_s": 90.9687087610364,
+   "assign": {
+    "s0": "spark3",
+    "s1": "spark6",
+    "s2": "spark4",
+    "s3": "spark5",
+    "s4": "spark3"
+   },
+   "reclaim": {
+    "subjob": "s4",
+    "provider": "spark4",
+    "offset_s": 8.563749999999999,
+    "subjob_nodes": [
+     "21",
+     "3",
+     "22",
+     "23",
+     "8",
+     "26",
+     "9"
+    ],
+    "time_to_yield_s": 0.003563986625522375,
+    "fired": true
+   }
+  },
+  {
+   "id": "j11-00001",
+   "workflow": "W4",
+   "status": "done",
+   "latency": 103.49773852620274,
+   "K": 5,
+   "est_makespan_s": 90.9687087610364,
+   "assign": {
+    "s0": "spark3",
+    "s1": "spark6",
+    "s2": "spark4",
+    "s3": "spark5",
+    "s4": "spark3"
+   },
+   "reclaim": {
+    "subjob": "s4",
+    "provider": "spark4",
+    "offset_s": 8.563749999999999,
+    "subjob_nodes": [
+     "21",
+     "3",
+     "22",
+     "23",
+     "8",
+     "26",
+     "9"
+    ],
+    "time_to_yield_s": 0.0027678897604346275,
+    "fired": true
+   }
+  },
+  {
+   "id": "j11-00002",
+   "workflow": "W4",
+   "status": "done",
+   "latency": 103.08211429230869,
+   "K": 5,
+   "est_makespan_s": 90.9687087610364,
+   "assign": {
+    "s0": "spark3",
+    "s1": "spark6",
+    "s2": "spark4",
+    "s3": "spark5",
+    "s4": "spark3"
+   },
+   "reclaim": {
+    "subjob": "s4",
+    "provider": "spark4",
+    "offset_s": 8.563749999999999,
+    "subjob_nodes": [
+     "21",
+     "3",
+     "22",
+     "23",
+     "8",
+     "26",
+     "9"
+    ],
+    "time_to_yield_s": 0.003274402115494013,
+    "fired": true
+   }
+  },
+  {
+   "id": "j11-00003",
+   "workflow": "W4",
+   "status": "done",
+   "latency": 103.77845428977162,
+   "K": 5,
+   "est_makespan_s": 90.9687087610364,
+   "assign": {
+    "s0": "spark3",
+    "s1": "spark6",
+    "s2": "spark4",
+    "s3": "spark5",
+    "s4": "spark3"
+   },
+   "reclaim": {
+    "subjob": "s4",
+    "provider": "spark4",
+    "offset_s": 8.563749999999999,
+    "subjob_nodes": [
+     "21",
+     "3",
+     "22",
+     "23",
+     "8",
+     "26",
+     "9"
+    ],
+    "time_to_yield_s": 0.0036162580363452435,
+    "fired": true
+   }
+  },
+  {
+   "id": "j11-00004",
+   "workflow": "W4",
+   "status": "done",
+   "latency": 102.41372264921665,
+   "K": 5,
+   "est_makespan_s": 90.9687087610364,
+   "assign": {
+    "s0": "spark3",
+    "s1": "spark6",
+    "s2": "spark4",
+    "s3": "spark5",
+    "s4": "spark3"
+   },
+   "reclaim": {
+    "subjob": "s4",
+    "provider": "spark4",
+    "offset_s": 8.563749999999999,
+    "subjob_nodes": [
+     "21",
+     "3",
+     "22",
+     "23",
+     "8",
+     "26",
+     "9"
+    ],
+    "time_to_yield_s": 0.003613698296248913,
+    "fired": true
+   }
+  }
+ ],
+ "n": 5,
+ "n_done": 5,
+ "latency_median_s": 103.49773852620274,
+ "closed_loop": true,
+ "reclaim_point": "mid-sampler",
+ "mem_cap_gb": 32.0
+}

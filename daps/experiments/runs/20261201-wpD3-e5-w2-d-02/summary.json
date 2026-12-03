@@ -1,0 +1,185 @@
+{
+ "run_id": "20261201-wpD3-e5-w2-d-02",
+ "policy": "D",
+ "workflow": "W2",
+ "link_profile": "fabric",
+ "evidence_level": "testbed",
+ "requests": [
+  {
+   "id": "j11-00000",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 29.05515713756904,
+   "K": 7,
+   "est_makespan_s": 20.18754802411422,
+   "assign": {
+    "s0": "rtx5090",
+    "s1": "spark1",
+    "s2": "spark2",
+    "s3": "rtx3090",
+    "s4": "spark1",
+    "s5": "rtx5090",
+    "s6": "rtx3090"
+   }
+  },
+  {
+   "id": "j11-00001",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 24.42083980003372,
+   "K": 7,
+   "est_makespan_s": 20.18754802411422,
+   "assign": {
+    "s0": "rtx5090",
+    "s1": "spark1",
+    "s2": "spark2",
+    "s3": "rtx3090",
+    "s4": "spark1",
+    "s5": "rtx5090",
+    "s6": "rtx3090"
+   }
+  },
+  {
+   "id": "j11-00002",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 23.56638200301677,
+   "K": 7,
+   "est_makespan_s": 20.18754802411422,
+   "assign": {
+    "s0": "rtx5090",
+    "s1": "spark1",
+    "s2": "spark2",
+    "s3": "rtx3090",
+    "s4": "spark1",
+    "s5": "rtx5090",
+    "s6": "rtx3090"
+   }
+  },
+  {
+   "id": "j11-00003",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 26.5756939467974,
+   "K": 7,
+   "est_makespan_s": 20.18754802411422,
+   "assign": {
+    "s0": "rtx5090",
+    "s1": "spark1",
+    "s2": "spark2",
+    "s3": "rtx3090",
+    "s4": "spark1",
+    "s5": "rtx5090",
+    "s6": "rtx3090"
+   }
+  },
+  {
+   "id": "j11-00004",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 27.102417373098433,
+   "K": 7,
+   "est_makespan_s": 20.18754802411422,
+   "assign": {
+    "s0": "rtx5090",
+    "s1": "spark1",
+    "s2": "spark2",
+    "s3": "rtx3090",
+    "s4": "spark1",
+    "s5": "rtx5090",
+    "s6": "rtx3090"
+   }
+  },
+  {
+   "id": "j11-00005",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 26.28021566895768,
+   "K": 7,
+   "est_makespan_s": 20.18754802411422,
+   "assign": {
+    "s0": "rtx5090",
+    "s1": "spark1",
+    "s2": "spark2",
+    "s3": "rtx3090",
+    "s4": "spark1",
+    "s5": "rtx5090",
+    "s6": "rtx3090"
+   }
+  },
+  {
+   "id": "j11-00006",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 33.1041276040487,
+   "K": 7,
+   "est_makespan_s": 20.18754802411422,
+   "assign": {
+    "s0": "rtx5090",
+    "s1": "spark1",
+    "s2": "spark2",
+    "s3": "rtx3090",
+    "s4": "spark1",
+    "s5": "rtx5090",
+    "s6": "rtx3090"
+   }
+  },
+  {
+   "id": "j11-00007",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 27.036261430941522,
+   "K": 7,
+   "est_makespan_s": 20.18754802411422,
+   "assign": {
+    "s0": "rtx5090",
+    "s1": "spark1",
+    "s2": "spark2",
+    "s3": "rtx3090",
+    "s4": "spark1",
+    "s5": "rtx5090",
+    "s6": "rtx3090"
+   }
+  },
+  {
+   "id": "j11-00008",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 28.375729978084564,
+   "K": 7,
+   "est_makespan_s": 20.18754802411422,
+   "assign": {
+    "s0": "rtx5090",
+    "s1": "spark1",
+    "s2": "spark2",
+    "s3": "rtx3090",
+    "s4": "spark1",
+    "s5": "rtx5090",
+    "s6": "rtx3090"
+   }
+  },
+  {
+   "id": "j11-00009",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 24.51876859506592,
+   "K": 7,
+   "est_makespan_s": 20.18754802411422,
+   "assign": {
+    "s0": "rtx5090",
+    "s1": "spark1",
+    "s2": "spark2",
+    "s3": "rtx3090",
+    "s4": "spark1",
+    "s5": "rtx5090",
+    "s6": "rtx3090"
+   }
+  }
+ ],
+ "n": 10,
+ "n_done": 10,
+ "latency_median_s": 26.80597768886946,
+ "closed_loop": true,
+ "reclaim_point": null,
+ "mem_cap_gb": 32.0
+}

@@ -1,0 +1,23 @@
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+provide ad-W1-c000-u8
+provide ad-W1-c001-u8
+provide ad-W1-c002-u8
+provide ad-W1-c003-u8
+provide ad-W1-c004-u8
+provide ad-W1-c005-u8
+provide ad-W1-c006-u8
+provide ad-W1-c007-u8
+provide ad-W1-c008-u8
+provide ad-W1-c009-u8
+provide ad-W1-c010-u8
+provide ad-W1-c011-u8
+provide ad-W1-c012-u8
+provide ad-W1-c013-u8
+provide ad-W1-c014-u8
+provide ad-W1-c015-u8
+provide ad-W1-c016-u8
+provide ad-W1-c017-u8
+provide ad-W1-c018-u8
+provide ad-W1-c019-u8
+run: /runs/20261201-wpD4-cf-prov-ad6-w1-spark1-01

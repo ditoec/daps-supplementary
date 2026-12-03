@@ -1,0 +1,165 @@
+{
+ "run_id": "20261201-wpD3-h2x-w4-c16-dver-01",
+ "policy": "D-ver",
+ "workflow": "W4",
+ "link_profile": "fabric",
+ "evidence_level": "testbed",
+ "requests": [
+  {
+   "id": "j11-00000",
+   "workflow": "W4",
+   "status": "done",
+   "latency": 36.011347259161994,
+   "K": 5,
+   "est_makespan_s": 56.676157561829314,
+   "assign": {
+    "s0": "pod1",
+    "s1": "pod4",
+    "s2": "pod2",
+    "s3": "pod3",
+    "s4": "pod2"
+   }
+  },
+  {
+   "id": "j11-00001",
+   "workflow": "W4",
+   "status": "done",
+   "latency": 33.18197469599545,
+   "K": 5,
+   "est_makespan_s": 56.676157561829314,
+   "assign": {
+    "s0": "pod1",
+    "s1": "pod4",
+    "s2": "pod2",
+    "s3": "pod3",
+    "s4": "pod2"
+   }
+  },
+  {
+   "id": "j11-00002",
+   "workflow": "W4",
+   "status": "done",
+   "latency": 33.24302023486234,
+   "K": 5,
+   "est_makespan_s": 56.676157561829314,
+   "assign": {
+    "s0": "pod1",
+    "s1": "pod4",
+    "s2": "pod2",
+    "s3": "pod3",
+    "s4": "pod2"
+   }
+  },
+  {
+   "id": "j11-00003",
+   "workflow": "W4",
+   "status": "done",
+   "latency": 33.14726036810316,
+   "K": 5,
+   "est_makespan_s": 56.676157561829314,
+   "assign": {
+    "s0": "pod1",
+    "s1": "pod4",
+    "s2": "pod2",
+    "s3": "pod3",
+    "s4": "pod2"
+   }
+  },
+  {
+   "id": "j11-00004",
+   "workflow": "W4",
+   "status": "done",
+   "latency": 32.901920190081,
+   "K": 5,
+   "est_makespan_s": 56.676157561829314,
+   "assign": {
+    "s0": "pod1",
+    "s1": "pod4",
+    "s2": "pod2",
+    "s3": "pod3",
+    "s4": "pod2"
+   }
+  },
+  {
+   "id": "j11-00005",
+   "workflow": "W4",
+   "status": "done",
+   "latency": 33.18928971188143,
+   "K": 5,
+   "est_makespan_s": 56.676157561829314,
+   "assign": {
+    "s0": "pod1",
+    "s1": "pod4",
+    "s2": "pod2",
+    "s3": "pod3",
+    "s4": "pod2"
+   }
+  },
+  {
+   "id": "j11-00006",
+   "workflow": "W4",
+   "status": "done",
+   "latency": 32.86224321089685,
+   "K": 5,
+   "est_makespan_s": 56.676157561829314,
+   "assign": {
+    "s0": "pod1",
+    "s1": "pod4",
+    "s2": "pod2",
+    "s3": "pod3",
+    "s4": "pod2"
+   }
+  },
+  {
+   "id": "j11-00007",
+   "workflow": "W4",
+   "status": "done",
+   "latency": 32.614362167194486,
+   "K": 5,
+   "est_makespan_s": 56.676157561829314,
+   "assign": {
+    "s0": "pod1",
+    "s1": "pod4",
+    "s2": "pod2",
+    "s3": "pod3",
+    "s4": "pod2"
+   }
+  },
+  {
+   "id": "j11-00008",
+   "workflow": "W4",
+   "status": "done",
+   "latency": 33.53507933602668,
+   "K": 5,
+   "est_makespan_s": 56.676157561829314,
+   "assign": {
+    "s0": "pod1",
+    "s1": "pod4",
+    "s2": "pod2",
+    "s3": "pod3",
+    "s4": "pod2"
+   }
+  },
+  {
+   "id": "j11-00009",
+   "workflow": "W4",
+   "status": "done",
+   "latency": 33.119572326075286,
+   "K": 5,
+   "est_makespan_s": 56.676157561829314,
+   "assign": {
+    "s0": "pod1",
+    "s1": "pod4",
+    "s2": "pod2",
+    "s3": "pod3",
+    "s4": "pod2"
+   }
+  }
+ ],
+ "n": 10,
+ "n_done": 10,
+ "latency_median_s": 33.164617532049306,
+ "closed_loop": true,
+ "reclaim_point": null,
+ "mem_cap_gb": 16.0
+}

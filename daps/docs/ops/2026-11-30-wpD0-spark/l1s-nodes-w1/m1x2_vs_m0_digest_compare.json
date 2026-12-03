@@ -1,0 +1,51 @@
+{
+ "reference": "spark5-M0",
+ "pairs": {
+  "spark5-M1x2a": {
+   "EmptyLatentImage": {
+    "n": 50,
+    "equal": 50,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncode": {
+    "n": 100,
+    "equal": 100,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "VAEDecode": {
+    "n": 50,
+    "equal": 50,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  },
+  "spark5-M1x2b": {
+   "EmptyLatentImage": {
+    "n": 50,
+    "equal": 50,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncode": {
+    "n": 100,
+    "equal": 100,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "VAEDecode": {
+    "n": 50,
+    "equal": 50,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  }
+ }
+}

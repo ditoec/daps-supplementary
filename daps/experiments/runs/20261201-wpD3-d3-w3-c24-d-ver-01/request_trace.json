@@ -1,0 +1,65 @@
+{
+ "schema": "daps.request_trace/v1",
+ "arrivals": [
+  {
+   "t": 114.79621565872019,
+   "workflow_id": "W3",
+   "prompts": [
+    "an aerial view of the Great Pyramid",
+    "The Oriental Pearl",
+    "the geyser Old Faithful",
+    "A set of 2x2 emoji icons with happy, angry, surprised and sobbing faces. The emoji icons look like pandas. All of the pandas are wearing colorful sunglasses."
+   ],
+   "seed": 1898412657,
+   "job_id": "j11-00000"
+  },
+  {
+   "t": 383.9497195798752,
+   "workflow_id": "W3",
+   "prompts": [
+    "a stone path leading away from a fountain",
+    "a Tyrannosaurus Rex roaring in front of a palm tree",
+    "a sketch of a skyscraper",
+    "a white background with a large blue circle"
+   ],
+   "seed": 2995143069,
+   "job_id": "j11-00001"
+  },
+  {
+   "t": 945.1535601800497,
+   "workflow_id": "W3",
+   "prompts": [
+    "a drawing of a stork playing a violin",
+    "anger",
+    "a white cat with black ears and markings",
+    "a lizard"
+   ],
+   "seed": 17228570,
+   "job_id": "j11-00002"
+  },
+  {
+   "t": 968.0520801059644,
+   "workflow_id": "W3",
+   "prompts": [
+    "a series of musical notes on a black t-shirt",
+    "a fire hydrant with graffiti on it",
+    "a ceiling fan with four white blades",
+    "A photograph in a temple of a wall painting depicting pandas playing tennis, in the style of Egyptian tomb hieroglyphics"
+   ],
+   "seed": 234797535,
+   "job_id": "j11-00003"
+  },
+  {
+   "t": 1026.3442670739992,
+   "workflow_id": "W3",
+   "prompts": [
+    "a portrait of young girl",
+    "A funny Rube Goldberg machine made out of metal",
+    "the grand canyon",
+    "Three-quarters front view of a blue 1977 Corvette coming around a curve in a mountain road and looking over a green valley on a cloudy day."
+   ],
+   "seed": 86553694,
+   "job_id": "j11-00004"
+  }
+ ]
+}

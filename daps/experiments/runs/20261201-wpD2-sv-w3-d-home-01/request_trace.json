@@ -1,0 +1,53 @@
+{
+ "schema": "daps.request_trace/v1",
+ "arrivals": [
+  {
+   "t": 114.79621565872019,
+   "workflow_id": "W3",
+   "prompts": [
+    "two frosted glass bottles",
+    "A bowl of Pho",
+    "a real flamingo reading a large open book. a big stack of books is piled up next to it. dslr photograph.",
+    "Snow mountain and tree reflection in the lake"
+   ],
+   "seed": 1898412657,
+   "job_id": "j11-00000"
+  },
+  {
+   "t": 383.9497195798752,
+   "workflow_id": "W3",
+   "prompts": [
+    "a palm tree forest in front of the Kremlin",
+    "a glass of orange juice next to an empty pitcher",
+    "a cartoon of a house on a mountain",
+    "a tennis court with tennis balls scattered all over it"
+   ],
+   "seed": 2995143069,
+   "job_id": "j11-00001"
+  },
+  {
+   "t": 945.1535601800497,
+   "workflow_id": "W3",
+   "prompts": [
+    "a comic about a friendly car in the city",
+    "Fibonacci number",
+    "a light shining on a giraffe in a street",
+    "a statue of Abraham Lincoln wearing an opaque and shiny astronaut's helmet. The statue sits on the moon, with the planet Earth in the sky."
+   ],
+   "seed": 17228570,
+   "job_id": "j11-00002"
+  },
+  {
+   "t": 968.0520801059644,
+   "workflow_id": "W3",
+   "prompts": [
+    "the words 'KEEP OFF THE GRASS' written on a brick wall",
+    "A soft beam of light shines down on an armored granite wombat warrior statue holding a broad sword. The statue stands an ornate pedestal in the cella of a temple. wide-angle lens. anime oil painting.",
+    "a yellow wall",
+    "The Oriental Pearl in Chinese painting"
+   ],
+   "seed": 234797535,
+   "job_id": "j11-00003"
+  }
+ ]
+}

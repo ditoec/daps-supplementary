@@ -1,0 +1,25 @@
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-rc-mid-sampler-w4-c32-d j11-00000 done 108.26863671513274 5
+d3-rc-mid-sampler-w4-c32-d j11-00001 done 103.49773852620274 5
+d3-rc-mid-sampler-w4-c32-d j11-00002 done 103.08211429230869 5
+d3-rc-mid-sampler-w4-c32-d j11-00003 done 103.77845428977162 5
+d3-rc-mid-sampler-w4-c32-d j11-00004 done 102.41372264921665 5
+run: /runs/20261201-wpD3-d3-rc-mid-sampler-w4-c32-d-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-rc-mid-vae-w4-c32-d j11-00000 done 140.9222905128263 5
+d3-rc-mid-vae-w4-c32-d j11-00001 done 141.12776967231184 5
+d3-rc-mid-vae-w4-c32-d j11-00002 done 141.6083235689439 5
+d3-rc-mid-vae-w4-c32-d j11-00003 done 140.9028408336453 5
+d3-rc-mid-vae-w4-c32-d j11-00004 done 139.9565850920044 5
+run: /runs/20261201-wpD3-d3-rc-mid-vae-w4-c32-d-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-rc-mid-upscale-w4-c32-d j11-00000 done 159.56465047132224 5
+d3-rc-mid-upscale-w4-c32-d j11-00001 done 159.37974818004295 5
+d3-rc-mid-upscale-w4-c32-d j11-00002 done 158.46660238830373 5
+d3-rc-mid-upscale-w4-c32-d j11-00003 done 159.99332660390064 5
+d3-rc-mid-upscale-w4-c32-d j11-00004 done 158.05070586828515 5
+run: /runs/20261201-wpD3-d3-rc-mid-upscale-w4-c32-d-01
+{"runs": ["20261201-wpD3-d3-rc-mid-sampler-w4-c32-d-01", "20261201-wpD3-d3-rc-mid-vae-w4-c32-d-01", "20261201-wpD3-d3-rc-mid-upscale-w4-c32-d-01"]}

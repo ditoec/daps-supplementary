@@ -1,0 +1,26 @@
+2026-12-01T01:16:09Z [rtx3090] start; host 299816068b03
+2026-12-01T01:16:12Z [rtx3090] code e23bfbceb29f3f920f360230c4bc09a4ca1daf2e
+2026-12-01T01:16:56Z [rtx3090] env ok: 2.14.1+cu130 NVIDIA GeForce RTX 3090
+2026-12-01T01:19:44Z [rtx3090] models in 168s: 11/11 ok
+2026-12-01T01:19:54Z [rtx3090] run 20261201-wpD2-hvwrap-run-w4-rtx3090-01
+2026-12-01T01:24:57Z [rtx3090] end 20261201-wpD2-hvwrap-run-w4-rtx3090-01 rc=0
+2026-12-01T01:31:31Z [rtx3090] pair w4-rtx4090-vs-rtx3090 ok
+2026-12-01T01:31:33Z [rtx3090] disk after w4/rtx: 140G free
+2026-12-01T01:31:35Z [rtx3090] run 20261201-wpD2-hvwrap-run-w5-rtx3090-01
+2026-12-01T01:37:39Z [rtx3090] end 20261201-wpD2-hvwrap-run-w5-rtx3090-01 rc=0
+2026-12-01T01:38:07Z [rtx3090] pair w5-rtx4090-vs-rtx3090 ok
+2026-12-01T01:38:07Z [rtx3090] disk after w5/rtx: 140G free
+2026-12-01T01:38:09Z [rtx3090] run 20261201-wpD2-hvwrap-run-w2g-rtx3090-01
+2026-12-01T01:44:51Z [rtx3090] end 20261201-wpD2-hvwrap-run-w2g-rtx3090-01 rc=0
+2026-12-01T01:45:30Z [rtx3090] pair w2-spark4-vs-rtx3090 ok
+2026-12-01T01:45:30Z [rtx3090] disk after w2/spark: 140G free
+2026-12-01T02:53:14Z [rtx3090] run 20261201-wpD2-hvwrap-run-w4g-rtx3090-01
+2026-12-01T02:58:18Z [rtx3090] end 20261201-wpD2-hvwrap-run-w4g-rtx3090-01 rc=0
+2026-12-01T03:05:24Z [rtx3090] pair w4-spark4-vs-rtx3090 ok
+2026-12-01T03:05:26Z [rtx3090] disk after w4/spark: 139G free
+2026-12-01T03:06:55Z [rtx3090] run 20261201-wpD2-hvwrap-run-w3-rtx3090-01
+2026-12-01T03:11:51Z [rtx3090] end 20261201-wpD2-hvwrap-run-w3-rtx3090-01 rc=0
+2026-12-01T03:18:52Z [rtx3090] pair w3-rtx4090-vs-rtx3090 ok
+2026-12-01T03:18:53Z [rtx3090] disk after w3/rtx: 135G free
+2026-12-01T03:18:53Z [rtx3090] finishing: DONE (pass 2)
+2026-12-01T03:18:54Z [rtx3090] put runs-meta.tar

@@ -1,0 +1,3 @@
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+run: /runs/20261130-wpD2-prof-w4-c24-spark4-01

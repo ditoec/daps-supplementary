@@ -1,0 +1,52 @@
+{
+ "run_id": "20261201-wpD2-memcap-w4-c12-spark4-02",
+ "wp": "wpD2",
+ "purpose": "per-node profile of W4 on spark4 at 12.0 GB (runbook 3.3)",
+ "git_commit": "57c28d088021dd7f670f65b06e0efa2da98124dc",
+ "git_dirty": false,
+ "trajver_version": "0.1.0",
+ "comfyui_commit": "8b25bbc371b73e876996cf14c917d075d78de2ee",
+ "cli_flags": [],
+ "node": {
+  "hostname": "spark4-esj",
+  "os": "Linux-7.0.0-1019-nvidia-aarch64-with-glibc2.39",
+  "cpu_isa": "aarch64",
+  "cpu_model": "aarch64",
+  "python": "3.12.13",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu_name": "NVIDIA GB10",
+  "compute_capability": [
+   12,
+   1
+  ],
+  "gpu_uuid": "cd3626b6-dc9e-2fee-89ab-82ba0ad4bb6e",
+  "driver": "580.178.04"
+ },
+ "start_time": "2026-12-01T02:03:58.718571+00:00",
+ "cold": 1,
+ "warm": 2,
+ "daps_commit": "57c28d088021dd7f670f65b06e0efa2da98124dc",
+ "trajver_commit": "10a800730714b4ff6c9b6cdf6295ff0801939081",
+ "policy": "none",
+ "policy_params": {},
+ "workflow_id": "W4",
+ "workflow_sha256": "c9969703ec118893fdbbbc453bd0aa878d453bfbdea7c808c813cb1b425dfac1",
+ "profiles_sha256": null,
+ "links_sha256": null,
+ "link_profile": {},
+ "mem_cap_gb": {
+  "spark4": 12.0
+ },
+ "request_trace_sha256": null,
+ "arrival_rate": null,
+ "verification_config_sha256": null,
+ "checks_freeze_sha256": null,
+ "availability_trace_sha256": null,
+ "reclaim_source": "none",
+ "power_sampling_ms": 100,
+ "power_log_sha256": "11cd3467e85eb9fab3249e95e77acd17194c816ce6dcaa74e01c7872da989b5f",
+ "evidence_level": "testbed",
+ "image_digest": "sha256:5a4781c0b6041dedc2ebf42c75c4ce91899b9e3c5aca968ada3a8e28e3814c7f",
+ "end_time": "2026-12-01T02:12:30.275436+00:00"
+}

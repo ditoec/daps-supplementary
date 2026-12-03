@@ -1,0 +1,51 @@
+{
+ "run_id": "20261201-wpD3-h2x-prof-w4-c12-pod1-01",
+ "wp": "wpD3",
+ "purpose": "per-node profile of W4 on rtx4090 at 12.0 GB (runbook 3.3)",
+ "git_commit": "6ebab92f1cb489023cc4fc24e76f9291a6002250",
+ "git_dirty": false,
+ "trajver_version": "0.1.0",
+ "comfyui_commit": "8b25bbc371b73e876996cf14c917d075d78de2ee",
+ "cli_flags": [],
+ "node": {
+  "hostname": "66856bc87551",
+  "os": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+  "cpu_isa": "x86_64",
+  "cpu_model": "x86_64",
+  "python": "3.12.13",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "compute_capability": [
+   8,
+   9
+  ],
+  "gpu_uuid": "75daa3c7-b9d6-5c66-828e-6e58b0a25da0",
+  "driver": "595.112.07"
+ },
+ "start_time": "2026-12-01T18:32:41.844178+00:00",
+ "cold": 2,
+ "warm": 4,
+ "daps_commit": "6ebab92f1cb489023cc4fc24e76f9291a6002250",
+ "trajver_commit": "10a800730714b4ff6c9b6cdf6295ff0801939081",
+ "policy": "none",
+ "policy_params": {},
+ "workflow_id": "W4",
+ "workflow_sha256": "c9969703ec118893fdbbbc453bd0aa878d453bfbdea7c808c813cb1b425dfac1",
+ "profiles_sha256": null,
+ "links_sha256": null,
+ "link_profile": {},
+ "mem_cap_gb": {
+  "rtx4090": 12.0
+ },
+ "request_trace_sha256": null,
+ "arrival_rate": null,
+ "verification_config_sha256": null,
+ "checks_freeze_sha256": null,
+ "availability_trace_sha256": null,
+ "reclaim_source": "none",
+ "power_sampling_ms": 100,
+ "power_log_sha256": "1ceda5e3c097277cf70d61d8e61749630e8c60c607184f2da37b62f952670662",
+ "evidence_level": "testbed",
+ "end_time": "2026-12-01T18:40:23.997309+00:00"
+}

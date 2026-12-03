@@ -1,0 +1,9 @@
+host RAM:
+               total        used        free      shared  buff/cache   available
+Mem:             124          32           5           0          88          92
+Swap:              0           0           0
+cgroup v2 controllers: none
+container memory.max: n/a
+per-worker RAM limit: NOT available
+model read from disk (O_DIRECT, 2 GB):
+2147483648 bytes (2.1 GB, 2.0 GiB) copied, 0.340418 s, 6.3 GB/s

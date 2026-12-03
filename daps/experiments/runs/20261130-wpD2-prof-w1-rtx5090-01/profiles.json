@@ -1,0 +1,138 @@
+{
+ "schema": "daps.profiles/v1",
+ "evidence_level": "testbed",
+ "run_id": "20261130-wpD2-prof-w1-rtx5090-01",
+ "device": "rtx5090",
+ "mem_cap_gb": 31.0,
+ "nodes": {
+  "W1/5": {
+   "rtx5090": {
+    "exec_s": 0.002,
+    "exec_s_iqr": 0.00075,
+    "cold_s": 0.0215,
+    "cold_s_iqr": 0.028499999999999998,
+    "load_s": 0.019499999999999997,
+    "energy_j": 14.08755328233936,
+    "energy_j_iqr": 0.1324532958986513,
+    "peak_mem_gb": 0.5625,
+    "out_bytes": 262480,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "5"
+    ],
+    "mem_cap_gb": 31.0,
+    "run_id": "20261130-wpD2-prof-w1-rtx5090-01"
+   }
+  },
+  "W1/6": {
+   "rtx5090": {
+    "exec_s": 0.002,
+    "exec_s_iqr": 0.00075,
+    "cold_s": 4.8525,
+    "cold_s_iqr": 1.3575,
+    "load_s": 4.8505,
+    "energy_j": 15.194453973599884,
+    "energy_j_iqr": 0.5132839774597961,
+    "peak_mem_gb": 2.32421875,
+    "out_bytes": 636304,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "6"
+    ],
+    "mem_cap_gb": 31.0,
+    "run_id": "20261130-wpD2-prof-w1-rtx5090-01"
+   }
+  },
+  "W1/7": {
+   "rtx5090": {
+    "exec_s": 0.0015,
+    "exec_s_iqr": 0.001,
+    "cold_s": 3.199,
+    "cold_s_iqr": 0.22799999999999931,
+    "load_s": 3.1975,
+    "energy_j": 15.259035450864177,
+    "energy_j_iqr": 0.35346703132183244,
+    "peak_mem_gb": 2.30859375,
+    "out_bytes": 636304,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "7"
+    ],
+    "mem_cap_gb": 31.0,
+    "run_id": "20261130-wpD2-prof-w1-rtx5090-01"
+   }
+  },
+  "W1/3": {
+   "rtx5090": {
+    "exec_s": 2.6399999999999997,
+    "exec_s_iqr": 0.04224999999999968,
+    "cold_s": 7.106,
+    "cold_s_iqr": 2.0039999999999996,
+    "load_s": 4.466,
+    "energy_j": 1467.8072530882357,
+    "energy_j_iqr": 152.2689800202404,
+    "peak_mem_gb": 5.94921875,
+    "out_bytes": 262760,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "3"
+    ],
+    "mem_cap_gb": 31.0,
+    "run_id": "20261130-wpD2-prof-w1-rtx5090-01"
+   }
+  },
+  "W1/8": {
+   "rtx5090": {
+    "exec_s": 0.1775,
+    "exec_s_iqr": 0.006500000000000006,
+    "cold_s": 1.4455,
+    "cold_s_iqr": 0.08250000000000002,
+    "load_s": 1.268,
+    "energy_j": 34.699110570747806,
+    "energy_j_iqr": 16.68732288387185,
+    "peak_mem_gb": 6.984375,
+    "out_bytes": 12583216,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "8"
+    ],
+    "mem_cap_gb": 31.0,
+    "run_id": "20261130-wpD2-prof-w1-rtx5090-01"
+   }
+  },
+  "W1/9": {
+   "rtx5090": {
+    "exec_s": 0.18,
+    "exec_s_iqr": 0.0,
+    "cold_s": 0.181,
+    "cold_s_iqr": 0.0030000000000000027,
+    "load_s": 0.0010000000000000009,
+    "energy_j": 16.966364887730705,
+    "energy_j_iqr": 2.8408367594056294,
+    "peak_mem_gb": 5.578125,
+    "out_bytes": 12583216,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "9"
+    ],
+    "mem_cap_gb": 31.0,
+    "run_id": "20261130-wpD2-prof-w1-rtx5090-01"
+   }
+  }
+ },
+ "outputs": {
+  "W1/5.0": 262480,
+  "W1/6.0": 636304,
+  "W1/7.0": 636304,
+  "W1/3.0": 262760,
+  "W1/8.0": 12583216,
+  "W1/9.0": 12583216
+ },
+ "models": {}
+}

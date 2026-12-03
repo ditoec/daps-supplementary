@@ -1,0 +1,2247 @@
+{
+ "workflow_id": "W5",
+ "seed": 0,
+ "samplers": "plain",
+ "items": [
+  {
+   "prompt_index": 0,
+   "job_id": "hv-W5-0-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 0,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-0-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-0-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-0-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-0-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-0-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "baac10dc1a7958c2dab9378030f0fd348367db3f7b88c8c23a41ae555e2b3b33"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-0-u3/66327ccec64aac5a.safetensors",
+     "sha256": "774aa4c5c1c5af3c407db43a275ee8008d7eaefb4e2152396d34fbed00297365"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-0-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "e1e902441c81cfb32d938ce6c0e7fb8e2489c366aa08ef458509ee94edb21e41"
+    }
+   }
+  },
+  {
+   "prompt_index": 1,
+   "job_id": "hv-W5-1-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 1,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-1-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-1-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-1-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-1-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-1-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "f314ff880a85adb78272ea6312fbf81d89066d7446bd072e4b887288f04b5757"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-1-u3/66327ccec64aac5a.safetensors",
+     "sha256": "7bb5a1b240cb3038b1845cd9cc424427689b2d02518b418a366a5d9406e11397"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-1-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "fa1575e4d38a5878161c8665b0347bfbd56d7fccafc8ef0a52aaec5f0069f5b0"
+    }
+   }
+  },
+  {
+   "prompt_index": 2,
+   "job_id": "hv-W5-2-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 2,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-2-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-2-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-2-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-2-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-2-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "daeb4af96d42b0d46819121537e5222544e9744c6d45e2869715734eb93cef4a"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-2-u3/66327ccec64aac5a.safetensors",
+     "sha256": "8bf58c891f928b0589eef9bfc9b79e899b36458d75ab3a978f52f4b0d5d52465"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-2-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "84f81dddf64191a7f2ff05d002d848cf5843734421d160ed0e9cab166369251e"
+    }
+   }
+  },
+  {
+   "prompt_index": 3,
+   "job_id": "hv-W5-3-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 3,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-3-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-3-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-3-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-3-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-3-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "3ffd83c1393ce67a3cf0eaddcbb0f27f780dd9c931cd4bc69a6b9e323980c3b9"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-3-u3/66327ccec64aac5a.safetensors",
+     "sha256": "35935439e7c0ded4ee7a47f2d654069316cf9c1473b510c260088eb62c9a26e9"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-3-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "2c61e6cd7a976c34516f230d1ebea02c27caaf9fe47369896f74c17a6712e53c"
+    }
+   }
+  },
+  {
+   "prompt_index": 4,
+   "job_id": "hv-W5-4-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 4,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-4-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-4-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-4-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-4-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-4-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "e1c54c61d82024ebb8533df2c188b807c947de790bc5ff408269f9015513cc50"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-4-u3/66327ccec64aac5a.safetensors",
+     "sha256": "da3c0656f7df5af2780c787d67b6a537c5a4970682cc6a62bf26542ac35f186f"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-4-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "3b287b8d2bf8a19b864a6e079c32878ac1ca2a4eee36bd9de874d54e41034fa9"
+    }
+   }
+  },
+  {
+   "prompt_index": 5,
+   "job_id": "hv-W5-5-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 5,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-5-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-5-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-5-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-5-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-5-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "1b2f205b52245522f189e270c6f201019953274fc0ac3ccf97b85f4e77fc5ec1"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-5-u3/66327ccec64aac5a.safetensors",
+     "sha256": "3700f43028bda6c211a60dcefeaffa124861ee8f03b1447416bfad8b68cf139a"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-5-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "43947923b9b8f4b5acb962eb3ac50f951f85549495064cc26ecd98c9696a9bc7"
+    }
+   }
+  },
+  {
+   "prompt_index": 6,
+   "job_id": "hv-W5-6-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 6,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-6-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-6-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-6-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-6-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-6-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "3b2a523747f5778a749b5e82e1e0ab2e421a36085b3b8d54363912bfae4a8d01"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-6-u3/66327ccec64aac5a.safetensors",
+     "sha256": "ac9b94fc9e14851e3512a04c251ff00140493ec45e8f00d352d78123d48a254d"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-6-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "fdfddeea7be4a08af4232c51b06763dd1932a744aa009df69c77659bb865c02d"
+    }
+   }
+  },
+  {
+   "prompt_index": 7,
+   "job_id": "hv-W5-7-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 7,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-7-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-7-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-7-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-7-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-7-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "6b885f6a9dbb34f23b3d0944a560f1575b4be5821f487ad1dfc618bcda724b3b"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-7-u3/66327ccec64aac5a.safetensors",
+     "sha256": "30298abc40237cbb90a199201e34754052545661e8a9df7b2804bfba9cca515a"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-7-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "32b53ff4727c2e80e259caf9f7ed1f59ed384e21ca2dbc3eccacd4a8d1d42b7c"
+    }
+   }
+  },
+  {
+   "prompt_index": 8,
+   "job_id": "hv-W5-8-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 8,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-8-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-8-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-8-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-8-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-8-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "16787def80be1d2db9ea3daccfd03a834270861a6e9b75dbdaf72941f7363501"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-8-u3/66327ccec64aac5a.safetensors",
+     "sha256": "b106a5a56808284b8718acb693d45614617cd5d856c6a643130c282ecf580e9f"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-8-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "6baeb0e48d4b8f03f0be71e8c35f4dabbfbb84c8e211d547e6aa80e818bf13bd"
+    }
+   }
+  },
+  {
+   "prompt_index": 9,
+   "job_id": "hv-W5-9-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 9,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-9-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-9-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-9-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-9-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-9-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "4556f834eab1df00c0fb615fa948a1f59494c91020bc863e81a032c1394b5c79"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-9-u3/66327ccec64aac5a.safetensors",
+     "sha256": "a17d62086f4abb5925f9d344c1288d6fe44ef6077d396d296737da70ec5be732"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-9-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "32ef2daf4a87026c6678f5b47f0b929671165fe0e2412e9b5a5d270c1b521c47"
+    }
+   }
+  },
+  {
+   "prompt_index": 10,
+   "job_id": "hv-W5-10-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 10,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-10-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-10-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-10-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-10-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-10-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "89196b2804faf5a9dcbd861b389e7a0c0058df6463b694480a8b1eb25ad62f1f"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-10-u3/66327ccec64aac5a.safetensors",
+     "sha256": "61c464e8384e7841d7d5e967bdf172dbe05bd0353f76a82dc556e82a6d591e14"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-10-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "47bcf54bab132e7be90cd8947f6aacfbae0d39546f79e4e11800689bef8aaf70"
+    }
+   }
+  },
+  {
+   "prompt_index": 11,
+   "job_id": "hv-W5-11-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 11,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-11-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-11-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-11-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-11-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-11-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "9df052b7a00239169e8f7a9f3e7a3581ad9f14ec40163a220fc8c2b90b9af44f"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-11-u3/66327ccec64aac5a.safetensors",
+     "sha256": "9977f2eaef20345cb774565b272f8ed14bd47c0b08fba038654f3e26b02c5f43"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-11-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "67a73f7de4a2b8314cc0ac49672138d47e1428a19c19351bb5b9c0bbea0731f7"
+    }
+   }
+  },
+  {
+   "prompt_index": 12,
+   "job_id": "hv-W5-12-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 12,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-12-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-12-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-12-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-12-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-12-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "8727133d42816413d0f993578c6d74dc71addf6e25331024b92f8498d6c93955"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-12-u3/66327ccec64aac5a.safetensors",
+     "sha256": "231f783b0f529dab80e0e8a56d0e7852e7e5f1b4b1df6d9356e7cecac1d6b301"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-12-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "45400e556aa08dad0d516c49bef4b8c51cd3cb3991678017056c8f5755c49645"
+    }
+   }
+  },
+  {
+   "prompt_index": 13,
+   "job_id": "hv-W5-13-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 13,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-13-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-13-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-13-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-13-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-13-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "45bfe5a0e72a4125baa2643a69cf4ecc391b1e47219e8f9c01a27f0426e7edcf"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-13-u3/66327ccec64aac5a.safetensors",
+     "sha256": "9d8b3b77cb1234f02de01c81d4d586f653870db5adec4f756c18122e6421faa2"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-13-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "f3127c653350e6d964d5d6ad5603d4c5b9473973965c3a5d3b24472bf3a9d4ff"
+    }
+   }
+  },
+  {
+   "prompt_index": 14,
+   "job_id": "hv-W5-14-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 14,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-14-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-14-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-14-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-14-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-14-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "f4bdec8ba749d01b5d99d7c6a45a7e4730088a12af715200e4ac12b43536250e"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-14-u3/66327ccec64aac5a.safetensors",
+     "sha256": "d565b4ab6c5d0d065cc16b92b8c260f0d51d9afca527d45d68250d6734916fc5"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-14-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "073da56c70425823c0cb52117661801dc6581b8c6a4a84734097983f3890c0a7"
+    }
+   }
+  },
+  {
+   "prompt_index": 15,
+   "job_id": "hv-W5-15-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 15,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-15-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-15-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-15-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-15-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-15-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "94a5dc0fd725504feaea636715a5a0bf465c751b822d78bca776c7700c732aa7"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-15-u3/66327ccec64aac5a.safetensors",
+     "sha256": "0c6229309c1dc94e6bcbc654dd360719b1838c6e2aca2974656561264ca1fe85"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-15-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "5442a81854392d7e67547d60da965f81d382a154c5bc37e1679ed179fd9dc9b2"
+    }
+   }
+  },
+  {
+   "prompt_index": 16,
+   "job_id": "hv-W5-16-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 16,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-16-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-16-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-16-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-16-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-16-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "8ab019ea9b2242daf598ff5c6b046c1381da94721e13c03921dc74e38837d057"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-16-u3/66327ccec64aac5a.safetensors",
+     "sha256": "cf790102cb659989ec3813fd1e91038d901e18653154b198bf750341af792273"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-16-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "0959affd12668a3e0603aa1ebf50985025fc323ea346c7c1e3a33e1716368b45"
+    }
+   }
+  },
+  {
+   "prompt_index": 17,
+   "job_id": "hv-W5-17-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 17,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-17-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-17-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-17-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-17-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-17-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "97a126b06019bcc5bee4a3c220a91f6347d28c624aef19c06804adab2001eb9a"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-17-u3/66327ccec64aac5a.safetensors",
+     "sha256": "84b32619b10107dc178b3c1c67caf4637edbb58c0ca4304326e2810ab7731949"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-17-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "c47791b7bc4cc2b20735e10ac42946dc8cdf77fdd3edf1ed991be51f5b461503"
+    }
+   }
+  },
+  {
+   "prompt_index": 18,
+   "job_id": "hv-W5-18-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 18,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-18-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-18-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-18-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-18-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-18-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "87beec3842e536f76f1c82fe51262b5283e89bca33d87efcbfd16a22a154f29a"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-18-u3/66327ccec64aac5a.safetensors",
+     "sha256": "567db51867e695052548da3ffe734252af8aef317f3d9a7f7fc3f806923c729c"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-18-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "f23033f4677bde00d765ebeebcf6c84f284b730bd882179fd7ad435d035224b5"
+    }
+   }
+  },
+  {
+   "prompt_index": 19,
+   "job_id": "hv-W5-19-u3",
+   "unit": [
+    "3"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "target": {
+    "10": {
+     "inputs": {
+      "unet_name": "flux1-schnell.safetensors",
+      "weight_dtype": "default"
+     },
+     "class_type": "UNETLoader",
+     "_meta": {
+      "title": "FLUX.1-schnell"
+     }
+    },
+    "3": {
+     "inputs": {
+      "model": [
+       "10",
+       0
+      ],
+      "seed": 19,
+      "steps": 4,
+      "cfg": 1.0,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 1.0
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "sampler (4 steps)"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W5-19-u3",
+      "handoff_id": "6.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 6.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "hv-W5-19-u3",
+      "handoff_id": "7.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 7.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "hv-W5-19-u3",
+      "handoff_id": "5.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 5.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "3",
+       0
+      ],
+      "job_id": "hv-W5-19-u3",
+      "handoff_id": "out.3.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "5.0=>t": {
+     "file": "inputs/hv-W5-19-u3/e7bdd5b4a733d52c.safetensors",
+     "sha256": "b4d8d85bd0818fb1f12b53986ea0ba18e1b94613ca60cb3c2d7bdf2b6be1881e"
+    },
+    "7.0=>t": {
+     "file": "inputs/hv-W5-19-u3/66327ccec64aac5a.safetensors",
+     "sha256": "410f48cc5d1637f8e3d55b55e16bb9465a77674cb9b2719d92a2625fa1b72ab2"
+    },
+    "6.0=>t": {
+     "file": "inputs/hv-W5-19-u3/fb33f2d4e46b27e8.safetensors",
+     "sha256": "ba3cb1914429cbd2a2d3dcc65d43dfe31966c49c14672c6a1e4091b74e4eccde"
+    }
+   }
+  }
+ ]
+}

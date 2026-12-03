@@ -1,0 +1,7 @@
+{"event": "started", "container": "01d8d328f5a4", "attempt": 1, "mem_available_gb": 33.7, "time": "2026-12-01T12:23:47+0700"}
+{"event": "stopped_by_guard", "stops": 1, "mem_available_gb": 12.5, "disk_free_gb": 654.9, "time": "2026-12-01T12:25:23+0700"}
+{"event": "started", "container": "a2fb5eb996e2", "attempt": 2, "mem_available_gb": 33.7, "time": "2026-12-01T12:35:23+0700"}
+{"event": "stopped_by_guard", "stops": 2, "mem_available_gb": 10.8, "disk_free_gb": 654.6, "time": "2026-12-01T12:38:00+0700"}
+{"event": "started", "container": "12722fbc2ecb", "attempt": 3, "mem_available_gb": 33.7, "time": "2026-12-01T12:48:00+0700"}
+{"event": "stopped_by_guard", "stops": 3, "mem_available_gb": 11.0, "disk_free_gb": 654.3, "time": "2026-12-01T12:49:36+0700"}
+{"event": "aborted", "reason": "memory guard tripped repeatedly; workload too large for this node", "time": "2026-12-01T12:49:36+0700"}

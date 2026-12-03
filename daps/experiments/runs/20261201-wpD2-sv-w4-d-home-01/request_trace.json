@@ -1,0 +1,32 @@
+{
+ "schema": "daps.request_trace/v1",
+ "arrivals": [
+  {
+   "t": 114.79621565872019,
+   "workflow_id": "W4",
+   "prompts": [
+    "two frosted glass bottles"
+   ],
+   "seed": 142054700,
+   "job_id": "j11-00000"
+  },
+  {
+   "t": 383.9497195798752,
+   "workflow_id": "W4",
+   "prompts": [
+    "a giraffe made of turtle"
+   ],
+   "seed": 1484975810,
+   "job_id": "j11-00001"
+  },
+  {
+   "t": 945.1535601800497,
+   "workflow_id": "W4",
+   "prompts": [
+    "a glass of orange juice next to an empty pitcher"
+   ],
+   "seed": 3891817351,
+   "job_id": "j11-00002"
+  }
+ ]
+}

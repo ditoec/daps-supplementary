@@ -1,0 +1,28 @@
+{"t": "12:46:05", "step": "waiting for workers", "left_min": 201.0}
+{"t": "12:46:07", "step": "workers", "left_min": 200.9, "n": 4, "ram_limit_gb": {"p1": "0", "p2": "0", "p3": "0", "p4": "0"}}
+{"t": "12:46:08", "step": "reachability", "left_min": 200.9, "reach": {"p1": "ok", "p2": "ok", "p3": "ok", "p4": "ok"}}
+{"t": "12:48:45", "step": "pilot cell", "left_min": 198.3, "cell": "pilot-w2-p0-a", "ok": true, "loads": 5}
+{"t": "12:55:53", "step": "pilot cell", "left_min": 191.2, "cell": "pilot-w2-p1-sat", "ok": true, "loads": 20}
+{"t": "13:03:05", "step": "pilot cell", "left_min": 184.0, "cell": "pilot-w4-p0-a", "ok": true, "loads": 5}
+{"t": "13:19:01", "step": "pilot cell", "left_min": 168.0, "cell": "pilot-w4-p1-sat", "ok": true, "loads": 20}
+{"t": "13:19:02", "step": "pilot numbers", "left_min": 168.0, "pilot": {"schema": "daps.h2b_pilot/v1", "bound_factor": 3.0, "loads": {"b": 0.7, "c": 1.0}, "workflows": {"W2": {"p0_median_s": 9.144612790900283, "latency_bound_s": 27.43, "p0_run": "20261202-wpD7-pilot-w2-p0-a-01", "p1_throughput_per_s": 0.03741, "p1_sat_run": "20261202-wpD7-pilot-w2-p1-sat-01", "rates_per_s": {"b": 0.02619, "c": 0.03741}}, "W4": {"p0_median_s": 36.40656703396235, "latency_bound_s": 109.22, "p0_run": "20261202-wpD7-pilot-w4-p0-a-01", "p1_throughput_per_s": 0.01561, "p1_sat_run": "20261202-wpD7-pilot-w4-p1-sat-01", "rates_per_s": {"b": 0.01093, "c": 0.01561}}}, "loads_per_request_p1": {"W2": 1.25, "W4": 1.25}}}
+{"t": "13:19:05", "step": "addendum frozen", "left_min": 168.0, "sha256": "c9160f56ef7e9c31e1e0d4e562277a790958330a03dea043456f5ba051bc4a70"}
+{"t": "13:59:39", "step": "cell", "left_min": 127.4, "cell": "h2b-w4-p1-c", "ok": true, "n_done": 30, "median": 36.51335084193852, "within": 20}
+{"t": "14:20:20", "step": "cell", "left_min": 106.7, "cell": "h2b-w2-d-c", "ok": true, "n_done": 30, "median": 203.09458638331853, "within": 1}
+{"t": "14:27:50", "step": "cell", "left_min": 99.2, "cell": "h2b-w4-p1-a", "ok": true, "n_done": 10, "median": 36.25240791204851, "within": 10}
+{"t": "15:17:36", "step": "cell", "left_min": 49.4, "cell": "h2b-w4-d-a", "ok": true, "n_done": 10, "median": 248.4375512910774, "within": 0}
+{"t": "15:17:36", "step": "skipped (time)", "left_min": 49.4, "cell": "h2b-w4-p1-b", "need_min": 55.0}
+{"t": "15:42:27", "step": "cell", "left_min": 24.6, "cell": "h2b-w2-d-b", "ok": true, "n_done": 30, "median": 98.10772998176981, "within": 0}
+{"t": "15:42:28", "step": "skipped (time)", "left_min": 24.6, "cell": "h2b-w4-d-c", "need_min": 39.9}
+{"t": "15:50:23", "step": "cell", "left_min": 16.7, "cell": "h2b-w2-d-a", "ok": true, "n_done": 10, "median": 35.64354598452337, "within": 0}
+{"t": "15:50:23", "step": "skipped (time)", "left_min": 16.7, "cell": "h2b-w2-p1-b", "need_min": 22.9}
+{"t": "15:50:23", "step": "skipped (time)", "left_min": 16.7, "cell": "h2b-w2-p1-a", "need_min": 3.7}
+{"t": "15:50:24", "step": "skipped (time)", "left_min": 16.6, "cell": "h2b-w2-p1-c", "need_min": 16.6}
+{"t": "15:50:24", "step": "skipped (time)", "left_min": 16.6, "cell": "h2b-w2-p0-a", "need_min": 3.7}
+{"t": "15:50:24", "step": "skipped (time)", "left_min": 16.6, "cell": "h2b-w4-p0-a", "need_min": 11.9}
+{"t": "15:50:25", "step": "skipped (time)", "left_min": 16.6, "cell": "h2b-w4-d-b", "need_min": 55.0}
+{"t": "15:50:25", "step": "skipped (time)", "left_min": 16.6, "cell": "h2b-conf-w2-p1-b", "need_min": 22.9}
+{"t": "15:50:25", "step": "skipped (time)", "left_min": 16.6, "cell": "h2b-conf-w2-d-b", "need_min": 22.9}
+{"t": "15:50:26", "step": "skipped (time)", "left_min": 16.6, "cell": "h2b-conf-w4-p1-b", "need_min": 55.0}
+{"t": "15:50:26", "step": "skipped (time)", "left_min": 16.6, "cell": "h2b-conf-w4-d-b", "need_min": 55.0}
+{"t": "15:50:26", "step": "done", "left_min": 16.6, "why": "complete; skipped ['h2b-w4-p1-b', 'h2b-w4-d-c', 'h2b-w2-p1-b', 'h2b-w2-p1-a', 'h2b-w2-p1-c', 'h2b-w2-p0-a', 'h2b-w4-p0-a', 'h2b-w4-d-b', 'h2b-conf-w2-p1-b', 'h2b-conf-w2-d-b', 'h2b-conf-w4-p1-b', 'h2b-conf-w4-d-b']"}

@@ -1,0 +1,19 @@
+[
+ "python",
+ "tools/attack_run.py",
+ "provide",
+ "--inputs-run",
+ "20261201-wpD4-atk-inputs-w2-spark1-01",
+ "--units",
+ "10",
+ "--attack",
+ "AD5",
+ "--name",
+ "atk-prov-ad5-w2-spark1",
+ "--device",
+ "spark1",
+ "--worker",
+ "http://127.0.0.1:47101",
+ "--handoff",
+ "127.0.0.1:47103"
+]

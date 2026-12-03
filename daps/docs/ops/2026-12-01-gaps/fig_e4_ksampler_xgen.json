@@ -1,0 +1,77 @@
+{
+ "source": "hv_sampler_xgen.json",
+ "bars": [
+  {
+   "workflow": "W2",
+   "device_b": "rtx3090",
+   "rel_l2_median": 0.0020565225589361533,
+   "rel_l2_max": 0.004239834923498244,
+   "n": 20,
+   "bitwise": 0.0
+  },
+  {
+   "workflow": "W4",
+   "device_b": "rtx3090",
+   "rel_l2_median": 0.0036141660326443783,
+   "rel_l2_max": 0.0047718939837100086,
+   "n": 10,
+   "bitwise": 0.0
+  },
+  {
+   "workflow": "W5",
+   "device_b": "rtx3090",
+   "rel_l2_median": 0.10989839009968638,
+   "rel_l2_max": 0.22197963657756836,
+   "n": 20,
+   "bitwise": 0.0
+  },
+  {
+   "workflow": "W2",
+   "device_b": "rtx4090",
+   "rel_l2_median": 0.002379763741907655,
+   "rel_l2_max": 0.0037992597595780816,
+   "n": 20,
+   "bitwise": 0.0
+  },
+  {
+   "workflow": "W4",
+   "device_b": "rtx4090",
+   "rel_l2_median": 0.003654922025590763,
+   "rel_l2_max": 0.004722681211155561,
+   "n": 10,
+   "bitwise": 0.0
+  },
+  {
+   "workflow": "W5",
+   "device_b": "rtx4090",
+   "rel_l2_median": 0.10737613248699503,
+   "rel_l2_max": 0.2027675741050039,
+   "n": 20,
+   "bitwise": 0.0
+  },
+  {
+   "workflow": "W2",
+   "device_b": "spark1",
+   "rel_l2_median": 0.00192863706607312,
+   "rel_l2_max": 0.00415157970862974,
+   "n": 20,
+   "bitwise": 0.0
+  },
+  {
+   "workflow": "W4",
+   "device_b": "spark1",
+   "rel_l2_median": 0.0035989314504498923,
+   "rel_l2_max": 0.005144201127096099,
+   "n": 10,
+   "bitwise": 0.0
+  },
+  {
+   "workflow": "W5",
+   "device_b": "spark1",
+   "rel_l2_median": 0.10372058731510586,
+   "rel_l2_max": 0.20072418192936897,
+   "n": 20,
+   "bitwise": 0.0
+  }
+ ]
+}

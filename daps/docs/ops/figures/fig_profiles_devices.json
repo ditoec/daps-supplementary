@@ -1,0 +1,192 @@
+[
+ {
+  "label": "rtx3090",
+  "workflow": "W1",
+  "device": "rtx3090",
+  "run_id": "20261130-wpD2-prof-w1-rtx3090-01",
+  "mem_cap_gb": 23.0,
+  "units": 6,
+  "warm_s": 7.9155,
+  "energy_j": 2885.7003778618687
+ },
+ {
+  "label": "rtx3090",
+  "workflow": "W2",
+  "device": "rtx3090",
+  "run_id": "20261130-wpD2-prof-w2-rtx3090-01",
+  "mem_cap_gb": 23.0,
+  "units": 9,
+  "warm_s": 16.1355,
+  "energy_j": 5962.8746108052765
+ },
+ {
+  "label": "rtx3090",
+  "workflow": "W3",
+  "device": "rtx3090",
+  "run_id": "20261130-wpD2-prof-w3-rtx3090-01",
+  "mem_cap_gb": 23.0,
+  "units": 23,
+  "warm_s": 32.216,
+  "energy_j": 11714.609526750864
+ },
+ {
+  "label": "rtx3090",
+  "workflow": "W4",
+  "device": "rtx3090",
+  "run_id": "20261130-wpD2-prof-w4-rtx3090-01",
+  "mem_cap_gb": 23.0,
+  "units": 11,
+  "warm_s": 62.296,
+  "energy_j": 19056.913435389677
+ },
+ {
+  "label": "rtx3090",
+  "workflow": "W5",
+  "device": "rtx3090",
+  "run_id": "20261130-wpD2-prof-w5-rtx3090-01",
+  "mem_cap_gb": 23.0,
+  "units": 6,
+  "warm_s": 4.723999999999999,
+  "energy_j": 1699.9687726407453
+ },
+ {
+  "label": "rtx4090",
+  "workflow": "W1",
+  "device": "rtx4090",
+  "run_id": "20261130-wpD2-prof-w1-rtx4090-01",
+  "mem_cap_gb": 23.0,
+  "units": 6,
+  "warm_s": 4.7055,
+  "energy_j": 1815.145184267858
+ },
+ {
+  "label": "rtx4090",
+  "workflow": "W2",
+  "device": "rtx4090",
+  "run_id": "20261130-wpD2-prof-w2-rtx4090-01",
+  "mem_cap_gb": 23.0,
+  "units": 9,
+  "warm_s": 8.694,
+  "energy_j": 3472.482968017854
+ },
+ {
+  "label": "rtx4090",
+  "workflow": "W3",
+  "device": "rtx4090",
+  "run_id": "20261130-wpD2-prof-w3-rtx4090-01",
+  "mem_cap_gb": 23.0,
+  "units": 23,
+  "warm_s": 21.308,
+  "energy_j": 7339.982719828925
+ },
+ {
+  "label": "rtx4090",
+  "workflow": "W4",
+  "device": "rtx4090",
+  "run_id": "20261130-wpD2-prof-w4-rtx4090-01",
+  "mem_cap_gb": 23.0,
+  "units": 11,
+  "warm_s": 45.912,
+  "energy_j": 11964.041744881506
+ },
+ {
+  "label": "rtx4090",
+  "workflow": "W5",
+  "device": "rtx4090",
+  "run_id": "20261130-wpD2-prof-w5-rtx4090-01",
+  "mem_cap_gb": 23.0,
+  "units": 6,
+  "warm_s": 2.7595,
+  "energy_j": 1095.0382834770703
+ },
+ {
+  "label": "rtx5090",
+  "workflow": "W1",
+  "device": "rtx5090",
+  "run_id": "20261130-wpD2-prof-w1-rtx5090-01",
+  "mem_cap_gb": 31.0,
+  "units": 6,
+  "warm_s": 3.0029999999999997,
+  "energy_j": 1564.0137712535177
+ },
+ {
+  "label": "rtx5090",
+  "workflow": "W2",
+  "device": "rtx5090",
+  "run_id": "20261130-wpD2-prof-w2-rtx5090-01",
+  "mem_cap_gb": 31.0,
+  "units": 9,
+  "warm_s": 5.9475,
+  "energy_j": 3258.1724677687944
+ },
+ {
+  "label": "rtx5090",
+  "workflow": "W3",
+  "device": "rtx5090",
+  "run_id": "20261130-wpD2-prof-w3-rtx5090-01",
+  "mem_cap_gb": 31.0,
+  "units": 23,
+  "warm_s": 13.477,
+  "energy_j": 6432.294122311853
+ },
+ {
+  "label": "rtx5090",
+  "workflow": "W4",
+  "device": "rtx5090",
+  "run_id": "20261130-wpD2-prof-w4-rtx5090-01",
+  "mem_cap_gb": 31.0,
+  "units": 11,
+  "warm_s": 32.0895,
+  "energy_j": 10534.070802508357
+ },
+ {
+  "label": "rtx5090",
+  "workflow": "W5",
+  "device": "rtx5090",
+  "run_id": "20261130-wpD2-prof-w5-rtx5090-01",
+  "mem_cap_gb": 31.0,
+  "units": 6,
+  "warm_s": 1.8755,
+  "energy_j": 955.5261246635037
+ },
+ {
+  "label": "spark",
+  "workflow": "W1",
+  "device": "spark6",
+  "run_id": "20261130-wpD2-prof-w1-c32-spark6-01",
+  "mem_cap_gb": 32.0,
+  "units": 6,
+  "warm_s": 12.271500000000001,
+  "energy_j": 1083.121038312767
+ },
+ {
+  "label": "spark",
+  "workflow": "W2",
+  "device": "spark4",
+  "run_id": "20261130-wpD2-prof-w2-c32-spark4-01",
+  "mem_cap_gb": 32.0,
+  "units": 9,
+  "warm_s": 23.159,
+  "energy_j": 2030.4014712060796
+ },
+ {
+  "label": "spark",
+  "workflow": "W3",
+  "device": "spark6",
+  "run_id": "20261130-wpD2-prof-w3-c32-spark6-01",
+  "mem_cap_gb": 32.0,
+  "units": 23,
+  "warm_s": 50.4215,
+  "energy_j": 4376.844670945929
+ },
+ {
+  "label": "spark",
+  "workflow": "W4",
+  "device": "spark4",
+  "run_id": "20261130-wpD2-prof-w4-c32-spark4-01",
+  "mem_cap_gb": 32.0,
+  "units": 11,
+  "warm_s": 88.533,
+  "energy_j": 5800.081081145103
+ }
+]

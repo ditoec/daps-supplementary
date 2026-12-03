@@ -1,0 +1,227 @@
+{
+ "schema": "daps.analysis/v0-draft",
+ "run_ids": [
+  "20261201-wpD3-d3-rc-mid-sampler-w4-c32-d-01",
+  "20261201-wpD3-d3-rc-mid-upscale-w4-c32-d-01",
+  "20261201-wpD3-d3-rc-mid-vae-w4-c32-d-01"
+ ],
+ "generated_by": {
+  "script": "daps/analysis/reclaim.py",
+  "commit": "8722fe3cdf3177650113dc7f602d25187eb690cd"
+ },
+ "freeze_sha256": "7014c5d1bff7227453c954c9cc562cbacf77c21a64bb8f24269470507de384b8",
+ "evidence_level": "testbed",
+ "rows": [
+  {
+   "point": "mid-VAE",
+   "time_to_yield_s_median": 0.0041572097688913345,
+   "time_to_yield_s_p95": 0.0057292643934488295,
+   "work_lost_s_median": 46.48125175014138,
+   "replacement_delay_s_median": 2.6598025332204998,
+   "payments_correct_fraction": null,
+   "n": 5
+  },
+  {
+   "point": "mid-sampler",
+   "time_to_yield_s_median": 0.003563986625522375,
+   "time_to_yield_s_p95": 0.003615746088325977,
+   "work_lost_s_median": 8.564238499384373,
+   "replacement_delay_s_median": 2.6443231981247663,
+   "payments_correct_fraction": null,
+   "n": 5
+  },
+  {
+   "point": "mid-upscale",
+   "time_to_yield_s_median": 0.005034872330725193,
+   "time_to_yield_s_p95": 0.007055769301950931,
+   "work_lost_s_median": 64.65255212318152,
+   "replacement_delay_s_median": 2.673418371938169,
+   "payments_correct_fraction": null,
+   "n": 5
+  }
+ ],
+ "memory_yield": {
+  "worker_run": "20261201-wpD3-serve-c32-spark4-01",
+  "method": "The coordinator's ``time_to_yield_s`` is how long its ``/interrupt`` + ``/free`` calls took to return\n(ComfyUI acts on both asynchronously), so it is not when the memory was free. Here, per ``reclaimed`` event of\nthe given runs, the reclaimed worker's container memory (``gpu_mem_host.csv`` of its serve run, sampled every\n0.5 s on the host) is read: memory just before the event, the minimum in the 60 s after it, and the time from\nthe event until memory first falls within 1 GiB of that minimum (resolution 0.5 s; the coordinator ran on the\nsame host, so the clocks agree). Writes the rows and per-point median / p95 / max under ``memory_yield``.",
+  "rows": [
+   {
+    "run_id": "20261201-wpD3-d3-rc-mid-sampler-w4-c32-d-01",
+    "point": "mid-sampler",
+    "provider": "spark4",
+    "t": "2026-12-01T10:11:48.786+00:00",
+    "mem_before_mib": 9727,
+    "mem_min_after_mib": 351,
+    "yield_s": 0.5520000457763672,
+    "api_time_to_yield_s": 0.003563986625522375
+   },
+   {
+    "run_id": "20261201-wpD3-d3-rc-mid-sampler-w4-c32-d-01",
+    "point": "mid-sampler",
+    "provider": "spark4",
+    "t": "2026-12-01T10:13:36.020+00:00",
+    "mem_before_mib": 9727,
+    "mem_min_after_mib": 351,
+    "yield_s": 0.5659999847412109,
+    "api_time_to_yield_s": 0.0027678897604346275
+   },
+   {
+    "run_id": "20261201-wpD3-d3-rc-mid-sampler-w4-c32-d-01",
+    "point": "mid-sampler",
+    "provider": "spark4",
+    "t": "2026-12-01T10:15:19.576+00:00",
+    "mem_before_mib": 9727,
+    "mem_min_after_mib": 351,
+    "yield_s": 0.48200011253356934,
+    "api_time_to_yield_s": 0.003274402115494013
+   },
+   {
+    "run_id": "20261201-wpD3-d3-rc-mid-sampler-w4-c32-d-01",
+    "point": "mid-sampler",
+    "provider": "spark4",
+    "t": "2026-12-01T10:17:02.716+00:00",
+    "mem_before_mib": 9727,
+    "mem_min_after_mib": 351,
+    "yield_s": 0.8639998435974121,
+    "api_time_to_yield_s": 0.0036162580363452435
+   },
+   {
+    "run_id": "20261201-wpD3-d3-rc-mid-sampler-w4-c32-d-01",
+    "point": "mid-sampler",
+    "provider": "spark4",
+    "t": "2026-12-01T10:18:46.441+00:00",
+    "mem_before_mib": 9727,
+    "mem_min_after_mib": 351,
+    "yield_s": 0.5929999351501465,
+    "api_time_to_yield_s": 0.003613698296248913
+   },
+   {
+    "run_id": "20261201-wpD3-d3-rc-mid-upscale-w4-c32-d-01",
+    "point": "mid-upscale",
+    "provider": "spark4",
+    "t": "2026-12-01T10:33:13.376+00:00",
+    "mem_before_mib": 13793,
+    "mem_min_after_mib": 353,
+    "yield_s": 2.7239999771118164,
+    "api_time_to_yield_s": 0.006229083053767681
+   },
+   {
+    "run_id": "20261201-wpD3-d3-rc-mid-upscale-w4-c32-d-01",
+    "point": "mid-upscale",
+    "provider": "spark4",
+    "t": "2026-12-01T10:35:53.129+00:00",
+    "mem_before_mib": 13825,
+    "mem_min_after_mib": 353,
+    "yield_s": 2.558000087738037,
+    "api_time_to_yield_s": 0.005034872330725193
+   },
+   {
+    "run_id": "20261201-wpD3-d3-rc-mid-upscale-w4-c32-d-01",
+    "point": "mid-upscale",
+    "provider": "spark4",
+    "t": "2026-12-01T10:38:32.459+00:00",
+    "mem_before_mib": 13825,
+    "mem_min_after_mib": 353,
+    "yield_s": 2.1609997749328613,
+    "api_time_to_yield_s": 0.0029862448573112488
+   },
+   {
+    "run_id": "20261201-wpD3-d3-rc-mid-upscale-w4-c32-d-01",
+    "point": "mid-upscale",
+    "provider": "spark4",
+    "t": "2026-12-01T10:41:10.931+00:00",
+    "mem_before_mib": 13793,
+    "mem_min_after_mib": 353,
+    "yield_s": 2.3259999752044678,
+    "api_time_to_yield_s": 0.0033420687541365623
+   },
+   {
+    "run_id": "20261201-wpD3-d3-rc-mid-upscale-w4-c32-d-01",
+    "point": "mid-upscale",
+    "provider": "spark4",
+    "t": "2026-12-01T10:43:50.911+00:00",
+    "mem_before_mib": 13793,
+    "mem_min_after_mib": 353,
+    "yield_s": 2.257999897003174,
+    "api_time_to_yield_s": 0.007262440863996744
+   },
+   {
+    "run_id": "20261201-wpD3-d3-rc-mid-vae-w4-c32-d-01",
+    "point": "mid-VAE",
+    "provider": "spark4",
+    "t": "2026-12-01T10:21:08.676+00:00",
+    "mem_before_mib": 10751,
+    "mem_min_after_mib": 353,
+    "yield_s": 0.437999963760376,
+    "api_time_to_yield_s": 0.004137155134230852
+   },
+   {
+    "run_id": "20261201-wpD3-d3-rc-mid-vae-w4-c32-d-01",
+    "point": "mid-VAE",
+    "provider": "spark4",
+    "t": "2026-12-01T10:23:29.714+00:00",
+    "mem_before_mib": 10657,
+    "mem_min_after_mib": 353,
+    "yield_s": 0.25300002098083496,
+    "api_time_to_yield_s": 0.005964213982224464
+   },
+   {
+    "run_id": "20261201-wpD3-d3-rc-mid-vae-w4-c32-d-01",
+    "point": "mid-VAE",
+    "provider": "spark4",
+    "t": "2026-12-01T10:25:50.844+00:00",
+    "mem_before_mib": 9761,
+    "mem_min_after_mib": 353,
+    "yield_s": 0.679999828338623,
+    "api_time_to_yield_s": 0.0038470998406410217
+   },
+   {
+    "run_id": "20261201-wpD3-d3-rc-mid-vae-w4-c32-d-01",
+    "point": "mid-VAE",
+    "provider": "spark4",
+    "t": "2026-12-01T10:28:12.452+00:00",
+    "mem_before_mib": 9281,
+    "mem_min_after_mib": 353,
+    "yield_s": 0.6610000133514404,
+    "api_time_to_yield_s": 0.0041572097688913345
+   },
+   {
+    "run_id": "20261201-wpD3-d3-rc-mid-vae-w4-c32-d-01",
+    "point": "mid-VAE",
+    "provider": "spark4",
+    "t": "2026-12-01T10:30:33.352+00:00",
+    "mem_before_mib": 10657,
+    "mem_min_after_mib": 353,
+    "yield_s": 0.5920000076293945,
+    "api_time_to_yield_s": 0.004789466038346291
+   }
+  ],
+  "per_point": [
+   {
+    "point": "mid-VAE",
+    "n": 5,
+    "yield_s_median": 0.5920000076293945,
+    "yield_s_p95": 0.679999828338623,
+    "yield_s_max": 0.679999828338623
+   },
+   {
+    "point": "mid-sampler",
+    "n": 5,
+    "yield_s_median": 0.5659999847412109,
+    "yield_s_p95": 0.8639998435974121,
+    "yield_s_max": 0.8639998435974121
+   },
+   {
+    "point": "mid-upscale",
+    "n": 5,
+    "yield_s_median": 2.3259999752044678,
+    "yield_s_p95": 2.7239999771118164,
+    "yield_s_max": 2.7239999771118164
+   }
+  ],
+  "all": {
+   "n": 15,
+   "p95": 2.558000087738037,
+   "max": 2.7239999771118164
+  }
+ }
+}

@@ -1,0 +1,512 @@
+{
+ "schema": "daps.profiles/v1",
+ "evidence_level": "testbed",
+ "nodes": {
+  "W2/5": {
+   "rtx4090": {
+    "exec_s": 0.001,
+    "exec_s_iqr": 0.00075,
+    "cold_s": 0.009,
+    "cold_s_iqr": 0.018,
+    "load_s": 0.008,
+    "energy_j": 10.953376189080881,
+    "energy_j_iqr": 0.04467478027887495,
+    "peak_mem_gb": 0.40625,
+    "out_bytes": 262480,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "5"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w2-c16-pod2-01"
+   }
+  },
+  "W2/6": {
+   "rtx4090": {
+    "exec_s": 0.001,
+    "exec_s_iqr": 0.00075,
+    "cold_s": 1.292,
+    "cold_s_iqr": 0.798,
+    "load_s": 1.2910000000000001,
+    "energy_j": 11.419502722500846,
+    "energy_j_iqr": 0.16334054267510112,
+    "peak_mem_gb": 2.072265625,
+    "out_bytes": 636304,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "6"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w2-c16-pod2-01"
+   }
+  },
+  "W2/7": {
+   "rtx4090": {
+    "exec_s": 0.002,
+    "exec_s_iqr": 0.00875,
+    "cold_s": 1.0695000000000001,
+    "cold_s_iqr": 0.20850000000000013,
+    "load_s": 1.0675000000000001,
+    "energy_j": 11.581446033541578,
+    "energy_j_iqr": 0.8040030815706896,
+    "peak_mem_gb": 2.072265625,
+    "out_bytes": 636304,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "7"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w2-c16-pod2-01"
+   }
+  },
+  "W2/15": {
+   "rtx4090": {
+    "exec_s": 0.001,
+    "exec_s_iqr": 0.0,
+    "cold_s": 0.982,
+    "cold_s_iqr": 0.33899999999999997,
+    "load_s": 0.981,
+    "energy_j": 11.268111214307106,
+    "energy_j_iqr": 0.0917752727097696,
+    "peak_mem_gb": 1.853515625,
+    "out_bytes": 399832,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "15"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w2-c16-pod2-01"
+   }
+  },
+  "W2/16": {
+   "rtx4090": {
+    "exec_s": 0.0015,
+    "exec_s_iqr": 0.001,
+    "cold_s": 0.805,
+    "cold_s_iqr": 0.02100000000000013,
+    "load_s": 0.8035000000000001,
+    "energy_j": 11.34009189463104,
+    "energy_j_iqr": 0.17392670923436349,
+    "peak_mem_gb": 1.853515625,
+    "out_bytes": 399832,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "16"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w2-c16-pod2-01"
+   }
+  },
+  "W2/3": {
+   "rtx4090": {
+    "exec_s": 3.5695,
+    "exec_s_iqr": 0.07475000000000032,
+    "cold_s": 6.209,
+    "cold_s_iqr": 0.32400000000000073,
+    "load_s": 2.6394999999999995,
+    "energy_j": 1598.403830435635,
+    "energy_j_iqr": 203.89898426249988,
+    "peak_mem_gb": 5.744140625,
+    "out_bytes": 262768,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "3"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w2-c16-pod2-01"
+   }
+  },
+  "W2/10": {
+   "rtx4090": {
+    "exec_s": 3.6125,
+    "exec_s_iqr": 0.007499999999999396,
+    "cold_s": 5.7645,
+    "cold_s_iqr": 0.19350000000000023,
+    "load_s": 2.152,
+    "energy_j": 1599.0567143319156,
+    "energy_j_iqr": 112.31963693359899,
+    "peak_mem_gb": 7.375,
+    "out_bytes": 262456,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "10"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w2-c16-pod2-01"
+   }
+  },
+  "W2/8": {
+   "rtx4090": {
+    "exec_s": 0.233,
+    "exec_s_iqr": 0.010999999999999982,
+    "cold_s": 0.435,
+    "cold_s_iqr": 0.11099999999999988,
+    "load_s": 0.20199999999999999,
+    "energy_j": 62.095069869774164,
+    "energy_j_iqr": 12.355806711023426,
+    "peak_mem_gb": 11.978515625,
+    "out_bytes": 12583224,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "8"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w2-c16-pod2-01"
+   }
+  },
+  "W2/9": {
+   "rtx4090": {
+    "exec_s": 0.123,
+    "exec_s_iqr": 0.002250000000000002,
+    "cold_s": 0.1235,
+    "cold_s_iqr": 0.0015000000000000013,
+    "load_s": 0.0005000000000000004,
+    "energy_j": 14.535252879753244,
+    "energy_j_iqr": 0.011006216618699938,
+    "peak_mem_gb": 10.890625,
+    "out_bytes": 12583224,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "9"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w2-c16-pod2-01"
+   }
+  },
+  "W4/1": {
+   "rtx4090": {
+    "exec_s": 0.003,
+    "exec_s_iqr": 0.0007499999999999998,
+    "cold_s": 0.053000000000000005,
+    "cold_s_iqr": 0.04200000000000001,
+    "load_s": 0.05,
+    "energy_j": 11.464603003034135,
+    "energy_j_iqr": 0.012662947544596292,
+    "peak_mem_gb": 0.40625,
+    "out_bytes": 12599904,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "1"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w4-c16-pod2-01"
+   }
+  },
+  "W4/5": {
+   "rtx4090": {
+    "exec_s": 0.001,
+    "exec_s_iqr": 0.0,
+    "cold_s": 0.003,
+    "cold_s_iqr": 0.0,
+    "load_s": 0.002,
+    "energy_j": 11.405991503342342,
+    "energy_j_iqr": 0.017204060385029862,
+    "peak_mem_gb": 0.40625,
+    "out_bytes": 262480,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "5"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w4-c16-pod2-01"
+   }
+  },
+  "W4/6": {
+   "rtx4090": {
+    "exec_s": 0.001,
+    "exec_s_iqr": 0.00075,
+    "cold_s": 1.1520000000000001,
+    "cold_s_iqr": 0.04499999999999993,
+    "load_s": 1.1510000000000002,
+    "energy_j": 11.991622966409043,
+    "energy_j_iqr": 0.09508822363444658,
+    "peak_mem_gb": 2.072265625,
+    "out_bytes": 636304,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "6"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w4-c16-pod2-01"
+   }
+  },
+  "W4/7": {
+   "rtx4090": {
+    "exec_s": 0.001,
+    "exec_s_iqr": 0.0,
+    "cold_s": 1.171,
+    "cold_s_iqr": 0.399,
+    "load_s": 1.1700000000000002,
+    "energy_j": 11.97367634248687,
+    "energy_j_iqr": 0.12485545364906692,
+    "peak_mem_gb": 2.087890625,
+    "out_bytes": 636304,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "7"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w4-c16-pod2-01"
+   }
+  },
+  "W4/2": {
+   "rtx4090": {
+    "exec_s": 0.0445,
+    "exec_s_iqr": 0.0040000000000000036,
+    "cold_s": 0.13949999999999999,
+    "cold_s_iqr": 0.3075,
+    "load_s": 0.09499999999999999,
+    "energy_j": 11.855477681437417,
+    "energy_j_iqr": 0.09489574604765494,
+    "peak_mem_gb": 0.541015625,
+    "out_bytes": 12583224,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "2"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w4-c16-pod2-01"
+   }
+  },
+  "W4/3": {
+   "rtx4090": {
+    "exec_s": 5.16,
+    "exec_s_iqr": 0.23625000000000007,
+    "cold_s": 9.268999999999998,
+    "cold_s_iqr": 1.1400000000000006,
+    "load_s": 4.108999999999998,
+    "energy_j": 2270.641448089959,
+    "energy_j_iqr": 205.10472806322878,
+    "peak_mem_gb": 8.15625,
+    "out_bytes": 262768,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "21",
+     "3"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w4-c16-pod2-01"
+   }
+  },
+  "W4/21": {
+   "rtx4090": {
+    "exec_s": 0.0,
+    "unit": [
+     "21",
+     "3"
+    ],
+    "profiled_with": "3",
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w4-c16-pod2-01"
+   }
+  },
+  "W4/22": {
+   "rtx4090": {
+    "exec_s": 0.0055,
+    "exec_s_iqr": 0.001,
+    "cold_s": 0.0045000000000000005,
+    "cold_s_iqr": 0.0015000000000000005,
+    "load_s": -0.0009999999999999992,
+    "energy_j": 15.253886710139145,
+    "energy_j_iqr": 0.3250920911280737,
+    "peak_mem_gb": 8.658203125,
+    "out_bytes": 1048888,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "22"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w4-c16-pod2-01"
+   }
+  },
+  "W4/23": {
+   "rtx4090": {
+    "exec_s": 11.096,
+    "exec_s_iqr": 0.031500000000001194,
+    "cold_s": 13.136,
+    "cold_s_iqr": 0.0,
+    "load_s": 2.039999999999999,
+    "energy_j": 4941.643593291667,
+    "energy_j_iqr": 46.969510083130444,
+    "peak_mem_gb": 7.783203125,
+    "out_bytes": 1048888,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "23"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w4-c16-pod2-01"
+   }
+  },
+  "W4/8": {
+   "rtx4090": {
+    "exec_s": 1.061,
+    "exec_s_iqr": 0.0527500000000003,
+    "cold_s": 1.116,
+    "cold_s_iqr": 0.03599999999999981,
+    "load_s": 0.05500000000000016,
+    "energy_j": 282.4680750304586,
+    "energy_j_iqr": 15.059086420483766,
+    "peak_mem_gb": 11.3671875,
+    "out_bytes": 50331960,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "8"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w4-c16-pod2-01"
+   }
+  },
+  "W4/26": {
+   "rtx4090": {
+    "exec_s": 11.2075,
+    "exec_s_iqr": 0.21749999999999758,
+    "cold_s": 11.6415,
+    "cold_s_iqr": 0.4184999999999981,
+    "load_s": 0.43400000000000105,
+    "energy_j": 3091.9629863776213,
+    "energy_j_iqr": 21.114228603334595,
+    "peak_mem_gb": 6.634765625,
+    "out_bytes": 805306680,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "26"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w4-c16-pod2-01"
+   }
+  },
+  "W4/9": {
+   "rtx4090": {
+    "exec_s": 23.347,
+    "exec_s_iqr": 12.974000000000004,
+    "cold_s": 40.3855,
+    "cold_s_iqr": 45.208499999999994,
+    "load_s": 17.0385,
+    "energy_j": 298.8361804220185,
+    "energy_j_iqr": 161.85605653229402,
+    "peak_mem_gb": 7.76171875,
+    "out_bytes": 805306680,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "9"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD3-h2x-prof-w4-c16-pod2-01"
+   }
+  }
+ },
+ "models": {
+  "sd_xl_base_1.0.safetensors": {
+   "size_gb": 6.9381,
+   "load_s": {
+    "rtx4090": 3.019905416904128
+   }
+  },
+  "sd_xl_refiner_1.0.safetensors": {
+   "size_gb": 6.076,
+   "load_s": {
+    "rtx4090": 2.152
+   }
+  },
+  "controlnet-canny-sdxl-1.0.fp16.safetensors": {
+   "size_gb": 2.5021,
+   "load_s": {
+    "rtx4090": 1.0890945830958696
+   }
+  },
+  "sdxl_vae.safetensors": {
+   "size_gb": 0.3346,
+   "load_s": {
+    "rtx4090": 0.20199999999999999
+   }
+  },
+  "ae.safetensors": {
+   "size_gb": 0.3353,
+   "load_s": {}
+  },
+  "RealESRGAN_x4plus.pth": {
+   "size_gb": 0.067,
+   "load_s": {
+    "rtx4090": 0.43400000000000105
+   }
+  },
+  "taesdxl_decoder.pth": {
+   "size_gb": 0.0049,
+   "load_s": {}
+  },
+  "taesdxl_encoder.pth": {
+   "size_gb": 0.0049,
+   "load_s": {}
+  },
+  "clip_l.safetensors": {
+   "size_gb": 0.2461,
+   "load_s": {}
+  },
+  "t5xxl_fp16.safetensors": {
+   "size_gb": 9.7878,
+   "load_s": {}
+  },
+  "flux1-schnell.safetensors": {
+   "size_gb": 23.7825,
+   "load_s": {}
+  }
+ },
+ "outputs": {
+  "W2/5.0": 262480,
+  "W2/6.0": 636304,
+  "W2/7.0": 636304,
+  "W2/15.0": 399832,
+  "W2/16.0": 399832,
+  "W2/3.0": 262768,
+  "W2/10.0": 262456,
+  "W2/8.0": 12583224,
+  "W2/9.0": 12583224,
+  "W4/1.0": 12599904,
+  "W4/5.0": 262480,
+  "W4/6.0": 636304,
+  "W4/7.0": 636304,
+  "W4/2.0": 12583224,
+  "W4/3.0": 262768,
+  "W4/22.0": 1048888,
+  "W4/23.0": 1048888,
+  "W4/8.0": 50331960,
+  "W4/26.0": 805306680,
+  "W4/9.0": 805306680
+ },
+ "sources": [
+  {
+   "run_id": "20261201-wpD3-h2x-prof-w2-c16-pod2-01",
+   "device": "rtx4090",
+   "as": "rtx4090",
+   "mem_cap_gb": 16.0
+  },
+  {
+   "run_id": "20261201-wpD3-h2x-prof-w4-c16-pod2-01",
+   "device": "rtx4090",
+   "as": "rtx4090",
+   "mem_cap_gb": 16.0
+  }
+ ],
+ "method": "merged by tools/merge_profiles.py: device keys mapped, first run per key/device kept; model load_s = largest size-weighted share of a unit's cold-minus-warm time"
+}

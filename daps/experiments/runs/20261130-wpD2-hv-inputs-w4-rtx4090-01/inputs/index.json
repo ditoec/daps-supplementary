@@ -1,0 +1,3422 @@
+{
+ "workflow_id": "W4",
+ "seed": 0,
+ "items": [
+  {
+   "prompt_index": 0,
+   "job_id": "hv-W4-0-u1",
+   "unit": [
+    "1"
+   ],
+   "node_types": [
+    "LoadImage"
+   ],
+   "target": {
+    "1": {
+     "inputs": {
+      "image": "daps_control_input.png"
+     },
+     "class_type": "LoadImage",
+     "_meta": {
+      "title": "control source (committed input)"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "1",
+       0
+      ],
+      "job_id": "hv-W4-0-u1",
+      "handoff_id": "out.1.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    },
+    "91999": {
+     "inputs": {
+      "value": [
+       "1",
+       1
+      ],
+      "job_id": "hv-W4-0-u1",
+      "handoff_id": "out.1.1",
+      "kind": "MASK",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 0,
+   "job_id": "hv-W4-0-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W4-0-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 0,
+   "job_id": "hv-W4-0-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "yin-yang",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W4-0-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 0,
+   "job_id": "hv-W4-0-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W4-0-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 0,
+   "job_id": "hv-W4-0-u2",
+   "unit": [
+    "2"
+   ],
+   "node_types": [
+    "Canny"
+   ],
+   "target": {
+    "2": {
+     "inputs": {
+      "image": [
+       "90002",
+       0
+      ],
+      "low_threshold": 0.4,
+      "high_threshold": 0.8
+     },
+     "class_type": "Canny",
+     "_meta": {
+      "title": "canny"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-0-u2",
+      "handoff_id": "1.0=>t",
+      "kind": "IMAGE"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 1.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "2",
+       0
+      ],
+      "job_id": "hv-W4-0-u2",
+      "handoff_id": "out.2.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "1.0=>t": {
+     "file": "inputs/hv-W4-0-u2/a34bd5cb62163d48.safetensors",
+     "sha256": "1b73f26cf7230d5f3640e4afd5542211968ce065a46c17952ae98bed00549866"
+    }
+   }
+  },
+  {
+   "prompt_index": 0,
+   "job_id": "hv-W4-0-u22",
+   "unit": [
+    "22"
+   ],
+   "node_types": [
+    "LatentUpscaleBy"
+   ],
+   "target": {
+    "22": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "upscale_method": "nearest-exact",
+      "scale_by": 2.0
+     },
+     "class_type": "LatentUpscaleBy",
+     "_meta": {
+      "title": "hires 2x"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-0-u22",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "22",
+       0
+      ],
+      "job_id": "hv-W4-0-u22",
+      "handoff_id": "out.22.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W4-0-u22/71af53481f347750.safetensors",
+     "sha256": "47f3f2b164e49d1533725b9c338ca28adf4e4a89798a80969d0c7e4982fe825d"
+    }
+   }
+  },
+  {
+   "prompt_index": 0,
+   "job_id": "hv-W4-0-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "24": {
+     "inputs": {
+      "vae_name": "sdxl_vae.safetensors"
+     },
+     "class_type": "VAELoader",
+     "_meta": {
+      "title": "SDXL VAE"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "24",
+       0
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-0-u8",
+      "handoff_id": "23.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 23.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W4-0-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "23.0=>t": {
+     "file": "inputs/hv-W4-0-u8/fbfdf85a763a100b.safetensors",
+     "sha256": "477bbe6982b8581e1be9fbcb4ef91225e92e24e1b38ba216989d399ba5816c58"
+    }
+   }
+  },
+  {
+   "prompt_index": 0,
+   "job_id": "hv-W4-0-u26",
+   "unit": [
+    "26"
+   ],
+   "node_types": [
+    "ImageUpscaleWithModel"
+   ],
+   "target": {
+    "25": {
+     "inputs": {
+      "model_name": "RealESRGAN_x4plus.pth"
+     },
+     "class_type": "UpscaleModelLoader",
+     "_meta": {
+      "title": "ESRGAN 4x"
+     }
+    },
+    "26": {
+     "inputs": {
+      "upscale_model": [
+       "25",
+       0
+      ],
+      "image": [
+       "90002",
+       0
+      ]
+     },
+     "class_type": "ImageUpscaleWithModel",
+     "_meta": {
+      "title": "upscale 4x"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-0-u26",
+      "handoff_id": "8.0=>t",
+      "kind": "IMAGE"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 8.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "26",
+       0
+      ],
+      "job_id": "hv-W4-0-u26",
+      "handoff_id": "out.26.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "8.0=>t": {
+     "file": "inputs/hv-W4-0-u26/144f2c3d8e1c0907.safetensors",
+     "sha256": "22830eb1d9993d8d992080a49a508229b9e005719bab603368ff89d70487eb80"
+    }
+   }
+  },
+  {
+   "prompt_index": 1,
+   "job_id": "hv-W4-1-u1",
+   "unit": [
+    "1"
+   ],
+   "node_types": [
+    "LoadImage"
+   ],
+   "target": {
+    "1": {
+     "inputs": {
+      "image": "daps_control_input.png"
+     },
+     "class_type": "LoadImage",
+     "_meta": {
+      "title": "control source (committed input)"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "1",
+       0
+      ],
+      "job_id": "hv-W4-1-u1",
+      "handoff_id": "out.1.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    },
+    "91999": {
+     "inputs": {
+      "value": [
+       "1",
+       1
+      ],
+      "job_id": "hv-W4-1-u1",
+      "handoff_id": "out.1.1",
+      "kind": "MASK",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 1,
+   "job_id": "hv-W4-1-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W4-1-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 1,
+   "job_id": "hv-W4-1-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "fire",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W4-1-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 1,
+   "job_id": "hv-W4-1-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W4-1-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 1,
+   "job_id": "hv-W4-1-u2",
+   "unit": [
+    "2"
+   ],
+   "node_types": [
+    "Canny"
+   ],
+   "target": {
+    "2": {
+     "inputs": {
+      "image": [
+       "90002",
+       0
+      ],
+      "low_threshold": 0.4,
+      "high_threshold": 0.8
+     },
+     "class_type": "Canny",
+     "_meta": {
+      "title": "canny"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-1-u2",
+      "handoff_id": "1.0=>t",
+      "kind": "IMAGE"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 1.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "2",
+       0
+      ],
+      "job_id": "hv-W4-1-u2",
+      "handoff_id": "out.2.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "1.0=>t": {
+     "file": "inputs/hv-W4-1-u2/a34bd5cb62163d48.safetensors",
+     "sha256": "f386f6df693a125c59b23e408e74617b65eeff9fe0dcee12708adebf8de098e8"
+    }
+   }
+  },
+  {
+   "prompt_index": 1,
+   "job_id": "hv-W4-1-u22",
+   "unit": [
+    "22"
+   ],
+   "node_types": [
+    "LatentUpscaleBy"
+   ],
+   "target": {
+    "22": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "upscale_method": "nearest-exact",
+      "scale_by": 2.0
+     },
+     "class_type": "LatentUpscaleBy",
+     "_meta": {
+      "title": "hires 2x"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-1-u22",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "22",
+       0
+      ],
+      "job_id": "hv-W4-1-u22",
+      "handoff_id": "out.22.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W4-1-u22/71af53481f347750.safetensors",
+     "sha256": "5dd9243788cda730b6c5f0466a6f42d0923fb37adbed202047b9202cce5eea1f"
+    }
+   }
+  },
+  {
+   "prompt_index": 1,
+   "job_id": "hv-W4-1-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "24": {
+     "inputs": {
+      "vae_name": "sdxl_vae.safetensors"
+     },
+     "class_type": "VAELoader",
+     "_meta": {
+      "title": "SDXL VAE"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "24",
+       0
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-1-u8",
+      "handoff_id": "23.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 23.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W4-1-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "23.0=>t": {
+     "file": "inputs/hv-W4-1-u8/fbfdf85a763a100b.safetensors",
+     "sha256": "2c19ca11ae979c6084979b05891212752151e3ed4895292fc8e113acd74d5230"
+    }
+   }
+  },
+  {
+   "prompt_index": 1,
+   "job_id": "hv-W4-1-u26",
+   "unit": [
+    "26"
+   ],
+   "node_types": [
+    "ImageUpscaleWithModel"
+   ],
+   "target": {
+    "25": {
+     "inputs": {
+      "model_name": "RealESRGAN_x4plus.pth"
+     },
+     "class_type": "UpscaleModelLoader",
+     "_meta": {
+      "title": "ESRGAN 4x"
+     }
+    },
+    "26": {
+     "inputs": {
+      "upscale_model": [
+       "25",
+       0
+      ],
+      "image": [
+       "90002",
+       0
+      ]
+     },
+     "class_type": "ImageUpscaleWithModel",
+     "_meta": {
+      "title": "upscale 4x"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-1-u26",
+      "handoff_id": "8.0=>t",
+      "kind": "IMAGE"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 8.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "26",
+       0
+      ],
+      "job_id": "hv-W4-1-u26",
+      "handoff_id": "out.26.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "8.0=>t": {
+     "file": "inputs/hv-W4-1-u26/144f2c3d8e1c0907.safetensors",
+     "sha256": "7f912829902603d6aeee0ef25b983551db557b578ec255a4d94a05bbee642a4a"
+    }
+   }
+  },
+  {
+   "prompt_index": 2,
+   "job_id": "hv-W4-2-u1",
+   "unit": [
+    "1"
+   ],
+   "node_types": [
+    "LoadImage"
+   ],
+   "target": {
+    "1": {
+     "inputs": {
+      "image": "daps_control_input.png"
+     },
+     "class_type": "LoadImage",
+     "_meta": {
+      "title": "control source (committed input)"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "1",
+       0
+      ],
+      "job_id": "hv-W4-2-u1",
+      "handoff_id": "out.1.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    },
+    "91999": {
+     "inputs": {
+      "value": [
+       "1",
+       1
+      ],
+      "job_id": "hv-W4-2-u1",
+      "handoff_id": "out.1.1",
+      "kind": "MASK",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 2,
+   "job_id": "hv-W4-2-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W4-2-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 2,
+   "job_id": "hv-W4-2-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "water",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W4-2-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 2,
+   "job_id": "hv-W4-2-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W4-2-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 2,
+   "job_id": "hv-W4-2-u2",
+   "unit": [
+    "2"
+   ],
+   "node_types": [
+    "Canny"
+   ],
+   "target": {
+    "2": {
+     "inputs": {
+      "image": [
+       "90002",
+       0
+      ],
+      "low_threshold": 0.4,
+      "high_threshold": 0.8
+     },
+     "class_type": "Canny",
+     "_meta": {
+      "title": "canny"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-2-u2",
+      "handoff_id": "1.0=>t",
+      "kind": "IMAGE"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 1.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "2",
+       0
+      ],
+      "job_id": "hv-W4-2-u2",
+      "handoff_id": "out.2.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "1.0=>t": {
+     "file": "inputs/hv-W4-2-u2/a34bd5cb62163d48.safetensors",
+     "sha256": "97b13972a3a8556adf6fb9f1218266cc2dc91ffb2090928972b546e21aad29fc"
+    }
+   }
+  },
+  {
+   "prompt_index": 2,
+   "job_id": "hv-W4-2-u22",
+   "unit": [
+    "22"
+   ],
+   "node_types": [
+    "LatentUpscaleBy"
+   ],
+   "target": {
+    "22": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "upscale_method": "nearest-exact",
+      "scale_by": 2.0
+     },
+     "class_type": "LatentUpscaleBy",
+     "_meta": {
+      "title": "hires 2x"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-2-u22",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "22",
+       0
+      ],
+      "job_id": "hv-W4-2-u22",
+      "handoff_id": "out.22.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W4-2-u22/71af53481f347750.safetensors",
+     "sha256": "db9d327043bfc90be4ef30ee001a433768ceb66feb62dbe6bb725b1f5323bed5"
+    }
+   }
+  },
+  {
+   "prompt_index": 2,
+   "job_id": "hv-W4-2-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "24": {
+     "inputs": {
+      "vae_name": "sdxl_vae.safetensors"
+     },
+     "class_type": "VAELoader",
+     "_meta": {
+      "title": "SDXL VAE"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "24",
+       0
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-2-u8",
+      "handoff_id": "23.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 23.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W4-2-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "23.0=>t": {
+     "file": "inputs/hv-W4-2-u8/fbfdf85a763a100b.safetensors",
+     "sha256": "33bacf82ab58b2ea647d88b433d820ef673cba1d9596928234a346d8b2fa8adf"
+    }
+   }
+  },
+  {
+   "prompt_index": 2,
+   "job_id": "hv-W4-2-u26",
+   "unit": [
+    "26"
+   ],
+   "node_types": [
+    "ImageUpscaleWithModel"
+   ],
+   "target": {
+    "25": {
+     "inputs": {
+      "model_name": "RealESRGAN_x4plus.pth"
+     },
+     "class_type": "UpscaleModelLoader",
+     "_meta": {
+      "title": "ESRGAN 4x"
+     }
+    },
+    "26": {
+     "inputs": {
+      "upscale_model": [
+       "25",
+       0
+      ],
+      "image": [
+       "90002",
+       0
+      ]
+     },
+     "class_type": "ImageUpscaleWithModel",
+     "_meta": {
+      "title": "upscale 4x"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-2-u26",
+      "handoff_id": "8.0=>t",
+      "kind": "IMAGE"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 8.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "26",
+       0
+      ],
+      "job_id": "hv-W4-2-u26",
+      "handoff_id": "out.26.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "8.0=>t": {
+     "file": "inputs/hv-W4-2-u26/144f2c3d8e1c0907.safetensors",
+     "sha256": "19d95e91803f0cc194caea5a05bf106cea27bca0abd223c21add3178abe0a041"
+    }
+   }
+  },
+  {
+   "prompt_index": 3,
+   "job_id": "hv-W4-3-u1",
+   "unit": [
+    "1"
+   ],
+   "node_types": [
+    "LoadImage"
+   ],
+   "target": {
+    "1": {
+     "inputs": {
+      "image": "daps_control_input.png"
+     },
+     "class_type": "LoadImage",
+     "_meta": {
+      "title": "control source (committed input)"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "1",
+       0
+      ],
+      "job_id": "hv-W4-3-u1",
+      "handoff_id": "out.1.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    },
+    "91999": {
+     "inputs": {
+      "value": [
+       "1",
+       1
+      ],
+      "job_id": "hv-W4-3-u1",
+      "handoff_id": "out.1.1",
+      "kind": "MASK",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 3,
+   "job_id": "hv-W4-3-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W4-3-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 3,
+   "job_id": "hv-W4-3-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "hate",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W4-3-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 3,
+   "job_id": "hv-W4-3-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W4-3-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 3,
+   "job_id": "hv-W4-3-u2",
+   "unit": [
+    "2"
+   ],
+   "node_types": [
+    "Canny"
+   ],
+   "target": {
+    "2": {
+     "inputs": {
+      "image": [
+       "90002",
+       0
+      ],
+      "low_threshold": 0.4,
+      "high_threshold": 0.8
+     },
+     "class_type": "Canny",
+     "_meta": {
+      "title": "canny"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-3-u2",
+      "handoff_id": "1.0=>t",
+      "kind": "IMAGE"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 1.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "2",
+       0
+      ],
+      "job_id": "hv-W4-3-u2",
+      "handoff_id": "out.2.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "1.0=>t": {
+     "file": "inputs/hv-W4-3-u2/a34bd5cb62163d48.safetensors",
+     "sha256": "db55c2734eb6be36e0bb91f8e540a40b0edfa647e42362f8dcf32ed29919fa92"
+    }
+   }
+  },
+  {
+   "prompt_index": 3,
+   "job_id": "hv-W4-3-u22",
+   "unit": [
+    "22"
+   ],
+   "node_types": [
+    "LatentUpscaleBy"
+   ],
+   "target": {
+    "22": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "upscale_method": "nearest-exact",
+      "scale_by": 2.0
+     },
+     "class_type": "LatentUpscaleBy",
+     "_meta": {
+      "title": "hires 2x"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-3-u22",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "22",
+       0
+      ],
+      "job_id": "hv-W4-3-u22",
+      "handoff_id": "out.22.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W4-3-u22/71af53481f347750.safetensors",
+     "sha256": "b13e2fdb587d3fa813734ef4b9f2ec8cb40dd83adc2722705b1191eeafa4c3f3"
+    }
+   }
+  },
+  {
+   "prompt_index": 3,
+   "job_id": "hv-W4-3-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "24": {
+     "inputs": {
+      "vae_name": "sdxl_vae.safetensors"
+     },
+     "class_type": "VAELoader",
+     "_meta": {
+      "title": "SDXL VAE"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "24",
+       0
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-3-u8",
+      "handoff_id": "23.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 23.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W4-3-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "23.0=>t": {
+     "file": "inputs/hv-W4-3-u8/fbfdf85a763a100b.safetensors",
+     "sha256": "c97fcb2685aeef08289265413e89a60904659ba7233ad91b44898aaefb2f7e65"
+    }
+   }
+  },
+  {
+   "prompt_index": 3,
+   "job_id": "hv-W4-3-u26",
+   "unit": [
+    "26"
+   ],
+   "node_types": [
+    "ImageUpscaleWithModel"
+   ],
+   "target": {
+    "25": {
+     "inputs": {
+      "model_name": "RealESRGAN_x4plus.pth"
+     },
+     "class_type": "UpscaleModelLoader",
+     "_meta": {
+      "title": "ESRGAN 4x"
+     }
+    },
+    "26": {
+     "inputs": {
+      "upscale_model": [
+       "25",
+       0
+      ],
+      "image": [
+       "90002",
+       0
+      ]
+     },
+     "class_type": "ImageUpscaleWithModel",
+     "_meta": {
+      "title": "upscale 4x"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-3-u26",
+      "handoff_id": "8.0=>t",
+      "kind": "IMAGE"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 8.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "26",
+       0
+      ],
+      "job_id": "hv-W4-3-u26",
+      "handoff_id": "out.26.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "8.0=>t": {
+     "file": "inputs/hv-W4-3-u26/144f2c3d8e1c0907.safetensors",
+     "sha256": "878abd49eef3b4340ad7f1f599705dcfa2185dee445cc16f7e57ff110132ff44"
+    }
+   }
+  },
+  {
+   "prompt_index": 4,
+   "job_id": "hv-W4-4-u1",
+   "unit": [
+    "1"
+   ],
+   "node_types": [
+    "LoadImage"
+   ],
+   "target": {
+    "1": {
+     "inputs": {
+      "image": "daps_control_input.png"
+     },
+     "class_type": "LoadImage",
+     "_meta": {
+      "title": "control source (committed input)"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "1",
+       0
+      ],
+      "job_id": "hv-W4-4-u1",
+      "handoff_id": "out.1.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    },
+    "91999": {
+     "inputs": {
+      "value": [
+       "1",
+       1
+      ],
+      "job_id": "hv-W4-4-u1",
+      "handoff_id": "out.1.1",
+      "kind": "MASK",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 4,
+   "job_id": "hv-W4-4-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W4-4-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 4,
+   "job_id": "hv-W4-4-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "42",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W4-4-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 4,
+   "job_id": "hv-W4-4-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W4-4-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 4,
+   "job_id": "hv-W4-4-u2",
+   "unit": [
+    "2"
+   ],
+   "node_types": [
+    "Canny"
+   ],
+   "target": {
+    "2": {
+     "inputs": {
+      "image": [
+       "90002",
+       0
+      ],
+      "low_threshold": 0.4,
+      "high_threshold": 0.8
+     },
+     "class_type": "Canny",
+     "_meta": {
+      "title": "canny"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-4-u2",
+      "handoff_id": "1.0=>t",
+      "kind": "IMAGE"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 1.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "2",
+       0
+      ],
+      "job_id": "hv-W4-4-u2",
+      "handoff_id": "out.2.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "1.0=>t": {
+     "file": "inputs/hv-W4-4-u2/a34bd5cb62163d48.safetensors",
+     "sha256": "c44d9113444a1ac9a978e2faaa0a4a63a9fce7bd61596574863c8ba66d78fbe2"
+    }
+   }
+  },
+  {
+   "prompt_index": 4,
+   "job_id": "hv-W4-4-u22",
+   "unit": [
+    "22"
+   ],
+   "node_types": [
+    "LatentUpscaleBy"
+   ],
+   "target": {
+    "22": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "upscale_method": "nearest-exact",
+      "scale_by": 2.0
+     },
+     "class_type": "LatentUpscaleBy",
+     "_meta": {
+      "title": "hires 2x"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-4-u22",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "22",
+       0
+      ],
+      "job_id": "hv-W4-4-u22",
+      "handoff_id": "out.22.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W4-4-u22/71af53481f347750.safetensors",
+     "sha256": "af613028fe1ce010eccb203814bd4db623ca9e62cad5462f39cca8fca11bbe3b"
+    }
+   }
+  },
+  {
+   "prompt_index": 4,
+   "job_id": "hv-W4-4-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "24": {
+     "inputs": {
+      "vae_name": "sdxl_vae.safetensors"
+     },
+     "class_type": "VAELoader",
+     "_meta": {
+      "title": "SDXL VAE"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "24",
+       0
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-4-u8",
+      "handoff_id": "23.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 23.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W4-4-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "23.0=>t": {
+     "file": "inputs/hv-W4-4-u8/fbfdf85a763a100b.safetensors",
+     "sha256": "830ad1649ff9b773c2db825b7335c060cfc95c252a1a0dd6b1aa404dc6939cf6"
+    }
+   }
+  },
+  {
+   "prompt_index": 4,
+   "job_id": "hv-W4-4-u26",
+   "unit": [
+    "26"
+   ],
+   "node_types": [
+    "ImageUpscaleWithModel"
+   ],
+   "target": {
+    "25": {
+     "inputs": {
+      "model_name": "RealESRGAN_x4plus.pth"
+     },
+     "class_type": "UpscaleModelLoader",
+     "_meta": {
+      "title": "ESRGAN 4x"
+     }
+    },
+    "26": {
+     "inputs": {
+      "upscale_model": [
+       "25",
+       0
+      ],
+      "image": [
+       "90002",
+       0
+      ]
+     },
+     "class_type": "ImageUpscaleWithModel",
+     "_meta": {
+      "title": "upscale 4x"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-4-u26",
+      "handoff_id": "8.0=>t",
+      "kind": "IMAGE"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 8.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "26",
+       0
+      ],
+      "job_id": "hv-W4-4-u26",
+      "handoff_id": "out.26.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "8.0=>t": {
+     "file": "inputs/hv-W4-4-u26/144f2c3d8e1c0907.safetensors",
+     "sha256": "b31c4c57a43bf83164502f7eaeb528a90128e0e738057366fb6cc5777c9bbc2a"
+    }
+   }
+  },
+  {
+   "prompt_index": 5,
+   "job_id": "hv-W4-5-u1",
+   "unit": [
+    "1"
+   ],
+   "node_types": [
+    "LoadImage"
+   ],
+   "target": {
+    "1": {
+     "inputs": {
+      "image": "daps_control_input.png"
+     },
+     "class_type": "LoadImage",
+     "_meta": {
+      "title": "control source (committed input)"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "1",
+       0
+      ],
+      "job_id": "hv-W4-5-u1",
+      "handoff_id": "out.1.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    },
+    "91999": {
+     "inputs": {
+      "value": [
+       "1",
+       1
+      ],
+      "job_id": "hv-W4-5-u1",
+      "handoff_id": "out.1.1",
+      "kind": "MASK",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 5,
+   "job_id": "hv-W4-5-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W4-5-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 5,
+   "job_id": "hv-W4-5-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "imaginary numbers",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W4-5-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 5,
+   "job_id": "hv-W4-5-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W4-5-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 5,
+   "job_id": "hv-W4-5-u2",
+   "unit": [
+    "2"
+   ],
+   "node_types": [
+    "Canny"
+   ],
+   "target": {
+    "2": {
+     "inputs": {
+      "image": [
+       "90002",
+       0
+      ],
+      "low_threshold": 0.4,
+      "high_threshold": 0.8
+     },
+     "class_type": "Canny",
+     "_meta": {
+      "title": "canny"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-5-u2",
+      "handoff_id": "1.0=>t",
+      "kind": "IMAGE"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 1.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "2",
+       0
+      ],
+      "job_id": "hv-W4-5-u2",
+      "handoff_id": "out.2.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "1.0=>t": {
+     "file": "inputs/hv-W4-5-u2/a34bd5cb62163d48.safetensors",
+     "sha256": "2e7825cbbfc7116ee3981d10e57e113993baf2e2896d1b0f9c60fc2c10e4f13e"
+    }
+   }
+  },
+  {
+   "prompt_index": 5,
+   "job_id": "hv-W4-5-u22",
+   "unit": [
+    "22"
+   ],
+   "node_types": [
+    "LatentUpscaleBy"
+   ],
+   "target": {
+    "22": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "upscale_method": "nearest-exact",
+      "scale_by": 2.0
+     },
+     "class_type": "LatentUpscaleBy",
+     "_meta": {
+      "title": "hires 2x"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-5-u22",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "22",
+       0
+      ],
+      "job_id": "hv-W4-5-u22",
+      "handoff_id": "out.22.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W4-5-u22/71af53481f347750.safetensors",
+     "sha256": "6cc90e5694664e5055be94a33d458620cf0e45e3bfbee1ceaefeb3ba17103e0c"
+    }
+   }
+  },
+  {
+   "prompt_index": 5,
+   "job_id": "hv-W4-5-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "24": {
+     "inputs": {
+      "vae_name": "sdxl_vae.safetensors"
+     },
+     "class_type": "VAELoader",
+     "_meta": {
+      "title": "SDXL VAE"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "24",
+       0
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-5-u8",
+      "handoff_id": "23.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 23.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W4-5-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "23.0=>t": {
+     "file": "inputs/hv-W4-5-u8/fbfdf85a763a100b.safetensors",
+     "sha256": "e382432c0bde37b84fdcf13b8acdb2feb31ea22984f330b5f6d54b7002024bae"
+    }
+   }
+  },
+  {
+   "prompt_index": 5,
+   "job_id": "hv-W4-5-u26",
+   "unit": [
+    "26"
+   ],
+   "node_types": [
+    "ImageUpscaleWithModel"
+   ],
+   "target": {
+    "25": {
+     "inputs": {
+      "model_name": "RealESRGAN_x4plus.pth"
+     },
+     "class_type": "UpscaleModelLoader",
+     "_meta": {
+      "title": "ESRGAN 4x"
+     }
+    },
+    "26": {
+     "inputs": {
+      "upscale_model": [
+       "25",
+       0
+      ],
+      "image": [
+       "90002",
+       0
+      ]
+     },
+     "class_type": "ImageUpscaleWithModel",
+     "_meta": {
+      "title": "upscale 4x"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-5-u26",
+      "handoff_id": "8.0=>t",
+      "kind": "IMAGE"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 8.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "26",
+       0
+      ],
+      "job_id": "hv-W4-5-u26",
+      "handoff_id": "out.26.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "8.0=>t": {
+     "file": "inputs/hv-W4-5-u26/144f2c3d8e1c0907.safetensors",
+     "sha256": "d94f9c35ec4bce494e60faaab2c295f34c0c6802c35c79ccab91b057b7630462"
+    }
+   }
+  },
+  {
+   "prompt_index": 6,
+   "job_id": "hv-W4-6-u1",
+   "unit": [
+    "1"
+   ],
+   "node_types": [
+    "LoadImage"
+   ],
+   "target": {
+    "1": {
+     "inputs": {
+      "image": "daps_control_input.png"
+     },
+     "class_type": "LoadImage",
+     "_meta": {
+      "title": "control source (committed input)"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "1",
+       0
+      ],
+      "job_id": "hv-W4-6-u1",
+      "handoff_id": "out.1.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    },
+    "91999": {
+     "inputs": {
+      "value": [
+       "1",
+       1
+      ],
+      "job_id": "hv-W4-6-u1",
+      "handoff_id": "out.1.1",
+      "kind": "MASK",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 6,
+   "job_id": "hv-W4-6-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W4-6-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 6,
+   "job_id": "hv-W4-6-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "Fibonacci number",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W4-6-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 6,
+   "job_id": "hv-W4-6-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W4-6-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 6,
+   "job_id": "hv-W4-6-u2",
+   "unit": [
+    "2"
+   ],
+   "node_types": [
+    "Canny"
+   ],
+   "target": {
+    "2": {
+     "inputs": {
+      "image": [
+       "90002",
+       0
+      ],
+      "low_threshold": 0.4,
+      "high_threshold": 0.8
+     },
+     "class_type": "Canny",
+     "_meta": {
+      "title": "canny"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-6-u2",
+      "handoff_id": "1.0=>t",
+      "kind": "IMAGE"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 1.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "2",
+       0
+      ],
+      "job_id": "hv-W4-6-u2",
+      "handoff_id": "out.2.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "1.0=>t": {
+     "file": "inputs/hv-W4-6-u2/a34bd5cb62163d48.safetensors",
+     "sha256": "9d39a1b09b8a9a48cedfaf1d5bbac139546c92e99e2613abf0e98bfd9987c04e"
+    }
+   }
+  },
+  {
+   "prompt_index": 6,
+   "job_id": "hv-W4-6-u22",
+   "unit": [
+    "22"
+   ],
+   "node_types": [
+    "LatentUpscaleBy"
+   ],
+   "target": {
+    "22": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "upscale_method": "nearest-exact",
+      "scale_by": 2.0
+     },
+     "class_type": "LatentUpscaleBy",
+     "_meta": {
+      "title": "hires 2x"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-6-u22",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "22",
+       0
+      ],
+      "job_id": "hv-W4-6-u22",
+      "handoff_id": "out.22.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W4-6-u22/71af53481f347750.safetensors",
+     "sha256": "17ad06e9ee41510d881d73ea9dd247d99e82f4e67604554894f6928119bd9bf8"
+    }
+   }
+  },
+  {
+   "prompt_index": 6,
+   "job_id": "hv-W4-6-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "24": {
+     "inputs": {
+      "vae_name": "sdxl_vae.safetensors"
+     },
+     "class_type": "VAELoader",
+     "_meta": {
+      "title": "SDXL VAE"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "24",
+       0
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-6-u8",
+      "handoff_id": "23.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 23.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W4-6-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "23.0=>t": {
+     "file": "inputs/hv-W4-6-u8/fbfdf85a763a100b.safetensors",
+     "sha256": "6c3475fc16ca84343d904174e9f2f9c51b000b5b27aab2b8043a79f44e912a5b"
+    }
+   }
+  },
+  {
+   "prompt_index": 6,
+   "job_id": "hv-W4-6-u26",
+   "unit": [
+    "26"
+   ],
+   "node_types": [
+    "ImageUpscaleWithModel"
+   ],
+   "target": {
+    "25": {
+     "inputs": {
+      "model_name": "RealESRGAN_x4plus.pth"
+     },
+     "class_type": "UpscaleModelLoader",
+     "_meta": {
+      "title": "ESRGAN 4x"
+     }
+    },
+    "26": {
+     "inputs": {
+      "upscale_model": [
+       "25",
+       0
+      ],
+      "image": [
+       "90002",
+       0
+      ]
+     },
+     "class_type": "ImageUpscaleWithModel",
+     "_meta": {
+      "title": "upscale 4x"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-6-u26",
+      "handoff_id": "8.0=>t",
+      "kind": "IMAGE"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 8.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "26",
+       0
+      ],
+      "job_id": "hv-W4-6-u26",
+      "handoff_id": "out.26.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "8.0=>t": {
+     "file": "inputs/hv-W4-6-u26/144f2c3d8e1c0907.safetensors",
+     "sha256": "1d3ccc049253724cd3ba92d4ea14fbb90e6f44c6cd668760cc0e78a22d615968"
+    }
+   }
+  },
+  {
+   "prompt_index": 7,
+   "job_id": "hv-W4-7-u1",
+   "unit": [
+    "1"
+   ],
+   "node_types": [
+    "LoadImage"
+   ],
+   "target": {
+    "1": {
+     "inputs": {
+      "image": "daps_control_input.png"
+     },
+     "class_type": "LoadImage",
+     "_meta": {
+      "title": "control source (committed input)"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "1",
+       0
+      ],
+      "job_id": "hv-W4-7-u1",
+      "handoff_id": "out.1.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    },
+    "91999": {
+     "inputs": {
+      "value": [
+       "1",
+       1
+      ],
+      "job_id": "hv-W4-7-u1",
+      "handoff_id": "out.1.1",
+      "kind": "MASK",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 7,
+   "job_id": "hv-W4-7-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W4-7-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 7,
+   "job_id": "hv-W4-7-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "golden ratio",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W4-7-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 7,
+   "job_id": "hv-W4-7-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W4-7-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 7,
+   "job_id": "hv-W4-7-u2",
+   "unit": [
+    "2"
+   ],
+   "node_types": [
+    "Canny"
+   ],
+   "target": {
+    "2": {
+     "inputs": {
+      "image": [
+       "90002",
+       0
+      ],
+      "low_threshold": 0.4,
+      "high_threshold": 0.8
+     },
+     "class_type": "Canny",
+     "_meta": {
+      "title": "canny"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-7-u2",
+      "handoff_id": "1.0=>t",
+      "kind": "IMAGE"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 1.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "2",
+       0
+      ],
+      "job_id": "hv-W4-7-u2",
+      "handoff_id": "out.2.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "1.0=>t": {
+     "file": "inputs/hv-W4-7-u2/a34bd5cb62163d48.safetensors",
+     "sha256": "a969bea96c4e9fedcb02599b15f5fe4b0b9ff7f70118a5b0ed016a2474e2b07f"
+    }
+   }
+  },
+  {
+   "prompt_index": 7,
+   "job_id": "hv-W4-7-u22",
+   "unit": [
+    "22"
+   ],
+   "node_types": [
+    "LatentUpscaleBy"
+   ],
+   "target": {
+    "22": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "upscale_method": "nearest-exact",
+      "scale_by": 2.0
+     },
+     "class_type": "LatentUpscaleBy",
+     "_meta": {
+      "title": "hires 2x"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-7-u22",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "22",
+       0
+      ],
+      "job_id": "hv-W4-7-u22",
+      "handoff_id": "out.22.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W4-7-u22/71af53481f347750.safetensors",
+     "sha256": "4c1612d5540e56b17c4b788bfbb188abf9868db4a16a078dca9f2435f2de6821"
+    }
+   }
+  },
+  {
+   "prompt_index": 7,
+   "job_id": "hv-W4-7-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "24": {
+     "inputs": {
+      "vae_name": "sdxl_vae.safetensors"
+     },
+     "class_type": "VAELoader",
+     "_meta": {
+      "title": "SDXL VAE"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "24",
+       0
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-7-u8",
+      "handoff_id": "23.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 23.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W4-7-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "23.0=>t": {
+     "file": "inputs/hv-W4-7-u8/fbfdf85a763a100b.safetensors",
+     "sha256": "159768df29bc6a027aa208db87c991882361d2f124ad06db74d23a2d00c2dcef"
+    }
+   }
+  },
+  {
+   "prompt_index": 7,
+   "job_id": "hv-W4-7-u26",
+   "unit": [
+    "26"
+   ],
+   "node_types": [
+    "ImageUpscaleWithModel"
+   ],
+   "target": {
+    "25": {
+     "inputs": {
+      "model_name": "RealESRGAN_x4plus.pth"
+     },
+     "class_type": "UpscaleModelLoader",
+     "_meta": {
+      "title": "ESRGAN 4x"
+     }
+    },
+    "26": {
+     "inputs": {
+      "upscale_model": [
+       "25",
+       0
+      ],
+      "image": [
+       "90002",
+       0
+      ]
+     },
+     "class_type": "ImageUpscaleWithModel",
+     "_meta": {
+      "title": "upscale 4x"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W4-7-u26",
+      "handoff_id": "8.0=>t",
+      "kind": "IMAGE"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 8.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "26",
+       0
+      ],
+      "job_id": "hv-W4-7-u26",
+      "handoff_id": "out.26.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "8.0=>t": {
+     "file": "inputs/hv-W4-7-u26/144f2c3d8e1c0907.safetensors",
+     "sha256": "e8151e91e8bd73f0de05b031891c07a2e23836bd6c920de90f4899c3cf6df23e"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "run_id": "20261201-wpD3-e5-w2-p0-02",
+ "policy": "P0",
+ "workflow": "W2",
+ "link_profile": "fabric",
+ "evidence_level": "testbed",
+ "requests": [
+  {
+   "id": "j11-00000",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 12.255418689921498,
+   "K": 1,
+   "est_makespan_s": 18.476034990511835,
+   "assign": {
+    "s0": "rtx5090"
+   }
+  },
+  {
+   "id": "j11-00001",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 7.039110093843192,
+   "K": 1,
+   "est_makespan_s": 18.476034990511835,
+   "assign": {
+    "s0": "rtx5090"
+   }
+  },
+  {
+   "id": "j11-00002",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 7.0125955287367105,
+   "K": 1,
+   "est_makespan_s": 18.476034990511835,
+   "assign": {
+    "s0": "rtx5090"
+   }
+  },
+  {
+   "id": "j11-00003",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 6.941336114890873,
+   "K": 1,
+   "est_makespan_s": 18.476034990511835,
+   "assign": {
+    "s0": "rtx5090"
+   }
+  },
+  {
+   "id": "j11-00004",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 7.103543261997402,
+   "K": 1,
+   "est_makespan_s": 18.476034990511835,
+   "assign": {
+    "s0": "rtx5090"
+   }
+  },
+  {
+   "id": "j11-00005",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 6.764931862708181,
+   "K": 1,
+   "est_makespan_s": 18.476034990511835,
+   "assign": {
+    "s0": "rtx5090"
+   }
+  },
+  {
+   "id": "j11-00006",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 7.100603448227048,
+   "K": 1,
+   "est_makespan_s": 18.476034990511835,
+   "assign": {
+    "s0": "rtx5090"
+   }
+  },
+  {
+   "id": "j11-00007",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 7.031098640989512,
+   "K": 1,
+   "est_makespan_s": 18.476034990511835,
+   "assign": {
+    "s0": "rtx5090"
+   }
+  },
+  {
+   "id": "j11-00008",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 7.626943496055901,
+   "K": 1,
+   "est_makespan_s": 18.476034990511835,
+   "assign": {
+    "s0": "rtx5090"
+   }
+  },
+  {
+   "id": "j11-00009",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 6.3720504231750965,
+   "K": 1,
+   "est_makespan_s": 18.476034990511835,
+   "assign": {
+    "s0": "rtx5090"
+   }
+  }
+ ],
+ "n": 10,
+ "n_done": 10,
+ "latency_median_s": 7.035104367416352,
+ "closed_loop": true,
+ "reclaim_point": null,
+ "mem_cap_gb": 32.0
+}

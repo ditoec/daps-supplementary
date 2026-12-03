@@ -1,0 +1,37 @@
+{
+ "note": "H2 extension (exploratory, DEV split, after the freeze; not part of the pre-registered grid). Block c24: planner cap 24 GB; the pods' workers run with the same emulated cap (c24: the natural 24 GB card). Closed loop, every cell starts cold. Frozen D and D-ver unchanged; D-cal is the post-freeze variant with measured overheads (dcal_params.json).",
+ "cells": [
+  {
+   "name": "h2x-w5-c24-p0",
+   "workflow": "W5",
+   "policy": "P0",
+   "link_profile": "fabric",
+   "reps": 10,
+   "mem_cap_gb": 24
+  },
+  {
+   "name": "h2x-w5-c24-d",
+   "workflow": "W5",
+   "policy": "D",
+   "link_profile": "fabric",
+   "reps": 10,
+   "mem_cap_gb": 24
+  },
+  {
+   "name": "h2x-w5-c24-dver",
+   "workflow": "W5",
+   "policy": "D-ver",
+   "link_profile": "fabric",
+   "reps": 10,
+   "mem_cap_gb": 24
+  },
+  {
+   "name": "h2x-w5-c24-dcal",
+   "workflow": "W5",
+   "policy": "D-cal",
+   "link_profile": "fabric",
+   "reps": 10,
+   "mem_cap_gb": 24
+  }
+ ]
+}

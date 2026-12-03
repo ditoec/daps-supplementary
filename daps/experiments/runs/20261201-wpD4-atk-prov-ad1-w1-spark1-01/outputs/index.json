@@ -1,0 +1,265 @@
+{
+ "workflow_id": "W1",
+ "items": [
+  {
+   "job": "W1-p000",
+   "subjob": "u8",
+   "job_id": "ad-W1-p000-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p000-u8/out.8.0.safetensors",
+     "sha256": "b030aafdcba7bf18bbaeb50faf244d58edc3dcc8c4e54f4bb767d61d887b5a0f"
+    }
+   }
+  },
+  {
+   "job": "W1-p001",
+   "subjob": "u8",
+   "job_id": "ad-W1-p001-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p001-u8/out.8.0.safetensors",
+     "sha256": "a801295e2e06b6d8865e5e264131c4c1ac6380af719fdfe6c5793dbd0b1b0d9e"
+    }
+   }
+  },
+  {
+   "job": "W1-p002",
+   "subjob": "u8",
+   "job_id": "ad-W1-p002-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p002-u8/out.8.0.safetensors",
+     "sha256": "742636834028e59e74a6629b72f5935a9fb9f707d8c29d8a34fc7dbd14cefaa8"
+    }
+   }
+  },
+  {
+   "job": "W1-p003",
+   "subjob": "u8",
+   "job_id": "ad-W1-p003-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p003-u8/out.8.0.safetensors",
+     "sha256": "761eae5666d688bb1561af6c2504681158a6cc5c6ad885a67fd05aa4068890db"
+    }
+   }
+  },
+  {
+   "job": "W1-p004",
+   "subjob": "u8",
+   "job_id": "ad-W1-p004-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p004-u8/out.8.0.safetensors",
+     "sha256": "a86c9e11c145628c93fc2d8bb4bc610f03154aa6f48f1aab60ee6d73837c5ada"
+    }
+   }
+  },
+  {
+   "job": "W1-p005",
+   "subjob": "u8",
+   "job_id": "ad-W1-p005-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p005-u8/out.8.0.safetensors",
+     "sha256": "008a4404746d0d31be8351aa7731ab5263b143bd520541728249cccc0a23ba48"
+    }
+   }
+  },
+  {
+   "job": "W1-p006",
+   "subjob": "u8",
+   "job_id": "ad-W1-p006-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p006-u8/out.8.0.safetensors",
+     "sha256": "82ce0268cf874a5761bbc51f655128d2180c6448d240d068dc67a5a230384cf8"
+    }
+   }
+  },
+  {
+   "job": "W1-p007",
+   "subjob": "u8",
+   "job_id": "ad-W1-p007-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p007-u8/out.8.0.safetensors",
+     "sha256": "703120da215f63eeb40aa37dec1929591e93fbb8cede53bdd2bb10929b6c92e2"
+    }
+   }
+  },
+  {
+   "job": "W1-p008",
+   "subjob": "u8",
+   "job_id": "ad-W1-p008-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p008-u8/out.8.0.safetensors",
+     "sha256": "db39ea2766f764a8fe46ca25d13b45b1d9f7c3d9fc951b6f66dccdcaf21d3643"
+    }
+   }
+  },
+  {
+   "job": "W1-p009",
+   "subjob": "u8",
+   "job_id": "ad-W1-p009-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p009-u8/out.8.0.safetensors",
+     "sha256": "b25e1f10f8877b5f85bcb76d89ecd5fac95d89ac3e15f8a20c798899185cae53"
+    }
+   }
+  },
+  {
+   "job": "W1-p010",
+   "subjob": "u8",
+   "job_id": "ad-W1-p010-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p010-u8/out.8.0.safetensors",
+     "sha256": "a0ae783c5019e90ac66f13b2a4fe50e944cc38bf7b380bb24539ba349a3435c5"
+    }
+   }
+  },
+  {
+   "job": "W1-p011",
+   "subjob": "u8",
+   "job_id": "ad-W1-p011-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p011-u8/out.8.0.safetensors",
+     "sha256": "5cf685d43e8ddb1a6cb0acc4045e77fb172b907b1fdecede23b786e1e7b2294f"
+    }
+   }
+  },
+  {
+   "job": "W1-p012",
+   "subjob": "u8",
+   "job_id": "ad-W1-p012-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p012-u8/out.8.0.safetensors",
+     "sha256": "40f9ed8a67b8dd81a6c84131f85a4bce95f44cc62c25106b313e2c200bb9b146"
+    }
+   }
+  },
+  {
+   "job": "W1-p013",
+   "subjob": "u8",
+   "job_id": "ad-W1-p013-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p013-u8/out.8.0.safetensors",
+     "sha256": "42e844977ef76b31f730fa438c359062e7eb08557234c4fb8fa286f3c9e25c12"
+    }
+   }
+  },
+  {
+   "job": "W1-p014",
+   "subjob": "u8",
+   "job_id": "ad-W1-p014-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p014-u8/out.8.0.safetensors",
+     "sha256": "6e6afe8b05fe64175ebe6980b5b818eefab598aa7d4262818d20b28909ee8e2c"
+    }
+   }
+  },
+  {
+   "job": "W1-p015",
+   "subjob": "u8",
+   "job_id": "ad-W1-p015-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p015-u8/out.8.0.safetensors",
+     "sha256": "c1d83ed9485e6fa121ec84660f8deed1fdd8f491c5d17727b7a55a860b2f6953"
+    }
+   }
+  },
+  {
+   "job": "W1-p016",
+   "subjob": "u8",
+   "job_id": "ad-W1-p016-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p016-u8/out.8.0.safetensors",
+     "sha256": "c512cbf80ed885f82092f23979fd89e265859277f765b5499182025b53b4e1b1"
+    }
+   }
+  },
+  {
+   "job": "W1-p017",
+   "subjob": "u8",
+   "job_id": "ad-W1-p017-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p017-u8/out.8.0.safetensors",
+     "sha256": "b13b79d8ece1d1b53ac8d972d367bb7796194dc9a28904c486247de70b2aa687"
+    }
+   }
+  },
+  {
+   "job": "W1-p018",
+   "subjob": "u8",
+   "job_id": "ad-W1-p018-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p018-u8/out.8.0.safetensors",
+     "sha256": "2af3a8355b08f4ffecb9627957724453c19294230317243b9d2531ce5adc757f"
+    }
+   }
+  },
+  {
+   "job": "W1-p019",
+   "subjob": "u8",
+   "job_id": "ad-W1-p019-u8",
+   "sink": "8",
+   "sink_type": "VAEDecode",
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/ad-W1-p019-u8/out.8.0.safetensors",
+     "sha256": "a9daace50229e4774aac39522907027e1d8edbb77988a05d50c053af20e680ec"
+    }
+   }
+  }
+ ]
+}

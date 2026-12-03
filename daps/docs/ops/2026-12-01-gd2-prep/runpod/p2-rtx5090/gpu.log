@@ -1,0 +1,27 @@
+2026-12-01T01:16:11Z [rtx5090] start; host e791ea370a56
+2026-12-01T01:16:12Z [rtx5090] code e23bfbceb29f3f920f360230c4bc09a4ca1daf2e
+2026-12-01T01:16:48Z [rtx5090] env ok: 2.14.1+cu130 NVIDIA GeForce RTX 5090
+2026-12-01T01:20:27Z [rtx5090] models in 219s: 11/11 ok
+2026-12-01T01:20:37Z [rtx5090] run 20261201-wpD2-hvwrap-run-w4-rtx5090-01
+2026-12-01T01:31:17Z [rtx5090] end 20261201-wpD2-hvwrap-run-w4-rtx5090-01 rc=0
+2026-12-01T01:41:08Z [rtx5090] pair w4-rtx4090-vs-rtx5090 ok
+2026-12-01T01:41:09Z [rtx5090] disk after w4/rtx: 140G free
+2026-12-01T01:41:11Z [rtx5090] run 20261201-wpD2-hvwrap-run-w5-rtx5090-01
+2026-12-01T01:46:08Z [rtx5090] end 20261201-wpD2-hvwrap-run-w5-rtx5090-01 rc=0
+2026-12-01T01:48:57Z [rtx5090] pair w5-rtx4090-vs-rtx5090 ok
+2026-12-01T01:48:57Z [rtx5090] disk after w5/rtx: 140G free
+2026-12-01T01:48:59Z [rtx5090] run 20261201-wpD2-hvwrap-run-w2g-rtx5090-01
+2026-12-01T02:10:38Z [rtx5090] end 20261201-wpD2-hvwrap-run-w2g-rtx5090-01 rc=0
+2026-12-01T02:15:32Z [rtx5090] pair w2-spark4-vs-rtx5090 ok
+2026-12-01T02:15:33Z [rtx5090] disk after w2/spark: 140G free
+2026-12-01T02:53:06Z [rtx5090] run 20261201-wpD2-hvwrap-run-w4g-rtx5090-01
+2026-12-01T03:02:42Z [rtx5090] end 20261201-wpD2-hvwrap-run-w4g-rtx5090-01 rc=0
+2026-12-01T03:13:03Z [rtx5090] pair w4-spark4-vs-rtx5090 ok
+2026-12-01T03:13:04Z [rtx5090] disk after w4/spark: 139G free
+2026-12-01T03:14:28Z [rtx5090] run 20261201-wpD2-hvwrap-run-w3-rtx5090-01
+2026-12-01T03:26:00Z [rtx5090] end 20261201-wpD2-hvwrap-run-w3-rtx5090-01 rc=0
+/gpu_pass.sh: line 166:    74 Killed                  ( sleep $(( ${LIFETIME_MIN:-105} * 60 )); log "LIFETIME reached"; finish "TIMEOUT after ${LIFETIME_MIN:-105} min" )
+2026-12-01T03:47:57Z [rtx5090] pair w3-rtx4090-vs-rtx5090 ok
+2026-12-01T03:47:59Z [rtx5090] disk after w3/rtx: 135G free
+2026-12-01T03:47:59Z [rtx5090] finishing: DONE (pass 2)
+2026-12-01T03:48:00Z [rtx5090] put runs-meta.tar

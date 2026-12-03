@@ -1,0 +1,30 @@
+{"event": "job_received", "job_id": "j11-00000", "mono": 3892813.729861, "source": "offchain", "t": "2026-12-01T15:49:40.411+00:00", "workflow_id": "W2"}
+{"K": 1, "assign": {"s0": "rtx5090"}, "est_makespan_s": 18.476034990511835, "event": "plan", "feasible": true, "job_id": "j11-00000", "mono": 3892813.730506, "policy": "P0", "source": "offchain", "t": "2026-12-01T15:49:40.411+00:00", "violations": []}
+{"errors": {"s0": "dispatch: POST /prompt: HTTP 403: error code: 1010\n"}, "event": "job_failed", "job_id": "j11-00000", "mono": 3892813.866676, "source": "offchain", "t": "2026-12-01T15:49:40.547+00:00"}
+{"event": "job_received", "job_id": "j11-00001", "mono": 3892813.867022, "source": "offchain", "t": "2026-12-01T15:49:40.548+00:00", "workflow_id": "W2"}
+{"K": 1, "assign": {"s0": "rtx5090"}, "est_makespan_s": 18.476034990511835, "event": "plan", "feasible": true, "job_id": "j11-00001", "mono": 3892813.867506, "policy": "P0", "source": "offchain", "t": "2026-12-01T15:49:40.548+00:00", "violations": []}
+{"errors": {"s0": "dispatch: POST /prompt: HTTP 403: error code: 1010\n"}, "event": "job_failed", "job_id": "j11-00001", "mono": 3892813.979872, "source": "offchain", "t": "2026-12-01T15:49:40.661+00:00"}
+{"event": "job_received", "job_id": "j11-00002", "mono": 3892813.980215, "source": "offchain", "t": "2026-12-01T15:49:40.661+00:00", "workflow_id": "W2"}
+{"K": 1, "assign": {"s0": "rtx5090"}, "est_makespan_s": 18.476034990511835, "event": "plan", "feasible": true, "job_id": "j11-00002", "mono": 3892813.980691, "policy": "P0", "source": "offchain", "t": "2026-12-01T15:49:40.661+00:00", "violations": []}
+{"errors": {"s0": "dispatch: POST /prompt: HTTP 403: error code: 1010\n"}, "event": "job_failed", "job_id": "j11-00002", "mono": 3892814.088612, "source": "offchain", "t": "2026-12-01T15:49:40.769+00:00"}
+{"event": "job_received", "job_id": "j11-00003", "mono": 3892814.088928, "source": "offchain", "t": "2026-12-01T15:49:40.770+00:00", "workflow_id": "W2"}
+{"K": 1, "assign": {"s0": "rtx5090"}, "est_makespan_s": 18.476034990511835, "event": "plan", "feasible": true, "job_id": "j11-00003", "mono": 3892814.089428, "policy": "P0", "source": "offchain", "t": "2026-12-01T15:49:40.770+00:00", "violations": []}
+{"errors": {"s0": "dispatch: POST /prompt: HTTP 403: error code: 1010\n"}, "event": "job_failed", "job_id": "j11-00003", "mono": 3892814.208116, "source": "offchain", "t": "2026-12-01T15:49:40.889+00:00"}
+{"event": "job_received", "job_id": "j11-00004", "mono": 3892814.208507, "source": "offchain", "t": "2026-12-01T15:49:40.889+00:00", "workflow_id": "W2"}
+{"K": 1, "assign": {"s0": "rtx5090"}, "est_makespan_s": 18.476034990511835, "event": "plan", "feasible": true, "job_id": "j11-00004", "mono": 3892814.209056, "policy": "P0", "source": "offchain", "t": "2026-12-01T15:49:40.890+00:00", "violations": []}
+{"errors": {"s0": "dispatch: POST /prompt: HTTP 403: error code: 1010\n"}, "event": "job_failed", "job_id": "j11-00004", "mono": 3892814.578575, "source": "offchain", "t": "2026-12-01T15:49:41.259+00:00"}
+{"event": "job_received", "job_id": "j11-00005", "mono": 3892814.578895, "source": "offchain", "t": "2026-12-01T15:49:41.260+00:00", "workflow_id": "W2"}
+{"K": 1, "assign": {"s0": "rtx5090"}, "est_makespan_s": 18.476034990511835, "event": "plan", "feasible": true, "job_id": "j11-00005", "mono": 3892814.579404, "policy": "P0", "source": "offchain", "t": "2026-12-01T15:49:41.260+00:00", "violations": []}
+{"errors": {"s0": "dispatch: POST /prompt: HTTP 403: error code: 1010\n"}, "event": "job_failed", "job_id": "j11-00005", "mono": 3892814.691878, "source": "offchain", "t": "2026-12-01T15:49:41.373+00:00"}
+{"event": "job_received", "job_id": "j11-00006", "mono": 3892814.692365, "source": "offchain", "t": "2026-12-01T15:49:41.373+00:00", "workflow_id": "W2"}
+{"K": 1, "assign": {"s0": "rtx5090"}, "est_makespan_s": 18.476034990511835, "event": "plan", "feasible": true, "job_id": "j11-00006", "mono": 3892814.692852, "policy": "P0", "source": "offchain", "t": "2026-12-01T15:49:41.374+00:00", "violations": []}
+{"errors": {"s0": "dispatch: POST /prompt: HTTP 403: error code: 1010\n"}, "event": "job_failed", "job_id": "j11-00006", "mono": 3892814.827139, "source": "offchain", "t": "2026-12-01T15:49:41.508+00:00"}
+{"event": "job_received", "job_id": "j11-00007", "mono": 3892814.827603, "source": "offchain", "t": "2026-12-01T15:49:41.508+00:00", "workflow_id": "W2"}
+{"K": 1, "assign": {"s0": "rtx5090"}, "est_makespan_s": 18.476034990511835, "event": "plan", "feasible": true, "job_id": "j11-00007", "mono": 3892814.828093, "policy": "P0", "source": "offchain", "t": "2026-12-01T15:49:41.509+00:00", "violations": []}
+{"errors": {"s0": "dispatch: POST /prompt: HTTP 403: error code: 1010\n"}, "event": "job_failed", "job_id": "j11-00007", "mono": 3892814.953797, "source": "offchain", "t": "2026-12-01T15:49:41.635+00:00"}
+{"event": "job_received", "job_id": "j11-00008", "mono": 3892814.954168, "source": "offchain", "t": "2026-12-01T15:49:41.635+00:00", "workflow_id": "W2"}
+{"K": 1, "assign": {"s0": "rtx5090"}, "est_makespan_s": 18.476034990511835, "event": "plan", "feasible": true, "job_id": "j11-00008", "mono": 3892814.954656, "policy": "P0", "source": "offchain", "t": "2026-12-01T15:49:41.635+00:00", "violations": []}
+{"errors": {"s0": "dispatch: POST /prompt: HTTP 403: error code: 1010\n"}, "event": "job_failed", "job_id": "j11-00008", "mono": 3892815.073856, "source": "offchain", "t": "2026-12-01T15:49:41.755+00:00"}
+{"event": "job_received", "job_id": "j11-00009", "mono": 3892815.074245, "source": "offchain", "t": "2026-12-01T15:49:41.755+00:00", "workflow_id": "W2"}
+{"K": 1, "assign": {"s0": "rtx5090"}, "est_makespan_s": 18.476034990511835, "event": "plan", "feasible": true, "job_id": "j11-00009", "mono": 3892815.074788, "policy": "P0", "source": "offchain", "t": "2026-12-01T15:49:41.756+00:00", "violations": []}
+{"errors": {"s0": "dispatch: POST /prompt: HTTP 403: error code: 1010\n"}, "event": "job_failed", "job_id": "j11-00009", "mono": 3892815.196522, "source": "offchain", "t": "2026-12-01T15:49:41.877+00:00"}

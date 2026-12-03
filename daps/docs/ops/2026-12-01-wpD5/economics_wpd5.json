@@ -1,0 +1,486 @@
+{
+ "generated_by": {
+  "script": "daps/tools/wpd5_econ.py"
+ },
+ "evidence_level": "profiles (testbed measurements) x read prices",
+ "profiles": "experiments/configs/wpD5/profiles_mixed.json",
+ "rows": [
+  {
+   "workflow": "W1",
+   "device": "rtx3090",
+   "nodes_profiled": 6,
+   "warm_s": 7.9155,
+   "cold_s": 12.526202514711137,
+   "energy_j_warm": 2885.7003778618687,
+   "energy_kwh_warm": 0.0008015834382949635,
+   "usd_per_image_warm_community": 0.00048372499999999995,
+   "usd_per_image_cold_community": 0.0007654901536767917,
+   "usd_per_image_warm_secure": 0.0010993749999999999,
+   "usd_per_image_cold_secure": 0.0017397503492654358,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 4.007917191474818e-05,
+    "0.1": 8.015834382949636e-05,
+    "0.15": 0.00012023751574424452,
+    "0.2": 0.0001603166876589927,
+    "0.3": 0.00024047503148848904
+   }
+  },
+  {
+   "workflow": "W1",
+   "device": "rtx4090",
+   "nodes_profiled": 6,
+   "warm_s": 4.7055,
+   "cold_s": 17.55167346850019,
+   "energy_j_warm": 1815.1451842678578,
+   "energy_kwh_warm": 0.0005042069956299605,
+   "usd_per_image_warm_community": 0.00044440833333333335,
+   "usd_per_image_cold_community": 0.0016576580498027958,
+   "usd_per_image_warm_secure": 0.0011633041666666666,
+   "usd_per_image_cold_secure": 0.004339163718601436,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 2.5210349781498027e-05,
+    "0.1": 5.0420699562996055e-05,
+    "0.15": 7.563104934449408e-05,
+    "0.2": 0.00010084139912599211,
+    "0.3": 0.00015126209868898815
+   }
+  },
+  {
+   "workflow": "W1",
+   "device": "rtx5090",
+   "nodes_profiled": 6,
+   "warm_s": 3.0029999999999997,
+   "cold_s": 11.54053499037888,
+   "energy_j_warm": 1564.0137712535175,
+   "energy_kwh_warm": 0.0004344482697926437,
+   "usd_per_image_warm_community": 0.0005755749999999998,
+   "usd_per_image_cold_community": 0.002211935873155952,
+   "usd_per_image_warm_secure": 0.0011594916666666664,
+   "usd_per_image_cold_secure": 0.004455928787951846,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 2.172241348963219e-05,
+    "0.1": 4.344482697926438e-05,
+    "0.15": 6.516724046889655e-05,
+    "0.2": 8.688965395852876e-05,
+    "0.3": 0.0001303344809377931
+   }
+  },
+  {
+   "workflow": "W1",
+   "device": "spark",
+   "nodes_profiled": 6,
+   "warm_s": 12.2715,
+   "cold_s": 13.892999999999999,
+   "energy_j_warm": 1083.1210383127673,
+   "energy_kwh_warm": 0.0003008669550868798,
+   "usd_per_image_warm_community": null,
+   "usd_per_image_cold_community": null,
+   "usd_per_image_warm_secure": null,
+   "usd_per_image_cold_secure": null,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 1.5043347754343991e-05,
+    "0.1": 3.0086695508687982e-05,
+    "0.15": 4.513004326303197e-05,
+    "0.2": 6.0173391017375964e-05,
+    "0.3": 9.026008652606394e-05
+   }
+  },
+  {
+   "workflow": "W2",
+   "device": "rtx3090",
+   "nodes_profiled": 9,
+   "warm_s": 16.1355,
+   "cold_s": 23.349202514711138,
+   "energy_j_warm": 5962.8746108052765,
+   "energy_kwh_warm": 0.0016563540585570213,
+   "usd_per_image_warm_community": 0.0009860583333333333,
+   "usd_per_image_cold_community": 0.0014268957092323472,
+   "usd_per_image_warm_secure": 0.002241041666666667,
+   "usd_per_image_cold_secure": 0.00324294479370988,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 8.281770292785108e-05,
+    "0.1": 0.00016563540585570215,
+    "0.15": 0.00024845310878355317,
+    "0.2": 0.0003312708117114043,
+    "0.3": 0.0004969062175671063
+   }
+  },
+  {
+   "workflow": "W2",
+   "device": "rtx4090",
+   "nodes_profiled": 9,
+   "warm_s": 8.693999999999999,
+   "cold_s": 30.062173468500188,
+   "energy_j_warm": 3472.4829680178536,
+   "energy_kwh_warm": 0.0009645786022271815,
+   "usd_per_image_warm_community": 0.0008211,
+   "usd_per_image_cold_community": 0.002839205272025018,
+   "usd_per_image_warm_secure": 0.0021493499999999995,
+   "usd_per_image_cold_secure": 0.007432037329712547,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 4.822893011135908e-05,
+    "0.1": 9.645786022271816e-05,
+    "0.15": 0.00014468679033407723,
+    "0.2": 0.00019291572044543632,
+    "0.3": 0.00028937358066815445
+   }
+  },
+  {
+   "workflow": "W2",
+   "device": "rtx5090",
+   "nodes_profiled": 9,
+   "warm_s": 5.9475,
+   "cold_s": 18.476034990378878,
+   "energy_j_warm": 3258.1724677687944,
+   "energy_kwh_warm": 0.000905047907713554,
+   "usd_per_image_warm_community": 0.0011399375,
+   "usd_per_image_cold_community": 0.003541240039822618,
+   "usd_per_image_warm_secure": 0.002296395833333333,
+   "usd_per_image_cold_secure": 0.007133802399062955,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 4.52523953856777e-05,
+    "0.1": 9.05047907713554e-05,
+    "0.15": 0.0001357571861570331,
+    "0.2": 0.0001810095815427108,
+    "0.3": 0.0002715143723140662
+   }
+  },
+  {
+   "workflow": "W2",
+   "device": "spark",
+   "nodes_profiled": 9,
+   "warm_s": 23.159000000000002,
+   "cold_s": 26.701,
+   "energy_j_warm": 2030.4014712060796,
+   "energy_kwh_warm": 0.0005640004086683554,
+   "usd_per_image_warm_community": null,
+   "usd_per_image_cold_community": null,
+   "usd_per_image_warm_secure": null,
+   "usd_per_image_cold_secure": null,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 2.820002043341777e-05,
+    "0.1": 5.640004086683554e-05,
+    "0.15": 8.460006130025331e-05,
+    "0.2": 0.00011280008173367108,
+    "0.3": 0.00016920012260050662
+   }
+  },
+  {
+   "workflow": "W3",
+   "device": "rtx3090",
+   "nodes_profiled": 23,
+   "warm_s": 32.21600000000001,
+   "cold_s": 36.826702514711144,
+   "energy_j_warm": 11714.609526750863,
+   "energy_kwh_warm": 0.00325405820187524,
+   "usd_per_image_warm_community": 0.001968755555555556,
+   "usd_per_image_cold_community": 0.002250520709232348,
+   "usd_per_image_warm_secure": 0.004474444444444446,
+   "usd_per_image_cold_secure": 0.005114819793709881,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 0.000162702910093762,
+    "0.1": 0.000325405820187524,
+    "0.15": 0.000488108730281286,
+    "0.2": 0.000650811640375048,
+    "0.3": 0.000976217460562572
+   }
+  },
+  {
+   "workflow": "W3",
+   "device": "rtx4090",
+   "nodes_profiled": 23,
+   "warm_s": 21.308,
+   "cold_s": 34.15417346850019,
+   "energy_j_warm": 7339.982719828925,
+   "energy_kwh_warm": 0.002038884088841368,
+   "usd_per_image_warm_community": 0.002012422222222222,
+   "usd_per_image_cold_community": 0.003225671938691685,
+   "usd_per_image_warm_secure": 0.005267811111111111,
+   "usd_per_image_cold_secure": 0.00844367066304588,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 0.00010194420444206842,
+    "0.1": 0.00020388840888413683,
+    "0.15": 0.0003058326133262052,
+    "0.2": 0.00040777681776827366,
+    "0.3": 0.0006116652266524104
+   }
+  },
+  {
+   "workflow": "W3",
+   "device": "rtx5090",
+   "nodes_profiled": 23,
+   "warm_s": 13.477,
+   "cold_s": 22.01453499037888,
+   "energy_j_warm": 6432.294122311854,
+   "energy_kwh_warm": 0.0017867483673088484,
+   "usd_per_image_warm_community": 0.0025830916666666663,
+   "usd_per_image_cold_community": 0.004219452539822618,
+   "usd_per_image_warm_secure": 0.005203619444444444,
+   "usd_per_image_cold_secure": 0.008500056565729623,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 8.933741836544243e-05,
+    "0.1": 0.00017867483673088486,
+    "0.15": 0.00026801225509632724,
+    "0.2": 0.0003573496734617697,
+    "0.3": 0.0005360245101926545
+   }
+  },
+  {
+   "workflow": "W3",
+   "device": "spark",
+   "nodes_profiled": 23,
+   "warm_s": 50.421499999999995,
+   "cold_s": 52.04299999999999,
+   "energy_j_warm": 4376.8446709459295,
+   "energy_kwh_warm": 0.0012157901863738693,
+   "usd_per_image_warm_community": null,
+   "usd_per_image_cold_community": null,
+   "usd_per_image_warm_secure": null,
+   "usd_per_image_cold_secure": null,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 6.0789509318693466e-05,
+    "0.1": 0.00012157901863738693,
+    "0.15": 0.00018236852795608038,
+    "0.2": 0.00024315803727477386,
+    "0.3": 0.00036473705591216077
+   }
+  },
+  {
+   "workflow": "W4",
+   "device": "rtx3090",
+   "nodes_profiled": 12,
+   "warm_s": 62.29600000000001,
+   "cold_s": 68.9915,
+   "energy_j_warm": 19056.913435389677,
+   "energy_kwh_warm": 0.005293587065386021,
+   "usd_per_image_warm_community": 0.003806977777777778,
+   "usd_per_image_cold_community": 0.004216147222222222,
+   "usd_per_image_warm_secure": 0.008652222222222223,
+   "usd_per_image_cold_secure": 0.009582152777777778,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 0.00026467935326930105,
+    "0.1": 0.0005293587065386021,
+    "0.15": 0.0007940380598079032,
+    "0.2": 0.0010587174130772042,
+    "0.3": 0.0015880761196158063
+   }
+  },
+  {
+   "workflow": "W4",
+   "device": "rtx4090",
+   "nodes_profiled": 12,
+   "warm_s": 45.912,
+   "cold_s": 66.261,
+   "energy_j_warm": 11964.041744881506,
+   "energy_kwh_warm": 0.0033233449291337515,
+   "usd_per_image_warm_community": 0.004336133333333334,
+   "usd_per_image_cold_community": 0.006257983333333334,
+   "usd_per_image_warm_secure": 0.011350466666666666,
+   "usd_per_image_cold_secure": 0.016381191666666666,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 0.00016616724645668757,
+    "0.1": 0.00033233449291337515,
+    "0.15": 0.0004985017393700627,
+    "0.2": 0.0006646689858267503,
+    "0.3": 0.0009970034787401254
+   }
+  },
+  {
+   "workflow": "W4",
+   "device": "rtx5090",
+   "nodes_profiled": 12,
+   "warm_s": 32.0895,
+   "cold_s": 44.9345,
+   "energy_j_warm": 10534.070802508359,
+   "energy_kwh_warm": 0.0029261307784745443,
+   "usd_per_image_warm_community": 0.006150487499999999,
+   "usd_per_image_cold_community": 0.008612445833333333,
+   "usd_per_image_warm_secure": 0.012390112499999998,
+   "usd_per_image_cold_secure": 0.01734970972222222,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 0.00014630653892372722,
+    "0.1": 0.00029261307784745445,
+    "0.15": 0.0004389196167711816,
+    "0.2": 0.0005852261556949089,
+    "0.3": 0.0008778392335423632
+   }
+  },
+  {
+   "workflow": "W4",
+   "device": "spark",
+   "nodes_profiled": 12,
+   "warm_s": 88.53299999999999,
+   "cold_s": 90.94330444092077,
+   "energy_j_warm": 5800.081081145103,
+   "energy_kwh_warm": 0.0016111336336514174,
+   "usd_per_image_warm_community": null,
+   "usd_per_image_cold_community": null,
+   "usd_per_image_warm_secure": null,
+   "usd_per_image_cold_secure": null,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 8.055668168257087e-05,
+    "0.1": 0.00016111336336514174,
+    "0.15": 0.0002416700450477126,
+    "0.2": 0.0003222267267302835,
+    "0.3": 0.0004833400900954252
+   }
+  },
+  {
+   "workflow": "W5",
+   "device": "rtx3090",
+   "nodes_profiled": 6,
+   "warm_s": 4.723999999999999,
+   "cold_s": 17.6395,
+   "energy_j_warm": 1699.9687726407453,
+   "energy_kwh_warm": 0.0004722135479557626,
+   "usd_per_image_warm_community": 0.0002886888888888888,
+   "usd_per_image_cold_community": 0.0010779694444444446,
+   "usd_per_image_warm_secure": 0.000656111111111111,
+   "usd_per_image_cold_secure": 0.002449930555555556,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 2.361067739778813e-05,
+    "0.1": 4.722135479557626e-05,
+    "0.15": 7.083203219336439e-05,
+    "0.2": 9.444270959115252e-05,
+    "0.3": 0.00014166406438672878
+   }
+  },
+  {
+   "workflow": "W5",
+   "device": "rtx4090",
+   "nodes_profiled": 6,
+   "warm_s": 2.7594999999999996,
+   "cold_s": 21.969,
+   "energy_j_warm": 1095.0382834770703,
+   "energy_kwh_warm": 0.00030417730096585286,
+   "usd_per_image_warm_community": 0.00026061944444444443,
+   "usd_per_image_cold_community": 0.00207485,
+   "usd_per_image_warm_secure": 0.0006822097222222222,
+   "usd_per_image_cold_secure": 0.0054312250000000005,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 1.5208865048292644e-05,
+    "0.1": 3.0417730096585287e-05,
+    "0.15": 4.5626595144877926e-05,
+    "0.2": 6.0835460193170574e-05,
+    "0.3": 9.125319028975585e-05
+   }
+  },
+  {
+   "workflow": "W5",
+   "device": "rtx5090",
+   "nodes_profiled": 6,
+   "warm_s": 1.8755,
+   "cold_s": 15.906,
+   "energy_j_warm": 955.5261246635037,
+   "energy_kwh_warm": 0.0002654239235176399,
+   "usd_per_image_warm_community": 0.00035947083333333335,
+   "usd_per_image_cold_community": 0.0030486499999999995,
+   "usd_per_image_warm_secure": 0.0007241513888888889,
+   "usd_per_image_cold_secure": 0.006141483333333333,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 1.3271196175881995e-05,
+    "0.1": 2.654239235176399e-05,
+    "0.15": 3.981358852764598e-05,
+    "0.2": 5.308478470352798e-05,
+    "0.3": 7.962717705529197e-05
+   }
+  },
+  {
+   "workflow": "W5",
+   "device": "spark",
+   "nodes_profiled": 6,
+   "warm_s": 5.367000000000001,
+   "cold_s": 17.3885,
+   "energy_j_warm": 458.9680739023546,
+   "energy_kwh_warm": 0.00012749113163954294,
+   "usd_per_image_warm_community": null,
+   "usd_per_image_cold_community": null,
+   "usd_per_image_warm_secure": null,
+   "usd_per_image_cold_secure": null,
+   "electricity_sweep_usd_per_image": {
+    "0.05": 6.374556581977147e-06,
+    "0.1": 1.2749113163954294e-05,
+    "0.15": 1.912366974593144e-05,
+    "0.2": 2.549822632790859e-05,
+    "0.3": 3.824733949186288e-05
+   }
+  }
+ ],
+ "settlement_fee_lamports_per_subjob": {
+  "release": 25000.0,
+  "slash+compensate": 55000.0
+ },
+ "settlement_fee_usd_sweep_by_sol_price": {
+  "release": {
+   "50": 0.00125,
+   "100": 0.0025,
+   "150": 0.0037500000000000003,
+   "200": 0.005,
+   "300": 0.007500000000000001
+  },
+  "slash+compensate": {
+   "50": 0.0027500000000000003,
+   "100": 0.0055000000000000005,
+   "150": 0.00825,
+   "200": 0.011000000000000001,
+   "300": 0.0165
+  }
+ },
+ "sweeps_note": "electricity and SOL values are a sensitivity grid, NOT prices; no tariff or SOL price was read",
+ "prices": [
+  {
+   "id": "cloud-rtx3090-community",
+   "kind": "cloud_gpu_per_hour",
+   "value": 0.22,
+   "currency": "USD",
+   "source_url": "Runpod GPU catalog (API, get-gpu-type), community cloud",
+   "date": "2026-12-01",
+   "note": "RTX 3090, on demand"
+  },
+  {
+   "id": "cloud-rtx3090-secure",
+   "kind": "cloud_gpu_per_hour",
+   "value": 0.5,
+   "currency": "USD",
+   "source_url": "Runpod GPU catalog (API, get-gpu-type), secure cloud; billed rate, LOG 2026-11-30 22:06",
+   "date": "2026-12-01",
+   "note": "RTX 3090, on demand"
+  },
+  {
+   "id": "cloud-rtx4090-community",
+   "kind": "cloud_gpu_per_hour",
+   "value": 0.34,
+   "currency": "USD",
+   "source_url": "Runpod GPU catalog (API, get-gpu-type), community cloud",
+   "date": "2026-12-01",
+   "note": "RTX 4090, on demand"
+  },
+  {
+   "id": "cloud-rtx4090-secure",
+   "kind": "cloud_gpu_per_hour",
+   "value": 0.89,
+   "currency": "USD",
+   "source_url": "Runpod GPU catalog (API, get-gpu-type), secure cloud; billed rate, LOG 2026-12-01 01:16",
+   "date": "2026-12-01",
+   "note": "RTX 4090, on demand"
+  },
+  {
+   "id": "cloud-rtx5090-community",
+   "kind": "cloud_gpu_per_hour",
+   "value": 0.69,
+   "currency": "USD",
+   "source_url": "Runpod GPU catalog (API, get-gpu-type), community cloud",
+   "date": "2026-12-01",
+   "note": "RTX 5090, on demand"
+  },
+  {
+   "id": "cloud-rtx5090-secure",
+   "kind": "cloud_gpu_per_hour",
+   "value": 1.39,
+   "currency": "USD",
+   "source_url": "Runpod GPU catalog (API, get-gpu-type), secure cloud; billed rate, LOG 2026-11-30 22:06",
+   "date": "2026-12-01",
+   "note": "RTX 5090, on demand"
+  }
+ ]
+}

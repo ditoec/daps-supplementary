@@ -1,0 +1,10 @@
+{
+ "workflow_id": "W1",
+ "split": true,
+ "freeze_sha256": "7014c5d1bff7227453c954c9cc562cbacf77c21a64bb8f24269470507de384b8",
+ "verdicts": "verdicts.jsonl",
+ "n": 20,
+ "fail": 20,
+ "pass": 0,
+ "inconclusive": 0
+}

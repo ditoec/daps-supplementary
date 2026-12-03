@@ -1,0 +1,412 @@
+{
+ "run_ids": [
+  "20261201-wpD3-e5-w2-p0-02",
+  "20261201-wpD3-sim-e5-w2-p0-01",
+  "20261201-wpD3-e5-w2-d-02",
+  "20261201-wpD3-sim-e5-w2-d-01",
+  "20261201-wpD3-e5-w2-dver-02",
+  "20261201-wpD3-sim-e5-w2-dver-01",
+  "20261201-wpD3-e5-w5-p0-02",
+  "20261201-wpD3-sim-e5-w5-p0-01",
+  "20261201-wpD3-e5-w5-d-02",
+  "20261201-wpD3-sim-e5-w5-d-01",
+  "20261201-wpD3-e5-w5-dver-02",
+  "20261201-wpD3-sim-e5-w5-dver-01"
+ ],
+ "generated_by": {
+  "script": "daps/analysis/simval.py",
+  "commit": "0b815d20163dd6a64246717191a4e6b8a7c3f5f1"
+ },
+ "freeze_sha256": "7014c5d1bff7227453c954c9cc562cbacf77c21a64bb8f24269470507de384b8",
+ "evidence_level": [
+  "simulator",
+  "testbed"
+ ],
+ "median_error": 0.4539374434066113,
+ "p90_error": 0.754456751927398,
+ "max_error": 3.7479969684933008,
+ "n_configs": 6,
+ "best_policy_agreement": 3,
+ "best_policy_configs": 6,
+ "ranking": [
+  {
+   "workflow": "W2",
+   "link_profile": "fabric",
+   "tol": 0.1155813639502376,
+   "best_testbed": [
+    "P0"
+   ],
+   "best_sim": [
+    "P0"
+   ],
+   "agree": true
+  },
+  {
+   "workflow": "W5",
+   "link_profile": "fabric",
+   "tol": 0.1181895098355235,
+   "best_testbed": [
+    "P0"
+   ],
+   "best_sim": [
+    "D",
+    "D-ver"
+   ],
+   "agree": false
+  }
+ ],
+ "configs": [
+  {
+   "testbed_run": "20261201-wpD3-e5-w2-p0-02",
+   "sim_run": "20261201-wpD3-sim-e5-w2-p0-01",
+   "n": 10,
+   "workflow": "W2",
+   "policy": "P0",
+   "link_profile": "fabric",
+   "testbed_median_s": 7.035104367416352,
+   "sim_median_s": 5.947500000000218,
+   "error": 0.15459676368888858,
+   "testbed_latencies_s": [
+    12.255418689921498,
+    7.039110093843192,
+    7.0125955287367105,
+    6.941336114890873,
+    7.103543261997402,
+    6.764931862708181,
+    7.100603448227048,
+    7.031098640989512,
+    7.626943496055901,
+    6.3720504231750965
+   ],
+   "sim_latencies_s": [
+    18.476034990378892,
+    5.947499999999991,
+    5.947499999999991,
+    5.947499999999991,
+    5.947499999999991,
+    5.947500000000218,
+    5.947500000000218,
+    5.947500000000218,
+    5.947500000000218,
+    5.947500000000218
+   ],
+   "testbed_iqr_over_median": 0.020420072354269684,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.1155813639502376,
+   "cell": "e5-w2-p0",
+   "testbed_done": 10,
+   "testbed_n": 10,
+   "K": [
+    1
+   ],
+   "providers_used": [
+    "rtx5090"
+   ],
+   "relayed_handoffs": 0,
+   "relayed_bytes": 0,
+   "relay_s_median": null,
+   "subjobs_failed": 0
+  },
+  {
+   "testbed_run": "20261201-wpD3-e5-w2-d-02",
+   "sim_run": "20261201-wpD3-sim-e5-w2-d-01",
+   "n": 10,
+   "workflow": "W2",
+   "policy": "D",
+   "link_profile": "fabric",
+   "testbed_median_s": 26.80597768886946,
+   "sim_median_s": 6.676733155547481,
+   "error": 0.7509237218264255,
+   "testbed_latencies_s": [
+    29.05515713756904,
+    24.42083980003372,
+    23.56638200301677,
+    26.5756939467974,
+    27.102417373098433,
+    26.28021566895768,
+    33.1041276040487,
+    27.036261430941522,
+    28.375729978084564,
+    24.51876859506592
+   ],
+   "sim_latencies_s": [
+    20.187548023945382,
+    15.214268145925644,
+    6.676733155546685,
+    6.676733155546685,
+    6.676733155546572,
+    6.676733155547481,
+    6.676733155547481,
+    6.676733155547481,
+    6.676733155547481,
+    6.676733155547481
+   ],
+   "testbed_iqr_over_median": 0.1155813639502376,
+   "best_testbed": false,
+   "best_sim": false,
+   "best_agree": true,
+   "tie_tol": 0.1155813639502376,
+   "cell": "e5-w2-d",
+   "testbed_done": 10,
+   "testbed_n": 10,
+   "K": [
+    7
+   ],
+   "providers_used": [
+    "rtx3090",
+    "rtx5090",
+    "spark1",
+    "spark2"
+   ],
+   "relayed_handoffs": 10,
+   "relayed_bytes": 2624480,
+   "relay_s_median": 0.5487451644148678,
+   "subjobs_failed": 0
+  },
+  {
+   "testbed_run": "20261201-wpD3-e5-w2-dver-02",
+   "sim_run": "20261201-wpD3-sim-e5-w2-dver-01",
+   "n": 10,
+   "workflow": "W2",
+   "policy": "D-ver",
+   "link_profile": "fabric",
+   "testbed_median_s": 27.19167889142409,
+   "sim_median_s": 6.676733155547481,
+   "error": 0.754456751927398,
+   "testbed_latencies_s": [
+    33.08958861231804,
+    27.512497812043875,
+    27.05559998890385,
+    26.810023648198694,
+    24.878176509868354,
+    27.26894264528528,
+    27.228180591017008,
+    27.609494116157293,
+    27.15517719183117,
+    26.062234048731625
+   ],
+   "sim_latencies_s": [
+    20.187548023945382,
+    15.214268145925644,
+    6.676733155546685,
+    6.676733155546685,
+    6.676733155546572,
+    6.676733155547481,
+    6.676733155547481,
+    6.676733155547481,
+    6.676733155547481,
+    6.676733155547481
+   ],
+   "testbed_iqr_over_median": 0.02133708953007047,
+   "best_testbed": false,
+   "best_sim": false,
+   "best_agree": true,
+   "tie_tol": 0.1155813639502376,
+   "cell": "e5-w2-dver",
+   "testbed_done": 10,
+   "testbed_n": 10,
+   "K": [
+    7
+   ],
+   "providers_used": [
+    "rtx3090",
+    "rtx5090",
+    "spark1",
+    "spark2"
+   ],
+   "relayed_handoffs": 10,
+   "relayed_bytes": 2624480,
+   "relay_s_median": 0.490808236412704,
+   "subjobs_failed": 0
+  },
+  {
+   "testbed_run": "20261201-wpD3-e5-w5-p0-02",
+   "sim_run": "20261201-wpD3-sim-e5-w5-p0-01",
+   "n": 10,
+   "workflow": "W5",
+   "policy": "P0",
+   "link_profile": "fabric",
+   "testbed_median_s": 3.3312946362420917,
+   "sim_median_s": 15.816976834035444,
+   "error": 3.7479969684933008,
+   "testbed_latencies_s": [
+    11.994310982059687,
+    6.371298463083804,
+    2.3994537256658077,
+    3.342490268871188,
+    3.087558478116989,
+    3.5273754820227623,
+    3.427808679174632,
+    3.172363370191306,
+    2.664121047127992,
+    3.320099003612995
+   ],
+   "sim_latencies_s": [
+    15.905999999999992,
+    15.816976834035529,
+    15.816976834035586,
+    15.816976834035586,
+    15.816976834035586,
+    15.816976834035358,
+    15.816976834035358,
+    15.816976834035358,
+    15.816976834035358,
+    15.816976834035358
+   ],
+   "testbed_iqr_over_median": 0.1181895098355235,
+   "best_testbed": true,
+   "best_sim": false,
+   "best_agree": false,
+   "tie_tol": 0.1181895098355235,
+   "cell": "e5-w5-p0",
+   "testbed_done": 10,
+   "testbed_n": 10,
+   "K": [
+    1
+   ],
+   "providers_used": [
+    "rtx5090"
+   ],
+   "relayed_handoffs": 0,
+   "relayed_bytes": 0,
+   "relay_s_median": null,
+   "subjobs_failed": 0
+  },
+  {
+   "testbed_run": "20261201-wpD3-e5-w5-d-02",
+   "sim_run": "20261201-wpD3-sim-e5-w5-d-01",
+   "n": 10,
+   "workflow": "W5",
+   "policy": "D",
+   "link_profile": "fabric",
+   "testbed_median_s": 15.997570782667026,
+   "sim_median_s": 13.864865570792062,
+   "error": 0.13331431633268329,
+   "testbed_latencies_s": [
+    15.415125429164618,
+    15.857430426869541,
+    15.966977890115231,
+    15.806146168150008,
+    15.98868687171489,
+    16.539102629292756,
+    16.006454693619162,
+    16.59608282102272,
+    16.669031807687134,
+    17.379797790199518
+   ],
+   "sim_latencies_s": [
+    14.277388736755952,
+    13.864865570791551,
+    13.864865570791494,
+    13.864865570791494,
+    13.86486557079138,
+    13.864865570792062,
+    13.864865570792062,
+    13.864865570792062,
+    13.864865570792062,
+    13.864865570792062
+   ],
+   "testbed_iqr_over_median": 0.04357039514802267,
+   "best_testbed": false,
+   "best_sim": true,
+   "best_agree": false,
+   "tie_tol": 0.1181895098355235,
+   "cell": "e5-w5-d",
+   "testbed_done": 10,
+   "testbed_n": 10,
+   "K": [
+    4
+   ],
+   "providers_used": [
+    "rtx3090",
+    "rtx5090",
+    "spark1"
+   ],
+   "relayed_handoffs": 0,
+   "relayed_bytes": 0,
+   "relay_s_median": null,
+   "subjobs_failed": 0
+  },
+  {
+   "testbed_run": "20261201-wpD3-e5-w5-dver-02",
+   "sim_run": "20261201-wpD3-sim-e5-w5-dver-01",
+   "n": 10,
+   "workflow": "W5",
+   "policy": "D-ver",
+   "link_profile": "fabric",
+   "testbed_median_s": 16.446100148605183,
+   "sim_median_s": 13.864865570792062,
+   "error": 0.1569511649867971,
+   "testbed_latencies_s": [
+    17.19275363208726,
+    16.55502198310569,
+    17.0192203479819,
+    15.898687333799899,
+    16.500804745126516,
+    16.148817060980946,
+    16.5087759681046,
+    14.523088014218956,
+    16.19575836835429,
+    16.39139555208385
+   ],
+   "sim_latencies_s": [
+    14.277388736755952,
+    13.864865570791551,
+    13.864865570791494,
+    13.864865570791494,
+    13.86486557079138,
+    13.864865570792062,
+    13.864865570792062,
+    13.864865570792062,
+    13.864865570792062,
+    13.864865570792062
+   ],
+   "testbed_iqr_over_median": 0.023282607309405817,
+   "best_testbed": false,
+   "best_sim": true,
+   "best_agree": false,
+   "tie_tol": 0.1181895098355235,
+   "cell": "e5-w5-dver",
+   "testbed_done": 10,
+   "testbed_n": 10,
+   "K": [
+    4
+   ],
+   "providers_used": [
+    "rtx3090",
+    "rtx5090",
+    "spark1"
+   ],
+   "relayed_handoffs": 0,
+   "relayed_bytes": 0,
+   "relay_s_median": null,
+   "subjobs_failed": 0
+  }
+ ],
+ "acceptance": {
+  "median_makespan_error": 0.1,
+  "p90_makespan_error": 0.2,
+  "best_policy_agreement_min": 18,
+  "of_configs": 20,
+  "below": "simulator-only results reported as indicative",
+  "above": "simulator-only results shown only as sensitivity"
+ },
+ "passes": {
+  "median": false,
+  "p90": false,
+  "best_policy": false
+ },
+ "accepted": false,
+ "consequence": "simulator-only results shown only as sensitivity",
+ "schema": "daps.e5_mixed_pool/v1",
+ "gap": "E5",
+ "exploratory": true,
+ "split": "dev",
+ "generated_by_report": {
+  "script": "daps/tools/e45_report.py",
+  "commit": "0b815d20163dd6a64246717191a4e6b8a7c3f5f1"
+ },
+ "note": "Mixed pool: Sparks 1-2 (GB10) + RTX 4090/3090/5090 on Runpod through the HTTPS proxy (token). Not the pre-registered simulator validation; the frozen bars are applied for reference only."
+}

@@ -1,0 +1,9 @@
+host RAM:
+               total        used        free      shared  buff/cache   available
+Mem:             124           8          24           0          91         116
+Swap:              0           0           0
+cgroup v2 controllers: cpuset cpu io memory hugetlb pids rdma misc
+container memory.max: 60999999488
+per-worker RAM limit: AVAILABLE (memory controller delegated)
+model read from disk (O_DIRECT, 2 GB):
+2147483648 bytes (2.1 GB, 2.0 GiB) copied, 0.339947 s, 6.3 GB/s

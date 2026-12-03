@@ -1,0 +1,22 @@
+[
+ "/work/esj/venv-main/bin/python",
+ "-m",
+ "daps.hv",
+ "inputs",
+ "--worker",
+ "http://127.0.0.1:47101",
+ "--handoff",
+ "127.0.0.1:47103",
+ "--workflow",
+ "W2",
+ "--prompts",
+ "/work/daps-ws/artifact/experiments/configs/prompts_dev.txt",
+ "--limit",
+ "20",
+ "--samplers",
+ "plain",
+ "--name",
+ "ks-inputs-w2-rtx5090",
+ "--device",
+ "rtx5090"
+]

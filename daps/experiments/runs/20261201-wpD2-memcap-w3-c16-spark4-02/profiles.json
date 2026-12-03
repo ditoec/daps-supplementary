@@ -1,0 +1,496 @@
+{
+ "schema": "daps.profiles/v1",
+ "evidence_level": "testbed",
+ "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02",
+ "device": "spark4",
+ "mem_cap_gb": 16.0,
+ "nodes": {
+  "W3/12": {
+   "spark4": {
+    "exec_s": 0.001,
+    "exec_s_iqr": 0.0,
+    "cold_s": 0.012,
+    "cold_s_iqr": 0.0,
+    "load_s": 0.011,
+    "energy_j": 3.1660375299677255,
+    "energy_j_iqr": 0.015676905233413585,
+    "peak_mem_gb": 1.2520294189453125,
+    "out_bytes": 262480,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "12"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/22": {
+   "spark4": {
+    "exec_s": 0.001,
+    "exec_s_iqr": 0.0,
+    "cold_s": 0.002,
+    "cold_s_iqr": 0.0,
+    "load_s": 0.001,
+    "energy_j": 3.151337568741292,
+    "energy_j_iqr": 0.003201525751501233,
+    "peak_mem_gb": 1.2512092590332031,
+    "out_bytes": 262480,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "22"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/32": {
+   "spark4": {
+    "exec_s": 0.0005,
+    "exec_s_iqr": 0.0015,
+    "cold_s": 0.003,
+    "cold_s_iqr": 0.0,
+    "load_s": 0.0025,
+    "energy_j": 3.1325624882841434,
+    "energy_j_iqr": 0.017013893544128855,
+    "peak_mem_gb": 1.250885009765625,
+    "out_bytes": 262480,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "32"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/42": {
+   "spark4": {
+    "exec_s": 0.0005,
+    "exec_s_iqr": 0.0015,
+    "cold_s": 0.003,
+    "cold_s_iqr": 0.0,
+    "load_s": 0.0025,
+    "energy_j": 3.144106704845326,
+    "energy_j_iqr": 0.0272257298848122,
+    "peak_mem_gb": 1.2513046264648438,
+    "out_bytes": 262480,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "42"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/50": {
+   "spark4": {
+    "exec_s": 0.0,
+    "exec_s_iqr": 0.0,
+    "cold_s": 0.091,
+    "cold_s_iqr": 0.0,
+    "load_s": 0.091,
+    "energy_j": 3.137644671337912,
+    "energy_j_iqr": 0.010351037346990832,
+    "peak_mem_gb": 1.4431686401367188,
+    "out_bytes": 50331960,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "50"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/7": {
+   "spark4": {
+    "exec_s": 0.001,
+    "exec_s_iqr": 0.0,
+    "cold_s": 2.027,
+    "cold_s_iqr": 0.0,
+    "load_s": 2.0260000000000002,
+    "energy_j": 3.445602916872145,
+    "energy_j_iqr": 0.03563540636193929,
+    "peak_mem_gb": 3.5054931640625,
+    "out_bytes": 636304,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "7"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/11": {
+   "spark4": {
+    "exec_s": 0.0005,
+    "exec_s_iqr": 0.0015,
+    "cold_s": 1.042,
+    "cold_s_iqr": 0.0,
+    "load_s": 1.0415,
+    "energy_j": 3.5841867403203116,
+    "energy_j_iqr": 0.011635578866640461,
+    "peak_mem_gb": 3.4733314514160156,
+    "out_bytes": 636312,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "11"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/21": {
+   "spark4": {
+    "exec_s": 0.0005,
+    "exec_s_iqr": 0.0015,
+    "cold_s": 1.024,
+    "cold_s_iqr": 0.0,
+    "load_s": 1.0235,
+    "energy_j": 3.6791796345263714,
+    "energy_j_iqr": 0.0063344872556627685,
+    "peak_mem_gb": 3.5038223266601562,
+    "out_bytes": 636312,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "21"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/31": {
+   "spark4": {
+    "exec_s": 0.5259999999999999,
+    "exec_s_iqr": 1.575,
+    "cold_s": 0.002,
+    "cold_s_iqr": 0.0,
+    "load_s": -0.5239999999999999,
+    "energy_j": 11.68325182450353,
+    "energy_j_iqr": 24.342817785266085,
+    "peak_mem_gb": 3.5423126220703125,
+    "out_bytes": 636312,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "31"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/41": {
+   "spark4": {
+    "exec_s": 0.001,
+    "exec_s_iqr": 0.0,
+    "cold_s": 1.043,
+    "cold_s_iqr": 0.0,
+    "load_s": 1.042,
+    "energy_j": 3.6484419890585027,
+    "energy_j_iqr": 0.0235041048102147,
+    "peak_mem_gb": 3.5009536743164062,
+    "out_bytes": 636312,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "41"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/13": {
+   "spark4": {
+    "exec_s": 11.7055,
+    "exec_s_iqr": 0.07350000000000279,
+    "cold_s": 15.517,
+    "cold_s_iqr": 0.0,
+    "load_s": 3.8114999999999988,
+    "energy_j": 1030.6128622032438,
+    "energy_j_iqr": 4.5894645597527415,
+    "peak_mem_gb": 9.079269409179688,
+    "out_bytes": 262768,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "13"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/23": {
+   "spark4": {
+    "exec_s": 11.787500000000001,
+    "exec_s_iqr": 0.019499999999998963,
+    "cold_s": 12.892,
+    "cold_s_iqr": 0.0,
+    "load_s": 1.104499999999998,
+    "energy_j": 1032.4077767945605,
+    "energy_j_iqr": 3.0128896534361047,
+    "peak_mem_gb": 9.142803192138672,
+    "out_bytes": 262768,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "23"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/33": {
+   "spark4": {
+    "exec_s": 11.7875,
+    "exec_s_iqr": 0.05549999999999855,
+    "cold_s": 12.834,
+    "cold_s_iqr": 0.0,
+    "load_s": 1.0465,
+    "energy_j": 1030.7403405456034,
+    "energy_j_iqr": 2.6062883034114748,
+    "peak_mem_gb": 9.179370880126953,
+    "out_bytes": 262768,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "33"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/43": {
+   "spark4": {
+    "exec_s": 11.8,
+    "exec_s_iqr": 0.005999999999998451,
+    "cold_s": 12.82,
+    "cold_s_iqr": 0.0,
+    "load_s": 1.0199999999999996,
+    "energy_j": 1031.1061874534703,
+    "energy_j_iqr": 1.4229051262095709,
+    "peak_mem_gb": 9.177696228027344,
+    "out_bytes": 262768,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "43"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/14": {
+   "spark4": {
+    "exec_s": 0.55,
+    "exec_s_iqr": 0.1710000000000001,
+    "cold_s": 1.069,
+    "cold_s_iqr": 0.0,
+    "load_s": 0.5189999999999999,
+    "energy_j": 31.800272084100868,
+    "energy_j_iqr": 17.73591252359678,
+    "peak_mem_gb": 9.615562438964844,
+    "out_bytes": 12583224,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "14"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/24": {
+   "spark4": {
+    "exec_s": 0.5135000000000001,
+    "exec_s_iqr": 0.007499999999999951,
+    "cold_s": 0.806,
+    "cold_s_iqr": 0.0,
+    "load_s": 0.2925,
+    "energy_j": 26.29840274392045,
+    "energy_j_iqr": 1.7948564811225545,
+    "peak_mem_gb": 9.67947006225586,
+    "out_bytes": 12583224,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "24"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/34": {
+   "spark4": {
+    "exec_s": 0.4925,
+    "exec_s_iqr": 0.007500000000000007,
+    "cold_s": 0.797,
+    "cold_s_iqr": 0.0,
+    "load_s": 0.30450000000000005,
+    "energy_j": 26.208204657513786,
+    "energy_j_iqr": 11.623944494200352,
+    "peak_mem_gb": 9.779308319091797,
+    "out_bytes": 12583224,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "34"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/44": {
+   "spark4": {
+    "exec_s": 0.488,
+    "exec_s_iqr": 0.0029999999999998916,
+    "cold_s": 0.771,
+    "cold_s_iqr": 0.0,
+    "load_s": 0.28300000000000003,
+    "energy_j": 28.796962218894624,
+    "energy_j_iqr": 10.726473092094537,
+    "peak_mem_gb": 9.755329132080078,
+    "out_bytes": 12583224,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "44"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/51": {
+   "spark4": {
+    "exec_s": 0.378,
+    "exec_s_iqr": 0.21300000000000008,
+    "cold_s": 0.148,
+    "cold_s_iqr": 0.0,
+    "load_s": -0.23,
+    "energy_j": 12.600720635593351,
+    "energy_j_iqr": 6.52216416741784,
+    "peak_mem_gb": 9.915740966796875,
+    "out_bytes": 50331960,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "51"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/52": {
+   "spark4": {
+    "exec_s": 0.179,
+    "exec_s_iqr": 0.0030000000000000027,
+    "cold_s": 0.152,
+    "cold_s_iqr": 0.0,
+    "load_s": -0.026999999999999996,
+    "energy_j": 7.136597046935931,
+    "energy_j_iqr": 0.05219472647644707,
+    "peak_mem_gb": 10.08724594116211,
+    "out_bytes": 50331960,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "52"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/53": {
+   "spark4": {
+    "exec_s": 0.2425,
+    "exec_s_iqr": 0.29250000000000004,
+    "cold_s": 0.15,
+    "cold_s_iqr": 0.0,
+    "load_s": -0.0925,
+    "energy_j": 7.464279882833361,
+    "energy_j_iqr": 9.379381960462776,
+    "peak_mem_gb": 10.26361083984375,
+    "out_bytes": 50331960,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "53"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/54": {
+   "spark4": {
+    "exec_s": 0.197,
+    "exec_s_iqr": 0.027000000000000024,
+    "cold_s": 0.144,
+    "cold_s_iqr": 0.0,
+    "load_s": -0.05300000000000002,
+    "energy_j": 7.9150015628407715,
+    "energy_j_iqr": 1.0807956089288888,
+    "peak_mem_gb": 10.52520751953125,
+    "out_bytes": 50331960,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "54"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  },
+  "W3/60": {
+   "spark4": {
+    "exec_s": 0.6245,
+    "exec_s_iqr": 0.0465000000000001,
+    "cold_s": 0.597,
+    "cold_s_iqr": 0.0,
+    "load_s": -0.02750000000000008,
+    "energy_j": 13.932948425670514,
+    "energy_j_iqr": 0.6028782988203236,
+    "peak_mem_gb": 10.707756042480469,
+    "out_bytes": 50331960,
+    "n_warm": 2,
+    "n_cold": 1,
+    "unit": [
+     "60"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261201-wpD2-memcap-w3-c16-spark4-02"
+   }
+  }
+ },
+ "outputs": {
+  "W3/12.0": 262480,
+  "W3/22.0": 262480,
+  "W3/32.0": 262480,
+  "W3/42.0": 262480,
+  "W3/50.0": 50331960,
+  "W3/7.0": 636304,
+  "W3/11.0": 636312,
+  "W3/21.0": 636312,
+  "W3/31.0": 636312,
+  "W3/41.0": 636312,
+  "W3/13.0": 262768,
+  "W3/23.0": 262768,
+  "W3/33.0": 262768,
+  "W3/43.0": 262768,
+  "W3/14.0": 12583224,
+  "W3/24.0": 12583224,
+  "W3/34.0": 12583224,
+  "W3/44.0": 12583224,
+  "W3/51.0": 50331960,
+  "W3/52.0": 50331960,
+  "W3/53.0": 50331960,
+  "W3/54.0": 50331960,
+  "W3/60.0": 50331960
+ },
+ "models": {},
+ "mem_source": "cgroup memory.current"
+}

@@ -1,0 +1,56 @@
+{
+ "started_utc": "2026-12-02T16:59:09Z",
+ "steps": [
+  {
+   "t": "16:59:09",
+   "step": "waiting for workers",
+   "left_min": 63.4
+  },
+  {
+   "t": "16:59:09",
+   "step": "workers",
+   "left_min": 63.4,
+   "n": 4,
+   "ram_limit_gb": {
+    "p1": "0",
+    "p2": "0",
+    "p3": "0",
+    "p4": "0"
+   }
+  },
+  {
+   "t": "16:59:10",
+   "step": "reachability",
+   "left_min": 63.4,
+   "reach": {
+    "p1": "ok",
+    "p2": "ok",
+    "p3": "ok",
+    "p4": "ok"
+   }
+  },
+  {
+   "t": "16:59:11",
+   "step": "addendum reused",
+   "left_min": 63.4,
+   "sha256": "c9160f56ef7e9c31e1e0d4e562277a790958330a03dea043456f5ba051bc4a70"
+  },
+  {
+   "t": "17:23:00",
+   "step": "cell",
+   "left_min": 39.6,
+   "cell": "h2b-w2-p1-b",
+   "ok": true,
+   "n_done": 30,
+   "median": 8.07187573693227,
+   "within": 26
+  },
+  {
+   "t": "17:23:00",
+   "step": "done",
+   "left_min": 39.6,
+   "why": "complete (reused addendum)"
+  }
+ ],
+ "end": "complete (reused addendum)"
+}

@@ -1,0 +1,273 @@
+{
+ "schema": "daps.analysis/v0-draft",
+ "run_ids": [
+  "20261202-wpD7-h2b-conf-w2-d-b-01",
+  "20261202-wpD7-h2b-conf-w2-p1-b-01",
+  "20261202-wpD7-h2b-w2-d-b-01",
+  "20261202-wpD7-h2b-w2-d-c-01",
+  "20261202-wpD7-h2b-w2-p1-b-01",
+  "20261202-wpD7-h2b-w4-d-b-01",
+  "20261202-wpD7-h2b-w4-p1-b-01"
+ ],
+ "generated_by": {
+  "script": "daps/analysis/capacity_h2b.py",
+  "commit": "65ac79fcfd6b2650d7885308e9ae52fd494d8e5a"
+ },
+ "freeze_sha256": "e9b2a7e8a4448079b0ddffb90dfce9637877b9f50a1cf3982869275f2576c8f9",
+ "evidence_level": "testbed",
+ "addendum": {
+  "prereg_sha256": "8d4160b48086d3ecc13331a6873627539dad2ba9f51634ec1f8626a60b31984b",
+  "pool": {
+   "workers": 4,
+   "device": "rtx4090",
+   "mem_cap_gb": 12.0,
+   "link_profile": "home100m40ms",
+   "ram_limit_gb": {
+    "p1": "16",
+    "p2": "0",
+    "p3": "0",
+    "p4": "0"
+   }
+  },
+  "pilot": {
+   "schema": "daps.h2b_pilot/v1",
+   "bound_factor": 3.0,
+   "loads": {
+    "b": 0.7,
+    "c": 1.0
+   },
+   "workflows": {
+    "W2": {
+     "p0_median_s": 7.812399319955148,
+     "latency_bound_s": 23.44,
+     "p0_run": "20261202-wpD7-pilot-w2-p0-a-01",
+     "p1_throughput_per_s": 0.28465,
+     "p1_sat_run": "20261202-wpD7-pilot-w2-p1-sat-01",
+     "rates_per_s": {
+      "b": 0.19925,
+      "c": 0.28465
+     }
+    },
+    "W4": {
+     "p0_median_s": 30.029700143029913,
+     "latency_bound_s": 90.09,
+     "p0_run": "20261202-wpD7-pilot-w4-p0-a-01",
+     "p1_throughput_per_s": 0.0564,
+     "p1_sat_run": "20261202-wpD7-pilot-w4-p1-sat-01",
+     "rates_per_s": {
+      "b": 0.03948,
+      "c": 0.0564
+     }
+    }
+   },
+   "loads_per_request_p1": {
+    "W2": 1.25,
+    "W4": 1.25
+   }
+  },
+  "deviations": [
+   "cell order: the load-(b) cells, then the confirmatory block, then the secondary cells, because only the remaining balance of about US$5 was available (decided before any data)",
+   "host RAM limit of 16 GB applied only where the host delegates cgroup memory control (recorded per worker)",
+   "pool in EU-RO-1 with a separate relay pod after the 2026-12-02 networking incidents"
+  ]
+ },
+ "rows": [
+  {
+   "run_id": "20261202-wpD7-h2b-conf-w2-d-b-01",
+   "cell": "h2b-conf-w2-d-b",
+   "block": "confirm",
+   "workflow": "W2",
+   "policy": "D",
+   "load": "b",
+   "arrival_rate": 0.19925,
+   "latency_bound_s": 23.44,
+   "n": 30,
+   "n_done": 7,
+   "served": 7,
+   "served_share": 0.23333333333333334,
+   "ci_lo": 0.11792388144489496,
+   "ci_hi": 0.40928326158122164,
+   "latency_p50_s": 13.282869743648916,
+   "p50_ci_lo": 11.072320421459153,
+   "p50_ci_hi": 15.710876598255709,
+   "latency_p95_s": 17.05612575013656,
+   "throughput_per_s": 0.05233037608520429
+  },
+  {
+   "run_id": "20261202-wpD7-h2b-conf-w2-p1-b-01",
+   "cell": "h2b-conf-w2-p1-b",
+   "block": "confirm",
+   "workflow": "W2",
+   "policy": "P1",
+   "load": "b",
+   "arrival_rate": 0.19925,
+   "latency_bound_s": 23.44,
+   "n": 30,
+   "n_done": 23,
+   "served": 23,
+   "served_share": 0.7666666666666667,
+   "ci_lo": 0.5907167384187784,
+   "ci_hi": 0.8820761185551049,
+   "latency_p50_s": 8.26535701029934,
+   "p50_ci_lo": 8.244782329071313,
+   "p50_ci_hi": 9.168836046243086,
+   "latency_p95_s": 13.713816639198921,
+   "throughput_per_s": 0.15413668956121326
+  },
+  {
+   "run_id": "20261202-wpD7-h2b-w2-d-b-01",
+   "cell": "h2b-w2-d-b",
+   "block": "main",
+   "workflow": "W2",
+   "policy": "D",
+   "load": "b",
+   "arrival_rate": 0.19925,
+   "latency_bound_s": 23.44,
+   "n": 30,
+   "n_done": 5,
+   "served": 2,
+   "served_share": 0.06666666666666667,
+   "ci_lo": 0.018477023791270378,
+   "ci_hi": 0.2132345836261692,
+   "latency_p50_s": 26.562353098066524,
+   "p50_ci_lo": 9.14094400475733,
+   "p50_ci_hi": 30.32984479982406,
+   "latency_p95_s": 30.07775345640257,
+   "throughput_per_s": 0.02964261243706628
+  },
+  {
+   "run_id": "20261202-wpD7-h2b-w2-d-c-01",
+   "cell": "h2b-w2-d-c",
+   "block": "main",
+   "workflow": "W2",
+   "policy": "D",
+   "load": "c",
+   "arrival_rate": 0.28465,
+   "latency_bound_s": 23.44,
+   "n": 30,
+   "n_done": 11,
+   "served": 7,
+   "served_share": 0.23333333333333334,
+   "ci_lo": 0.11792388144489496,
+   "ci_hi": 0.40928326158122164,
+   "latency_p50_s": 18.719594083959237,
+   "p50_ci_lo": 10.374961296794936,
+   "p50_ci_hi": 23.71208899701014,
+   "latency_p95_s": 27.63025449158158,
+   "throughput_per_s": 0.08210533446089499
+  },
+  {
+   "run_id": "20261202-wpD7-h2b-w2-p1-b-01",
+   "cell": "h2b-w2-p1-b",
+   "block": "main",
+   "workflow": "W2",
+   "policy": "P1",
+   "load": "b",
+   "arrival_rate": 0.19925,
+   "latency_bound_s": 23.44,
+   "n": 30,
+   "n_done": 22,
+   "served": 22,
+   "served_share": 0.7333333333333333,
+   "ci_lo": 0.555520383048111,
+   "ci_hi": 0.8581733668040368,
+   "latency_p50_s": 8.521772282780148,
+   "p50_ci_lo": 8.19519655359909,
+   "p50_ci_hi": 9.033301723538898,
+   "latency_p95_s": 11.494681732205207,
+   "throughput_per_s": 0.1294247081639051
+  },
+  {
+   "run_id": "20261202-wpD7-h2b-w4-d-b-01",
+   "cell": "h2b-w4-d-b",
+   "block": "main",
+   "workflow": "W4",
+   "policy": "D",
+   "load": "b",
+   "arrival_rate": 0.03948,
+   "latency_bound_s": 90.09,
+   "n": 30,
+   "n_done": 14,
+   "served": 14,
+   "served_share": 0.4666666666666667,
+   "ci_lo": 0.30232388907699753,
+   "ci_hi": 0.638577003801267,
+   "latency_p50_s": 37.246017207275145,
+   "p50_ci_lo": 35.947025711881,
+   "p50_ci_hi": 51.70833620713964,
+   "latency_p95_s": 53.32311751788948,
+   "throughput_per_s": 0.016659518279653722
+  },
+  {
+   "run_id": "20261202-wpD7-h2b-w4-p1-b-01",
+   "cell": "h2b-w4-p1-b",
+   "block": "main",
+   "workflow": "W4",
+   "policy": "P1",
+   "load": "b",
+   "arrival_rate": 0.03948,
+   "latency_bound_s": 90.09,
+   "n": 30,
+   "n_done": 17,
+   "served": 17,
+   "served_share": 0.5666666666666667,
+   "ci_lo": 0.3919730700081361,
+   "ci_hi": 0.7262251442353347,
+   "latency_p50_s": 36.0548247192055,
+   "p50_ci_lo": 30.885577981825918,
+   "p50_ci_hi": 40.18772002425976,
+   "latency_p95_s": 44.897295569768175,
+   "throughput_per_s": 0.020159515707106685
+  }
+ ],
+ "comparisons": [
+  {
+   "workflow": "W2",
+   "load": "b",
+   "main": {
+    "share_diff_pp": -66.67,
+    "median_change_pct": 211.7,
+    "share_rule": false,
+    "latency_rule": false,
+    "rule_met": false
+   },
+   "confirm": {
+    "share_diff_pp": -53.33,
+    "median_change_pct": 60.71,
+    "share_rule": false,
+    "latency_rule": false,
+    "rule_met": false
+   },
+   "confirm_same_direction": null
+  },
+  {
+   "workflow": "W4",
+   "load": "b",
+   "main": {
+    "share_diff_pp": -10.0,
+    "median_change_pct": 3.3,
+    "share_rule": false,
+    "latency_rule": false,
+    "rule_met": false
+   },
+   "confirm": null,
+   "confirm_same_direction": null
+  }
+ ],
+ "verdict": "not supported",
+ "supported_by": [],
+ "skipped_cells": [
+  "h2b-conf-w4-p1-b",
+  "h2b-conf-w4-d-b",
+  "h2b-w4-p1-c",
+  "h2b-w4-p1-a",
+  "h2b-w4-d-a",
+  "h2b-w4-d-c",
+  "h2b-w2-d-a",
+  "h2b-w2-p1-a",
+  "h2b-w2-p1-c",
+  "h2b-w2-p0-a",
+  "h2b-w4-p0-a"
+ ],
+ "lead_end": "complete; skipped ['h2b-conf-w4-p1-b', 'h2b-conf-w4-d-b', 'h2b-w4-p1-c', 'h2b-w4-p1-a', 'h2b-w4-d-a', 'h2b-w4-d-c', 'h2b-w2-d-a', 'h2b-w2-p1-a', 'h2b-w2-p1-c', 'h2b-w2-p0-a', 'h2b-w4-p0-a']"
+}

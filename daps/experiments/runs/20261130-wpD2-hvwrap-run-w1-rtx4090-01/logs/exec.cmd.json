@@ -1,0 +1,16 @@
+[
+ "/work/esj/venv-main/bin/python",
+ "-m",
+ "daps.hv",
+ "run",
+ "--worker",
+ "http://127.0.0.1:47101",
+ "--handoff",
+ "127.0.0.1:47103",
+ "--inputs-run",
+ "20261130-wpD2-hv-inputs-w1-spark4-01",
+ "--device",
+ "rtx4090",
+ "--name",
+ "hv-w1-rtx4090"
+]

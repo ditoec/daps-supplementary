@@ -1,0 +1,52 @@
+{
+ "schema": "daps.dcal_params/v1",
+ "params": {
+  "o_sj_s": 0.0512597794663161,
+  "o_ho_s": 0.0,
+  "n_rtt": 0.5
+ },
+ "note": "Measured on the H2-extension pool before the grid. o_sj_s: median (wall - exec) of the trivial sub-job; o_ho_s: median over sizes of (push time - D's transfer term at the measured pair RTT and goodput); n_rtt kept at D's 0.5 (one RTT regime: not identifiable).",
+ "inputs": {
+  "sj_reps": 20,
+  "sj_wall_minus_exec_median_s": 0.0512597794663161,
+  "sj_poll_s": [
+   0.05
+  ],
+  "link_pair": "pod3|pod4",
+  "link_rtt_ms": 0.16763503663241863,
+  "link_goodput_mbps": 95.99965324799064,
+  "push_per_size": {
+   "0.26": [
+    {
+     "median_s": 0.021264260401949286,
+     "pred_d_s": 0.021613228615884526,
+     "bytes": 258352
+    }
+   ],
+   "1.5": [
+    {
+     "median_s": 0.12386964296456426,
+     "pred_d_s": 0.12495626855762154,
+     "bytes": 1498464
+    }
+   ],
+   "12.6": [
+    {
+     "median_s": 1.0418477033963427,
+     "pred_d_s": 1.0491369400316304,
+     "bytes": 12588592
+    }
+   ]
+  },
+  "push_residual_median_s": -0.0010866255930572777,
+  "push_residual_min_s": -0.007289236635287688,
+  "push_residual_max_s": -0.00034896821393523916,
+  "measure_labels": [
+   "pod3to4"
+  ],
+  "links_sha256": "57816fafd0ebb0e7863e451c7d19b14bbe073a7b727c83909f5e78279b87bf79",
+  "measure_files": [
+   "measure-pod3to4.json"
+  ]
+ }
+}

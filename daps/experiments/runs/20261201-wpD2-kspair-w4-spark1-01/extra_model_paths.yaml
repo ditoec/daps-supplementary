@@ -1,0 +1,10 @@
+research:
+  base_path: /models
+  checkpoints: checkpoints
+  loras: loras
+  vae: vae
+  controlnet: controlnet
+  upscale_models: upscale_models
+  vae_approx: vae_approx
+  text_encoders: text_encoders
+  diffusion_models: diffusion_models

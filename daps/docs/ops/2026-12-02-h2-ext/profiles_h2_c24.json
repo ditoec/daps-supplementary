@@ -1,0 +1,197 @@
+{
+ "schema": "daps.profiles/v1",
+ "evidence_level": "testbed",
+ "nodes": {
+  "W5/5": {
+   "rtx4090": {
+    "exec_s": 0.001,
+    "exec_s_iqr": 0.00075,
+    "cold_s": 0.0095,
+    "cold_s_iqr": 0.0195,
+    "load_s": 0.0085,
+    "energy_j": 12.275872313183498,
+    "energy_j_iqr": 0.034084438516877924,
+    "peak_mem_gb": 0.40625,
+    "out_bytes": 1048920,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "5"
+    ],
+    "mem_cap_gb": 23.5,
+    "run_id": "20261201-wpD3-h2x-prof-w5-c235-pod3-01"
+   }
+  },
+  "W5/6": {
+   "rtx4090": {
+    "exec_s": 0.001,
+    "exec_s_iqr": 0.0,
+    "cold_s": 2.9875,
+    "cold_s_iqr": 0.4305000000000003,
+    "load_s": 2.9865,
+    "energy_j": 14.66185792713426,
+    "energy_j_iqr": 1.014767568165464,
+    "peak_mem_gb": 10.056640625,
+    "out_bytes": 4197784,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "6"
+    ],
+    "mem_cap_gb": 23.5,
+    "run_id": "20261201-wpD3-h2x-prof-w5-c235-pod3-01"
+   }
+  },
+  "W5/7": {
+   "rtx4090": {
+    "exec_s": 0.001,
+    "exec_s_iqr": 0.00075,
+    "cold_s": 2.997,
+    "cold_s_iqr": 0.011999999999999567,
+    "load_s": 2.996,
+    "energy_j": 14.578118786681113,
+    "energy_j_iqr": 1.2428739158193824,
+    "peak_mem_gb": 10.056640625,
+    "out_bytes": 4197784,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "7"
+    ],
+    "mem_cap_gb": 23.5,
+    "run_id": "20261201-wpD3-h2x-prof-w5-c235-pod3-01"
+   }
+  },
+  "W5/3": {
+   "rtx4090": {
+    "exec_s": 2.075,
+    "exec_s_iqr": 0.003750000000000142,
+    "cold_s": 7.967,
+    "cold_s_iqr": 1.341000000000001,
+    "load_s": 5.8919999999999995,
+    "energy_j": 932.0259854201283,
+    "energy_j_iqr": 98.99069337064077,
+    "peak_mem_gb": 23.181640625,
+    "out_bytes": 1048888,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "3"
+    ],
+    "mem_cap_gb": 23.5,
+    "run_id": "20261201-wpD3-h2x-prof-w5-c235-pod3-01"
+   }
+  },
+  "W5/8": {
+   "rtx4090": {
+    "exec_s": 0.231,
+    "exec_s_iqr": 0.0007500000000000007,
+    "cold_s": 0.4315,
+    "cold_s_iqr": 0.013500000000000068,
+    "load_s": 0.20049999999999998,
+    "energy_j": 61.606797837660494,
+    "energy_j_iqr": 21.537860421137324,
+    "peak_mem_gb": 22.63671875,
+    "out_bytes": 12583224,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "8"
+    ],
+    "mem_cap_gb": 23.5,
+    "run_id": "20261201-wpD3-h2x-prof-w5-c235-pod3-01"
+   }
+  },
+  "W5/9": {
+   "rtx4090": {
+    "exec_s": 0.119,
+    "exec_s_iqr": 0.0007500000000000007,
+    "cold_s": 0.1195,
+    "cold_s_iqr": 0.004500000000000004,
+    "load_s": 0.0005000000000000004,
+    "energy_j": 13.671224035564812,
+    "energy_j_iqr": 0.46686003751714544,
+    "peak_mem_gb": 21.078125,
+    "out_bytes": 12583224,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "9"
+    ],
+    "mem_cap_gb": 23.5,
+    "run_id": "20261201-wpD3-h2x-prof-w5-c235-pod3-01"
+   }
+  }
+ },
+ "models": {
+  "sd_xl_base_1.0.safetensors": {
+   "size_gb": 6.9381,
+   "load_s": {}
+  },
+  "sd_xl_refiner_1.0.safetensors": {
+   "size_gb": 6.076,
+   "load_s": {}
+  },
+  "controlnet-canny-sdxl-1.0.fp16.safetensors": {
+   "size_gb": 2.5021,
+   "load_s": {}
+  },
+  "sdxl_vae.safetensors": {
+   "size_gb": 0.3346,
+   "load_s": {}
+  },
+  "ae.safetensors": {
+   "size_gb": 0.3353,
+   "load_s": {
+    "rtx4090": 0.20049999999999998
+   }
+  },
+  "RealESRGAN_x4plus.pth": {
+   "size_gb": 0.067,
+   "load_s": {}
+  },
+  "taesdxl_decoder.pth": {
+   "size_gb": 0.0049,
+   "load_s": {}
+  },
+  "taesdxl_encoder.pth": {
+   "size_gb": 0.0049,
+   "load_s": {}
+  },
+  "clip_l.safetensors": {
+   "size_gb": 0.2461,
+   "load_s": {
+    "rtx4090": 0.07349501384114861
+   }
+  },
+  "t5xxl_fp16.safetensors": {
+   "size_gb": 9.7878,
+   "load_s": {
+    "rtx4090": 2.9225049861588515
+   }
+  },
+  "flux1-schnell.safetensors": {
+   "size_gb": 23.7825,
+   "load_s": {
+    "rtx4090": 5.8919999999999995
+   }
+  }
+ },
+ "outputs": {
+  "W5/5.0": 1048920,
+  "W5/6.0": 4197784,
+  "W5/7.0": 4197784,
+  "W5/3.0": 1048888,
+  "W5/8.0": 12583224,
+  "W5/9.0": 12583224
+ },
+ "sources": [
+  {
+   "run_id": "20261201-wpD3-h2x-prof-w5-c235-pod3-01",
+   "device": "rtx4090",
+   "as": "rtx4090",
+   "mem_cap_gb": 23.5
+  }
+ ],
+ "method": "merged by tools/merge_profiles.py: device keys mapped, first run per key/device kept; model load_s = largest size-weighted share of a unit's cold-minus-warm time"
+}

@@ -1,0 +1,161 @@
+{
+ "status": "DRAFT for Anjas's approval (runbook \u00a72.4, gap report G3). Nothing has been downloaded.",
+ "note": "Candidates from daps/docs/ops/2026-11-30-wpD0-gap/README.md \u00a73.1. sha256 stays empty until the files are staged and hashed on every Spark (ESJ convention: the Hugging Face LFS object id, the same on every node). Licences marked licence_verified=false could not be read in this session (huggingface.co is not reachable from it) and must be read from each model card before approval. SDXL base 1.0 and SD1.5 are the ESJ files (artifact/experiments/configs/models.json, with their hashes) and are not repeated here.",
+ "esj_models": "artifact/experiments/configs/models.json",
+ "models": [
+  {
+   "filename": "sd_xl_refiner_1.0.safetensors",
+   "dir": "checkpoints",
+   "source": "huggingface",
+   "repo": "stabilityai/stable-diffusion-xl-refiner-1.0",
+   "repo_file": "sd_xl_refiner_1.0.safetensors",
+   "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0/resolve/main/sd_xl_refiner_1.0.safetensors",
+   "used_by": [
+    "W2"
+   ],
+   "licence": "openrail++ (CreativeML Open RAIL++-M), to be read from the model card",
+   "licence_verified": false,
+   "licence_checked_at": "https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0",
+   "size": null,
+   "sha256": "",
+   "note": ""
+  },
+  {
+   "filename": "controlnet-canny-sdxl-1.0.fp16.safetensors",
+   "dir": "controlnet",
+   "source": "huggingface",
+   "repo": "diffusers/controlnet-canny-sdxl-1.0",
+   "repo_file": "diffusion_pytorch_model.fp16.safetensors",
+   "url": "https://huggingface.co/diffusers/controlnet-canny-sdxl-1.0/resolve/main/diffusion_pytorch_model.fp16.safetensors",
+   "used_by": [
+    "W4"
+   ],
+   "licence": "openrail++, to be read from the model card",
+   "licence_verified": false,
+   "licence_checked_at": "https://huggingface.co/diffusers/controlnet-canny-sdxl-1.0",
+   "size": null,
+   "sha256": "",
+   "note": "renamed on staging to the filename the W4 workflow uses"
+  },
+  {
+   "filename": "RealESRGAN_x4plus.pth",
+   "dir": "upscale_models",
+   "source": "github",
+   "repo": "xinntao/Real-ESRGAN",
+   "repo_file": "RealESRGAN_x4plus.pth",
+   "url": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth",
+   "used_by": [
+    "W4"
+   ],
+   "licence": "BSD-3-Clause",
+   "licence_verified": true,
+   "licence_checked_at": "https://github.com/xinntao/Real-ESRGAN/blob/master/LICENSE (read 2026-11-30)",
+   "size": null,
+   "sha256": "",
+   "note": "GitHub release asset, not a Hugging Face repo; the release tag in the URL is the candidate v0.1.0 and must be confirmed"
+  },
+  {
+   "filename": "taesdxl_decoder.safetensors",
+   "dir": "vae_approx",
+   "source": "huggingface",
+   "repo": "madebyollin/taesdxl",
+   "repo_file": "(to confirm: the decoder file ComfyUI's VAELoader expects as taesdxl_decoder.*)",
+   "url": "https://huggingface.co/madebyollin/taesdxl/resolve/main/(to confirm: the decoder file ComfyUI's VAELoader expects as taesdxl_decoder.*)",
+   "used_by": [
+    "AD1"
+   ],
+   "licence": "MIT, to be read from the model card",
+   "licence_verified": false,
+   "licence_checked_at": "https://huggingface.co/madebyollin/taesdxl",
+   "size": null,
+   "sha256": "",
+   "note": "ComfyUI 8b25bbc loads vae_name 'taesdxl' from vae_approx/taesdxl_decoder.* (and _encoder for encoding)"
+  },
+  {
+   "filename": "sdxl_vae.safetensors",
+   "dir": "vae",
+   "source": "huggingface",
+   "repo": "stabilityai/sdxl-vae",
+   "repo_file": "sdxl_vae.safetensors",
+   "url": "https://huggingface.co/stabilityai/sdxl-vae/resolve/main/sdxl_vae.safetensors",
+   "used_by": [
+    "W2",
+    "W4"
+   ],
+   "licence": "MIT, to be read from the model card",
+   "licence_verified": false,
+   "licence_checked_at": "https://huggingface.co/stabilityai/sdxl-vae",
+   "size": null,
+   "sha256": "",
+   "note": ""
+  },
+  {
+   "filename": "flux1-schnell.safetensors",
+   "dir": "diffusion_models",
+   "source": "huggingface",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "repo_file": "flux1-schnell.safetensors",
+   "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell/resolve/main/flux1-schnell.safetensors",
+   "used_by": [
+    "W5"
+   ],
+   "licence": "apache-2.0 (research plan \u00a76), to be read from the model card",
+   "licence_verified": false,
+   "licence_checked_at": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "size": null,
+   "sha256": "",
+   "note": ""
+  },
+  {
+   "filename": "ae.safetensors",
+   "dir": "vae",
+   "source": "huggingface",
+   "repo": "black-forest-labs/FLUX.1-schnell",
+   "repo_file": "ae.safetensors",
+   "url": "https://huggingface.co/black-forest-labs/FLUX.1-schnell/resolve/main/ae.safetensors",
+   "used_by": [
+    "W5"
+   ],
+   "licence": "apache-2.0 (same repository), to be read from the model card",
+   "licence_verified": false,
+   "licence_checked_at": "https://huggingface.co/black-forest-labs/FLUX.1-schnell",
+   "size": null,
+   "sha256": "",
+   "note": ""
+  },
+  {
+   "filename": "t5xxl_fp16.safetensors",
+   "dir": "text_encoders",
+   "source": "huggingface",
+   "repo": "comfyanonymous/flux_text_encoders",
+   "repo_file": "t5xxl_fp16.safetensors",
+   "url": "https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/main/t5xxl_fp16.safetensors",
+   "used_by": [
+    "W5"
+   ],
+   "licence": "unknown: the repackaging repo's card must state it; the original T5 v1.1 XXL weights are expected to be Apache-2.0",
+   "licence_verified": false,
+   "licence_checked_at": "https://huggingface.co/comfyanonymous/flux_text_encoders",
+   "size": null,
+   "sha256": "",
+   "note": "runbook \u00a72.4: check that the encoders' licences are compatible"
+  },
+  {
+   "filename": "clip_l.safetensors",
+   "dir": "text_encoders",
+   "source": "huggingface",
+   "repo": "comfyanonymous/flux_text_encoders",
+   "repo_file": "clip_l.safetensors",
+   "url": "https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/main/clip_l.safetensors",
+   "used_by": [
+    "W5"
+   ],
+   "licence": "unknown: the repackaging repo's card must state it; the original OpenAI CLIP ViT-L/14 is expected to be MIT",
+   "licence_verified": false,
+   "licence_checked_at": "https://huggingface.co/comfyanonymous/flux_text_encoders",
+   "size": null,
+   "sha256": "",
+   "note": "runbook \u00a72.4: check that the encoders' licences are compatible"
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+[submodule "artifact"]
+	path = artifact
+	url = https://github.com/ditoec/decentralized-research.git

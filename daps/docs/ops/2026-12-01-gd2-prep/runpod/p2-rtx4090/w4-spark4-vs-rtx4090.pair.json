@@ -1,0 +1,205 @@
+{
+ "a": "20261201-wpD2-hv-w4-spark4-01",
+ "b": "20261201-wpD2-hv-w4g-rtx4090-01",
+ "rows": [
+  {
+   "node_type": "CLIPTextEncode",
+   "device_a": "spark4",
+   "device_b": "rtx4090",
+   "n": 16,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs": {
+    "min": 0.00115966796875,
+    "median": 0.00115966796875,
+    "max": 0.00115966796875,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 1.001334283475376e-06,
+    "median": 1.0155590141937624e-06,
+    "max": 1.1232087775384593e-06,
+    "n_inf": 0
+   },
+   "psnr": null,
+   "ssim": null,
+   "cosine": {
+    "min": 0.9999999999993752,
+    "median": 0.9999999999996801,
+    "max": 0.9999999999996888,
+    "n_inf": 0
+   }
+  },
+  {
+   "node_type": "Canny",
+   "device_a": "spark4",
+   "device_b": "rtx4090",
+   "n": 8,
+   "bitwise_equal_fraction": 1.0,
+   "max_abs": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "psnr": {
+    "min": Infinity,
+    "median": Infinity,
+    "max": Infinity,
+    "n_inf": 8
+   },
+   "ssim": {
+    "min": 1.0,
+    "median": 1.0,
+    "max": 1.0,
+    "n_inf": 0
+   },
+   "cosine": null
+  },
+  {
+   "node_type": "EmptyLatentImage",
+   "device_a": "spark4",
+   "device_b": "rtx4090",
+   "n": 8,
+   "bitwise_equal_fraction": 1.0,
+   "max_abs": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "psnr": null,
+   "ssim": null,
+   "cosine": null
+  },
+  {
+   "node_type": "ImageUpscaleWithModel",
+   "device_a": "spark4",
+   "device_b": "rtx4090",
+   "n": 8,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs": {
+    "min": 0.005140781402587891,
+    "median": 0.01839473843574524,
+    "max": 0.17122289538383484,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 0.0001612701602357841,
+    "median": 0.00046021353421974684,
+    "max": 0.0025475273631621704,
+    "n_inf": 0
+   },
+   "psnr": {
+    "min": 57.16694160884535,
+    "median": 71.9196345076767,
+    "max": 79.74288790879174,
+    "n_inf": 0
+   },
+   "ssim": {
+    "min": 0.9999008575296546,
+    "median": 0.9999815410888724,
+    "max": 0.9999934625957896,
+    "n_inf": 0
+   },
+   "cosine": null
+  },
+  {
+   "node_type": "LatentUpscaleBy",
+   "device_a": "spark4",
+   "device_b": "rtx4090",
+   "n": 8,
+   "bitwise_equal_fraction": 1.0,
+   "max_abs": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "psnr": null,
+   "ssim": null,
+   "cosine": null
+  },
+  {
+   "node_type": "LoadImage",
+   "device_a": "spark4",
+   "device_b": "rtx4090",
+   "n": 16,
+   "bitwise_equal_fraction": 1.0,
+   "max_abs": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "psnr": {
+    "min": Infinity,
+    "median": Infinity,
+    "max": Infinity,
+    "n_inf": 8
+   },
+   "ssim": {
+    "min": 1.0,
+    "median": 1.0,
+    "max": 1.0,
+    "n_inf": 0
+   },
+   "cosine": null
+  },
+  {
+   "node_type": "VAEDecode",
+   "device_a": "spark4",
+   "device_b": "rtx4090",
+   "n": 8,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs": {
+    "min": 0.020263671875,
+    "median": 0.022216796875,
+    "max": 0.3115234375,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 0.0010781301404888504,
+    "median": 0.0013688810078374691,
+    "max": 0.00237343917501882,
+    "n_inf": 0
+   },
+   "psnr": {
+    "min": 56.52078341145406,
+    "median": 62.55155983544295,
+    "max": 64.55080388114463,
+    "n_inf": 0
+   },
+   "ssim": {
+    "min": 0.9995911616601126,
+    "median": 0.9996769578948306,
+    "max": 0.9998094682010065,
+    "n_inf": 0
+   },
+   "cosine": null
+  }
+ ]
+}

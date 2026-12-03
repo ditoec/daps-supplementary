@@ -1,0 +1,16 @@
+[
+ "python3",
+ "-m",
+ "daps.hv",
+ "run",
+ "--worker",
+ "http://127.0.0.1:47101",
+ "--handoff",
+ "127.0.0.1:47103",
+ "--inputs-run",
+ "20261201-wpD2-ks-inputs-w5-rtx5090-01",
+ "--device",
+ "spark1",
+ "--name",
+ "ks-w5-spark1"
+]

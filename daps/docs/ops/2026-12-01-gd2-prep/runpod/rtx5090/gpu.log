@@ -1,0 +1,66 @@
+2026-11-30T22:40:52Z [rtx5090] start; host 85bc953248ed
+2026-11-30T22:40:54Z [rtx5090] code e23bfbceb29f3f920f360230c4bc09a4ca1daf2e
+2026-11-30T22:41:52Z [rtx5090] env ok: 2.14.1+cu130 NVIDIA GeForce RTX 5090
+2026-11-30T22:45:47Z [rtx5090] models in 235s: 11/11 ok
+2026-11-30T22:45:48Z [rtx5090] run 20261130-wpD2-hvwrap-run-w1-rtx5090-01
+2026-11-30T22:50:42Z [rtx5090] end 20261130-wpD2-hvwrap-run-w1-rtx5090-01 rc=0
+2026-11-30T22:51:26Z [rtx5090] pair w1-spark4-vs-rtx5090 ok
+2026-11-30T22:51:26Z [rtx5090] run 20261130-wpD2-profwrap-w1-rtx5090-01
+2026-11-30T22:52:56Z [rtx5090] end 20261130-wpD2-profwrap-w1-rtx5090-01 rc=0
+2026-11-30T22:52:56Z [rtx5090] run 20261130-wpD2-profwrap-w2-rtx5090-01
+2026-11-30T22:55:49Z [rtx5090] end 20261130-wpD2-profwrap-w2-rtx5090-01 rc=0
+2026-11-30T22:55:49Z [rtx5090] run 20261130-wpD2-profwrap-w3-rtx5090-01
+2026-11-30T23:01:48Z [rtx5090] end 20261130-wpD2-profwrap-w3-rtx5090-01 rc=0
+2026-11-30T23:01:48Z [rtx5090] run 20261130-wpD2-profwrap-w4-rtx5090-01
+2026-11-30T23:08:50Z [rtx5090] end 20261130-wpD2-profwrap-w4-rtx5090-01 rc=0
+2026-11-30T23:08:50Z [rtx5090] run 20261130-wpD2-profwrap-w5-rtx5090-01
+2026-11-30T23:10:32Z [rtx5090] end 20261130-wpD2-profwrap-w5-rtx5090-01 rc=0
+2026-11-30T23:10:33Z [rtx5090] run 20261130-wpD2-hvwrap-run-w2-rtx5090-01
+2026-11-30T23:15:00Z [rtx5090] end 20261130-wpD2-hvwrap-run-w2-rtx5090-01 rc=0
+2026-11-30T23:15:09Z [rtx5090] run 20261130-wpD2-hvwrap-run-w4-rtx5090-01
+2026-11-30T23:17:57Z [rtx5090] end 20261130-wpD2-hvwrap-run-w4-rtx5090-01 rc=1
+2026-11-30T23:22:17Z [rtx5090] run 20261130-wpD2-hvwrap-run-w5-rtx5090-01
+/gpu_pass.sh: line 121: /work/out/20261130-wpD2-hvwrap-run-w5-rtx5090-01.log: No space left on device
+2026-11-30T23:22:17Z [rtx5090] end 20261130-wpD2-hvwrap-run-w5-rtx5090-01 rc=1
+2026-12-01T00:10:53Z [rtx5090] LIFETIME reached
+2026-12-01T00:10:53Z [rtx5090] finishing: TIMEOUT after 90 min
+/gpu_pass.sh: line 49: /work/out/STATUS: No space left on device
+tar: /work/out/runs-meta.tar: Cannot open: No space left on device
+tar: Error is not recoverable: exiting now
+cp: cannot stat '/work/out/STATUS': No such file or directory
+mkdir: cannot create directory '/tmp/split.558': No space left on device
+split: /tmp/split.558/c.0000: No such file or directory
+/gpu_pass.sh: line 38: /tmp/split.558/parts: No such file or directory
+curl: Can't open '/tmp/split.558/c.*'
+curl: try 'curl --help' or 'curl --manual' for more information
+curl: Can't open '/tmp/split.558/c.*'
+curl: try 'curl --help' or 'curl --manual' for more information
+curl: Can't open '/tmp/split.558/c.*'
+curl: try 'curl --help' or 'curl --manual' for more information
+curl: Can't open '/tmp/split.558/c.*'
+curl: try 'curl --help' or 'curl --manual' for more information
+curl: Can't open '/tmp/split.558/c.*'
+curl: try 'curl --help' or 'curl --manual' for more information
+curl: Can't open '/tmp/split.558/c.*'
+curl: try 'curl --help' or 'curl --manual' for more information
+curl: Can't open '/tmp/split.558/c.*'
+curl: try 'curl --help' or 'curl --manual' for more information
+curl: Can't open '/tmp/split.558/c.*'
+curl: try 'curl --help' or 'curl --manual' for more information
+curl: Can't open '/tmp/split.558/c.*'
+curl: try 'curl --help' or 'curl --manual' for more information
+curl: Can't open '/tmp/split.558/c.*'
+curl: try 'curl --help' or 'curl --manual' for more information
+mkdir: cannot create directory '/tmp/split.558': No space left on device
+split: /tmp/split.558/c.0000: No such file or directory
+/gpu_pass.sh: line 38: /tmp/split.558/parts: No such file or directory
+curl: Can't open '/tmp/split.558/c.*'
+curl: try 'curl --help' or 'curl --manual' for more information
+curl: Can't open '/tmp/split.558/c.*'
+curl: try 'curl --help' or 'curl --manual' for more information
+curl: Can't open '/tmp/split.558/c.*'
+curl: try 'curl --help' or 'curl --manual' for more information
+c2026-12-01T00:41:34Z [rtx5090] rescue: pair w2 ok
+2026-12-01T00:43:32Z [rtx5090] rescue: pair w4 FAILED: FileNotFoundError: [Errno 2] No such file or directory: '/work/runs/20261130-wpD2-hv-w4-rtx5090-01/outputs/index.json'
+2026-12-01T00:43:33Z [rtx5090] finishing: TIMEOUT after 90 min: disk full during the W4 replay (80 GB container disk), W5 replay not run; W2/W4 pairs computed by the rescue
+2026-12-01T00:43:34Z [rtx5090] put runs-meta.tar

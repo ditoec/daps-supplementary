@@ -1,0 +1,182 @@
+{
+ "schema": "daps.hv_sampler_xgen/v1",
+ "gap": "E4",
+ "exploratory": true,
+ "split": "dev",
+ "evidence_level": "testbed",
+ "generated_by": {
+  "script": "daps/tools/hv_sampler_assemble.py",
+  "commit": "b087fe81695549b0358df4285b29a803f12b69ab"
+ },
+ "freeze_sha256": "7014c5d1bff7227453c954c9cc562cbacf77c21a64bb8f24269470507de384b8",
+ "note": "After the freeze; the frozen checks are unchanged (plain KSampler stays exact, same-class verifier only). Output latents of the plain KSampler units compared across GPU generations.",
+ "run_ids": [
+  "20261201-wpD2-ks-w2-rtx3090-01",
+  "20261201-wpD2-ks-w2-rtx4090-01",
+  "20261201-wpD2-ks-w2-rtx5090-01",
+  "20261201-wpD2-ks-w2-spark1-01",
+  "20261201-wpD2-ks-w4-rtx3090-01",
+  "20261201-wpD2-ks-w4-rtx4090-01",
+  "20261201-wpD2-ks-w4-rtx5090-01",
+  "20261201-wpD2-ks-w4-spark1-01",
+  "20261201-wpD2-ks-w5-rtx3090-01",
+  "20261201-wpD2-ks-w5-rtx4090-01",
+  "20261201-wpD2-ks-w5-rtx5090-01",
+  "20261201-wpD2-ks-w5-spark1-02"
+ ],
+ "rows": [
+  {
+   "workflow": "W2",
+   "node_type": "KSampler",
+   "device_a": "rtx5090",
+   "device_b": "rtx3090",
+   "n": 20,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs_median": 1.1941977441310883,
+   "max_abs_max": 2.6762990951538086,
+   "rel_l2_median": 0.0020565225589361533,
+   "rel_l2_max": 0.004239834923498244,
+   "source": "ks-w2-rtx5090-vs-rtx3090.pair.json",
+   "runs": [
+    "20261201-wpD2-ks-w2-rtx5090-01",
+    "20261201-wpD2-ks-w2-rtx3090-01"
+   ]
+  },
+  {
+   "workflow": "W2",
+   "node_type": "KSampler",
+   "device_a": "rtx5090",
+   "device_b": "rtx4090",
+   "n": 20,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs_median": 1.1936718225479126,
+   "max_abs_max": 3.642336845397949,
+   "rel_l2_median": 0.002379763741907655,
+   "rel_l2_max": 0.0037992597595780816,
+   "source": "ks-w2-rtx5090-vs-rtx4090.pair.json",
+   "runs": [
+    "20261201-wpD2-ks-w2-rtx5090-01",
+    "20261201-wpD2-ks-w2-rtx4090-01"
+   ]
+  },
+  {
+   "workflow": "W2",
+   "node_type": "KSampler",
+   "device_a": "rtx5090",
+   "device_b": "spark1",
+   "n": 20,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs_median": 1.0106988549232483,
+   "max_abs_max": 3.4395029544830322,
+   "rel_l2_median": 0.00192863706607312,
+   "rel_l2_max": 0.00415157970862974,
+   "source": "ks-w2-rtx5090-vs-spark1.pair.json",
+   "runs": [
+    "20261201-wpD2-ks-w2-rtx5090-01",
+    "20261201-wpD2-ks-w2-spark1-01"
+   ]
+  },
+  {
+   "workflow": "W4",
+   "node_type": "KSampler",
+   "device_a": "rtx5090",
+   "device_b": "rtx3090",
+   "n": 10,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs_median": 1.1269288063049316,
+   "max_abs_max": 7.510206460952759,
+   "rel_l2_median": 0.0036141660326443783,
+   "rel_l2_max": 0.0047718939837100086,
+   "source": "ks-w4-rtx5090-vs-rtx3090.pair.json",
+   "runs": [
+    "20261201-wpD2-ks-w4-rtx5090-01",
+    "20261201-wpD2-ks-w4-rtx3090-01"
+   ]
+  },
+  {
+   "workflow": "W4",
+   "node_type": "KSampler",
+   "device_a": "rtx5090",
+   "device_b": "rtx4090",
+   "n": 10,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs_median": 1.2137391120195389,
+   "max_abs_max": 7.304838418960571,
+   "rel_l2_median": 0.003654922025590763,
+   "rel_l2_max": 0.004722681211155561,
+   "source": "ks-w4-rtx5090-vs-rtx4090.pair.json",
+   "runs": [
+    "20261201-wpD2-ks-w4-rtx5090-01",
+    "20261201-wpD2-ks-w4-rtx4090-01"
+   ]
+  },
+  {
+   "workflow": "W4",
+   "node_type": "KSampler",
+   "device_a": "rtx5090",
+   "device_b": "spark1",
+   "n": 10,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs_median": 1.4292068481445312,
+   "max_abs_max": 7.4341747760772705,
+   "rel_l2_median": 0.0035989314504498923,
+   "rel_l2_max": 0.005144201127096099,
+   "source": "ks-w4-rtx5090-vs-spark1.pair.json",
+   "runs": [
+    "20261201-wpD2-ks-w4-rtx5090-01",
+    "20261201-wpD2-ks-w4-spark1-01"
+   ]
+  },
+  {
+   "workflow": "W5",
+   "node_type": "KSampler",
+   "device_a": "rtx5090",
+   "device_b": "rtx3090",
+   "n": 20,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs_median": 6.457032918930054,
+   "max_abs_max": 11.332830905914307,
+   "rel_l2_median": 0.10989839009968638,
+   "rel_l2_max": 0.22197963657756836,
+   "source": "ks-w5-rtx5090-vs-rtx3090.pair.json",
+   "runs": [
+    "20261201-wpD2-ks-w5-rtx5090-01",
+    "20261201-wpD2-ks-w5-rtx3090-01"
+   ]
+  },
+  {
+   "workflow": "W5",
+   "node_type": "KSampler",
+   "device_a": "rtx5090",
+   "device_b": "rtx4090",
+   "n": 20,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs_median": 7.043128997087479,
+   "max_abs_max": 13.24079179763794,
+   "rel_l2_median": 0.10737613248699503,
+   "rel_l2_max": 0.2027675741050039,
+   "source": "ks-w5-rtx5090-vs-rtx4090.pair.json",
+   "runs": [
+    "20261201-wpD2-ks-w5-rtx5090-01",
+    "20261201-wpD2-ks-w5-rtx4090-01"
+   ]
+  },
+  {
+   "workflow": "W5",
+   "node_type": "KSampler",
+   "device_a": "rtx5090",
+   "device_b": "spark1",
+   "n": 20,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs_median": 6.651496410369873,
+   "max_abs_max": 12.79777580499649,
+   "rel_l2_median": 0.10372058731510586,
+   "rel_l2_max": 0.20072418192936897,
+   "source": "ks-w5-rtx5090-vs-spark1.pair.json",
+   "runs": [
+    "20261201-wpD2-ks-w5-rtx5090-01",
+    "20261201-wpD2-ks-w5-spark1-02"
+   ]
+  }
+ ]
+}

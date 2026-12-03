@@ -1,0 +1,45 @@
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+Traceback (most recent call last):
+  File "/opt/esj/code/daps-ws/daps/daps/comfyclient.py", line 32, in _req
+    with urllib.request.urlopen(r, timeout=self.timeout) as resp:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/esj/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/urllib/request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/esj/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/urllib/request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "/opt/esj/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/urllib/request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "/opt/esj/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/urllib/request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/esj/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/urllib/request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "/opt/esj/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/urllib/request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 400: Bad Request
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/opt/esj/code/daps-ws/daps/daps/hv.py", line 166, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/opt/esj/code/daps-ws/daps/daps/hv.py", line 149, in main
+    idx = make_inputs(c, a.handoff, a.workflow, prompts, a.seed, d)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/esj/code/daps-ws/daps/daps/hv.py", line 64, in make_inputs
+    h = client.wait(client.submit(up), timeout_s=timeout_s)
+                    ^^^^^^^^^^^^^^^^^
+  File "/opt/esj/code/daps-ws/daps/daps/comfyclient.py", line 40, in submit
+    r = self._req("POST", "/prompt", {"prompt": workflow, "client_id": self.client_id})
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/esj/code/daps-ws/daps/daps/comfyclient.py", line 35, in _req
+    raise ComfyError(f"{method} {path}: HTTP {e.code}: {e.read()[:2000].decode(errors='replace')}") from e
+daps.comfyclient.ComfyError: POST /prompt: HTTP 400: {"error": {"type": "prompt_outputs_failed_validation", "message": "Prompt outputs failed validation", "details": "", "extra_info": {}}, "node_errors": {"1": {"errors": [{"type": "custom_validation_failed", "message": "Custom validation failed for node", "details": "image - Invalid image file: daps_control_input.png", "extra_info": {"input_name": "image"}}], "dependent_outputs": ["90001"], "class_type": "LoadImage"}}}

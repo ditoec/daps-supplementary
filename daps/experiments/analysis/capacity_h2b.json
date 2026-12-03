@@ -1,0 +1,261 @@
+{
+ "schema": "daps.analysis/v0-draft",
+ "run_ids": [
+  "20261202-wpD7-h2b-w2-d-a-01",
+  "20261202-wpD7-h2b-w2-d-b-01",
+  "20261202-wpD7-h2b-w2-d-c-01",
+  "20261202-wpD7-h2b-w2-p1-b-01",
+  "20261202-wpD7-h2b-w4-d-a-01",
+  "20261202-wpD7-h2b-w4-p1-a-01",
+  "20261202-wpD7-h2b-w4-p1-c-01"
+ ],
+ "generated_by": {
+  "script": "daps/analysis/capacity_h2b.py",
+  "commit": "c52168b1586bff9b900e200b9a66c6326f0db7c6"
+ },
+ "freeze_sha256": "c9160f56ef7e9c31e1e0d4e562277a790958330a03dea043456f5ba051bc4a70",
+ "evidence_level": "testbed",
+ "addendum": {
+  "prereg_sha256": "8d4160b48086d3ecc13331a6873627539dad2ba9f51634ec1f8626a60b31984b",
+  "pool": {
+   "workers": 4,
+   "device": "rtx4090",
+   "mem_cap_gb": 12.0,
+   "link_profile": "home100m40ms",
+   "ram_limit_gb": {
+    "p1": "0",
+    "p2": "0",
+    "p3": "0",
+    "p4": "0"
+   }
+  },
+  "pilot": {
+   "schema": "daps.h2b_pilot/v1",
+   "bound_factor": 3.0,
+   "loads": {
+    "b": 0.7,
+    "c": 1.0
+   },
+   "workflows": {
+    "W2": {
+     "p0_median_s": 9.144612790900283,
+     "latency_bound_s": 27.43,
+     "p0_run": "20261202-wpD7-pilot-w2-p0-a-01",
+     "p1_throughput_per_s": 0.03741,
+     "p1_sat_run": "20261202-wpD7-pilot-w2-p1-sat-01",
+     "rates_per_s": {
+      "b": 0.02619,
+      "c": 0.03741
+     }
+    },
+    "W4": {
+     "p0_median_s": 36.40656703396235,
+     "latency_bound_s": 109.22,
+     "p0_run": "20261202-wpD7-pilot-w4-p0-a-01",
+     "p1_throughput_per_s": 0.01561,
+     "p1_sat_run": "20261202-wpD7-pilot-w4-p1-sat-01",
+     "rates_per_s": {
+      "b": 0.01093,
+      "c": 0.01561
+     }
+    }
+   },
+   "loads_per_request_p1": {
+    "W2": 1.25,
+    "W4": 1.25
+   }
+  },
+  "deviations": [
+   "second attempt under the same pre-registration: the first (2026-12-02 10:34 UTC) was invalid because one worker died before the grid; its data are kept and reported separately, never pooled",
+   "no host RAM limit on any worker: a 16 GB cgroup limit without swap killed a worker instead of slowing it, so the home-PC RAM condition is not emulated",
+   "separate relay pod after the 2026-12-02 networking incidents"
+  ]
+ },
+ "rows": [
+  {
+   "run_id": "20261202-wpD7-h2b-w2-d-a-01",
+   "cell": "h2b-w2-d-a",
+   "block": "main",
+   "workflow": "W2",
+   "policy": "D",
+   "load": "a",
+   "arrival_rate": null,
+   "latency_bound_s": 27.43,
+   "n": 10,
+   "n_done": 10,
+   "served": 0,
+   "served_share": 0.0,
+   "ci_lo": 0.0,
+   "ci_hi": 0.2775327998628892,
+   "latency_p50_s": 35.64354598452337,
+   "p50_ci_lo": 35.54789405851625,
+   "p50_ci_hi": 35.81555578659754,
+   "latency_p95_s": 35.95766300928081,
+   "throughput_per_s": 0.028036301997931713
+  },
+  {
+   "run_id": "20261202-wpD7-h2b-w2-d-b-01",
+   "cell": "h2b-w2-d-b",
+   "block": "main",
+   "workflow": "W2",
+   "policy": "D",
+   "load": "b",
+   "arrival_rate": 0.02619,
+   "latency_bound_s": 27.43,
+   "n": 30,
+   "n_done": 30,
+   "served": 0,
+   "served_share": 0.0,
+   "ci_lo": 0.0,
+   "ci_hi": 0.11351339317396876,
+   "latency_p50_s": 98.10772998176981,
+   "p50_ci_lo": 84.07274845044594,
+   "p50_ci_hi": 128.58528549643233,
+   "latency_p95_s": 188.8320846916292,
+   "throughput_per_s": 0.02123610544363732
+  },
+  {
+   "run_id": "20261202-wpD7-h2b-w2-d-c-01",
+   "cell": "h2b-w2-d-c",
+   "block": "main",
+   "workflow": "W2",
+   "policy": "D",
+   "load": "c",
+   "arrival_rate": 0.03741,
+   "latency_bound_s": 27.43,
+   "n": 30,
+   "n_done": 30,
+   "served": 1,
+   "served_share": 0.03333333333333333,
+   "ci_lo": 0.005908590381612455,
+   "ci_hi": 0.16670390991409173,
+   "latency_p50_s": 203.09458638331853,
+   "p50_ci_lo": 172.88776427216362,
+   "p50_ci_hi": 245.91317022941075,
+   "latency_p95_s": 298.6842479702667,
+   "throughput_per_s": 0.025326257256280585
+  },
+  {
+   "run_id": "20261202-wpD7-h2b-w2-p1-b-01",
+   "cell": "h2b-w2-p1-b",
+   "block": "main",
+   "workflow": "W2",
+   "policy": "P1",
+   "load": "b",
+   "arrival_rate": 0.02619,
+   "latency_bound_s": 27.43,
+   "n": 30,
+   "n_done": 30,
+   "served": 26,
+   "served_share": 0.8666666666666667,
+   "ci_lo": 0.703186733179637,
+   "ci_hi": 0.9469034451594526,
+   "latency_p50_s": 8.07187573693227,
+   "p50_ci_lo": 8.066440814058296,
+   "p50_ci_hi": 8.084676216589287,
+   "latency_p95_s": 65.00197942681842,
+   "throughput_per_s": 0.022198729371581703
+  },
+  {
+   "run_id": "20261202-wpD7-h2b-w4-d-a-01",
+   "cell": "h2b-w4-d-a",
+   "block": "main",
+   "workflow": "W4",
+   "policy": "D",
+   "load": "a",
+   "arrival_rate": null,
+   "latency_bound_s": 109.22,
+   "n": 10,
+   "n_done": 10,
+   "served": 0,
+   "served_share": 0.0,
+   "ci_lo": 0.0,
+   "ci_hi": 0.2775327998628892,
+   "latency_p50_s": 248.4375512910774,
+   "p50_ci_lo": 240.1502750479849,
+   "p50_ci_hi": 255.06414278387092,
+   "latency_p95_s": 258.044544792606,
+   "throughput_per_s": 0.00404556103387835
+  },
+  {
+   "run_id": "20261202-wpD7-h2b-w4-p1-a-01",
+   "cell": "h2b-w4-p1-a",
+   "block": "main",
+   "workflow": "W4",
+   "policy": "P1",
+   "load": "a",
+   "arrival_rate": null,
+   "latency_bound_s": 109.22,
+   "n": 10,
+   "n_done": 10,
+   "served": 10,
+   "served_share": 1.0,
+   "ci_lo": 0.7224672001371107,
+   "ci_hi": 1.0,
+   "latency_p50_s": 36.25240791204851,
+   "p50_ci_lo": 35.62959474895615,
+   "p50_ci_hi": 37.00063901906833,
+   "latency_p95_s": 37.44969078713329,
+   "throughput_per_s": 0.027555027176717338
+  },
+  {
+   "run_id": "20261202-wpD7-h2b-w4-p1-c-01",
+   "cell": "h2b-w4-p1-c",
+   "block": "main",
+   "workflow": "W4",
+   "policy": "P1",
+   "load": "c",
+   "arrival_rate": 0.01561,
+   "latency_bound_s": 109.22,
+   "n": 30,
+   "n_done": 30,
+   "served": 20,
+   "served_share": 0.6666666666666666,
+   "ci_lo": 0.4878005164454384,
+   "ci_hi": 0.8076950191632386,
+   "latency_p50_s": 36.51335084193852,
+   "p50_ci_lo": 36.05506634199992,
+   "p50_ci_hi": 114.03896456130315,
+   "latency_p95_s": 406.29088266699097,
+   "throughput_per_s": 0.013010914687309453
+  }
+ ],
+ "comparisons": [
+  {
+   "workflow": "W2",
+   "load": "b",
+   "main": {
+    "share_diff_pp": -86.67,
+    "median_change_pct": 1115.43,
+    "share_rule": false,
+    "latency_rule": false,
+    "rule_met": false
+   },
+   "confirm": null,
+   "confirm_same_direction": null
+  },
+  {
+   "workflow": "W4",
+   "load": "b",
+   "main": null,
+   "confirm": null,
+   "confirm_same_direction": null
+  }
+ ],
+ "verdict": "not supported",
+ "supported_by": [],
+ "skipped_cells": [
+  "h2b-w4-p1-b",
+  "h2b-w4-d-c",
+  "h2b-w2-p1-a",
+  "h2b-w2-p1-c",
+  "h2b-w2-p0-a",
+  "h2b-w4-p0-a",
+  "h2b-w4-d-b",
+  "h2b-conf-w2-p1-b",
+  "h2b-conf-w2-d-b",
+  "h2b-conf-w4-p1-b",
+  "h2b-conf-w4-d-b"
+ ],
+ "lead_end": "complete; skipped ['h2b-w4-p1-b', 'h2b-w4-d-c', 'h2b-w2-p1-b', 'h2b-w2-p1-a', 'h2b-w2-p1-c', 'h2b-w2-p0-a', 'h2b-w4-p0-a', 'h2b-w4-d-b', 'h2b-conf-w2-p1-b', 'h2b-conf-w2-d-b', 'h2b-conf-w4-p1-b', 'h2b-conf-w4-d-b']"
+}

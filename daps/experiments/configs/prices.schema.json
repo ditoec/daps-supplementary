@@ -1,0 +1,25 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "DAPS price file (runbook 3.12): every price dated and sourced, supplied by Anjas",
+ "type": "object",
+ "required": ["schema", "prices"],
+ "properties": {
+  "schema": {"const": "daps.prices/v1"},
+  "prices": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": ["id", "kind", "value", "currency", "source_url", "date"],
+    "properties": {
+     "id": {"type": "string"},
+     "kind": {"enum": ["electricity_per_kwh", "cloud_gpu_per_hour", "sol_in_currency", "settlement_fee"]},
+     "value": {"type": "number"},
+     "currency": {"type": "string"},
+     "source_url": {"type": "string", "minLength": 1},
+     "date": {"type": "string", "format": "date"},
+     "note": {"type": "string"}
+    }
+   }
+  }
+ }
+}

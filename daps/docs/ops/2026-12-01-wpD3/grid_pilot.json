@@ -1,0 +1,45 @@
+{
+ "purpose": "wpD3 pilot (sizing only): W2 at cap 12 GB (the first block run), all five wpD3 policies, 5 repetitions, dev prompts (never the test split)",
+ "cells": [
+  {
+   "name": "pilot-w2-c12-p0",
+   "workflow": "W2",
+   "policy": "P0",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 5
+  },
+  {
+   "name": "pilot-w2-c12-p4",
+   "workflow": "W2",
+   "policy": "P4",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 5
+  },
+  {
+   "name": "pilot-w2-c12-d",
+   "workflow": "W2",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 5
+  },
+  {
+   "name": "pilot-w2-c12-d-res",
+   "workflow": "W2",
+   "policy": "D-res",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 5
+  },
+  {
+   "name": "pilot-w2-c12-d-ver",
+   "workflow": "W2",
+   "policy": "D-ver",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 5
+  }
+ ]
+}

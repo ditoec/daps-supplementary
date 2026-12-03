@@ -1,0 +1,265 @@
+{
+ "workflow_id": "W1",
+ "items": [
+  {
+   "job": "W1-p000",
+   "subjob": "u6",
+   "job_id": "ad-W1-p000-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p000-u6/out.6.0.safetensors",
+     "sha256": "2acda242a6348982c6de83336a6b19ee5f91b5250d66440cc29c10b008a5c7d7"
+    }
+   }
+  },
+  {
+   "job": "W1-p001",
+   "subjob": "u6",
+   "job_id": "ad-W1-p001-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p001-u6/out.6.0.safetensors",
+     "sha256": "1a0c730978680984159caf1e4732c801e444bb40c1152086210a753b300083c1"
+    }
+   }
+  },
+  {
+   "job": "W1-p002",
+   "subjob": "u6",
+   "job_id": "ad-W1-p002-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p002-u6/out.6.0.safetensors",
+     "sha256": "6b0a73f98511e51eb58a1c8bd6f5db220ec18bbe2ccaf8fea1fe091ac7b0865e"
+    }
+   }
+  },
+  {
+   "job": "W1-p003",
+   "subjob": "u6",
+   "job_id": "ad-W1-p003-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p003-u6/out.6.0.safetensors",
+     "sha256": "59b20fc731b3600254e383a59b8d02ef7805f51df73cfb24a0e58687d79601ba"
+    }
+   }
+  },
+  {
+   "job": "W1-p004",
+   "subjob": "u6",
+   "job_id": "ad-W1-p004-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p004-u6/out.6.0.safetensors",
+     "sha256": "0a49c40c2885e1a30d0dd5eb95eeab12b13dd45fbdcea312ed6a25eac05537f1"
+    }
+   }
+  },
+  {
+   "job": "W1-p005",
+   "subjob": "u6",
+   "job_id": "ad-W1-p005-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p005-u6/out.6.0.safetensors",
+     "sha256": "666b03f3f6192cfb068f601078829c8e50b7e68e11fd0f83d013a83c943ee14b"
+    }
+   }
+  },
+  {
+   "job": "W1-p006",
+   "subjob": "u6",
+   "job_id": "ad-W1-p006-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p006-u6/out.6.0.safetensors",
+     "sha256": "22e1509bd14ad26141cfb985a4c42b5b7e5e78ad856ae28435b1faec8e2271d2"
+    }
+   }
+  },
+  {
+   "job": "W1-p007",
+   "subjob": "u6",
+   "job_id": "ad-W1-p007-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p007-u6/out.6.0.safetensors",
+     "sha256": "4f228c5cb2ee19cf92b1cba9242031c2c23838fc69b30653c5cee9eb965e5ca4"
+    }
+   }
+  },
+  {
+   "job": "W1-p008",
+   "subjob": "u6",
+   "job_id": "ad-W1-p008-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p008-u6/out.6.0.safetensors",
+     "sha256": "9cd33747ebe2f6fb143edf623eb21576d019fabb4eeb9fed8eacb73c8a035ff8"
+    }
+   }
+  },
+  {
+   "job": "W1-p009",
+   "subjob": "u6",
+   "job_id": "ad-W1-p009-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p009-u6/out.6.0.safetensors",
+     "sha256": "2459ce63126d6cbb8e39ea249fc4e90f6a769175c6514c69c96a694bfa40a65d"
+    }
+   }
+  },
+  {
+   "job": "W1-p010",
+   "subjob": "u6",
+   "job_id": "ad-W1-p010-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p010-u6/out.6.0.safetensors",
+     "sha256": "42b9f78af4ca718da839e94d866751711af24c443914eda4ea4eba1e792c30bf"
+    }
+   }
+  },
+  {
+   "job": "W1-p011",
+   "subjob": "u6",
+   "job_id": "ad-W1-p011-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p011-u6/out.6.0.safetensors",
+     "sha256": "efa69dc28537ddef2e7745077b0968185dffd446837a0fb45d8705544dad243e"
+    }
+   }
+  },
+  {
+   "job": "W1-p012",
+   "subjob": "u6",
+   "job_id": "ad-W1-p012-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p012-u6/out.6.0.safetensors",
+     "sha256": "45124fbfde7a0f5aa137a311f5b1fa6bd53bf06c80e46085c1fa8bae1f1f5f3d"
+    }
+   }
+  },
+  {
+   "job": "W1-p013",
+   "subjob": "u6",
+   "job_id": "ad-W1-p013-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p013-u6/out.6.0.safetensors",
+     "sha256": "ca0ab66de9a8239e1a28f2f0b7ee89ccee5810e8fef762fc3246c512a3b7d872"
+    }
+   }
+  },
+  {
+   "job": "W1-p014",
+   "subjob": "u6",
+   "job_id": "ad-W1-p014-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p014-u6/out.6.0.safetensors",
+     "sha256": "b6a7be3cd6e68b70bb549bc3fbc8fe691815174eebfe0f70dddd297585c7401d"
+    }
+   }
+  },
+  {
+   "job": "W1-p015",
+   "subjob": "u6",
+   "job_id": "ad-W1-p015-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p015-u6/out.6.0.safetensors",
+     "sha256": "81e5579334728400818bcd9fc3f94941cf3a2c60d3eafd0731251745777c6b68"
+    }
+   }
+  },
+  {
+   "job": "W1-p016",
+   "subjob": "u6",
+   "job_id": "ad-W1-p016-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p016-u6/out.6.0.safetensors",
+     "sha256": "82960f324662122f0f97020f4a5cac001a8c0667863c5fdcf0fcd36c1c221f2b"
+    }
+   }
+  },
+  {
+   "job": "W1-p017",
+   "subjob": "u6",
+   "job_id": "ad-W1-p017-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p017-u6/out.6.0.safetensors",
+     "sha256": "a99e8e92c3bfc09ebf0bc3a1b3fe3d795f26810cf3f0864b3f72c3866e8ba2a6"
+    }
+   }
+  },
+  {
+   "job": "W1-p018",
+   "subjob": "u6",
+   "job_id": "ad-W1-p018-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p018-u6/out.6.0.safetensors",
+     "sha256": "8adacf17e098fb82bd3db47c3b4d52fa217ba46514bd4673ba01e2b44df9c4d1"
+    }
+   }
+  },
+  {
+   "job": "W1-p019",
+   "subjob": "u6",
+   "job_id": "ad-W1-p019-u6",
+   "sink": "6",
+   "sink_type": "CLIPTextEncode",
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/ad-W1-p019-u6/out.6.0.safetensors",
+     "sha256": "dcd1b9911ca696f564f0750b3a7d9833d91ed6ae2783b7fa029e1f88f8fb33df"
+    }
+   }
+  }
+ ]
+}

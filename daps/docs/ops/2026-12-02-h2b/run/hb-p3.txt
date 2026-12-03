@@ -1,0 +1,6 @@
+2026-12-02T11:39:10Z
+2026-12-02T11:39:05Z [rtx4090] put nvidia-smi-q.txt
+2026-12-02T11:39:06Z [rtx4090] put pod.json
+2026-12-02T11:39:06Z [rtx4090] keeping the pod 3 min so its logs can be collected
+2026-12-02T11:39:06Z [rtx4090] put pod.json
+2026-12-02T11:39:06Z [rtx4090] keeping the pod 3 min so its logs can be collected

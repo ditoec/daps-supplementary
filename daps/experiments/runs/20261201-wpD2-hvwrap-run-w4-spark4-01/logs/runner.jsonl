@@ -1,0 +1,2 @@
+{"event": "started", "container": "7899de2887d8", "attempt": 1, "mem_available_gb": 121.1, "time": "2026-12-01T07:00:32+0700"}
+{"event": "finished", "ok": true, "exit_code": 0, "attempts": 1, "time": "2026-12-01T07:06:14+0700"}

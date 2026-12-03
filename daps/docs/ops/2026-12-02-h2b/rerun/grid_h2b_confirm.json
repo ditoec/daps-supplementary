@@ -1,0 +1,54 @@
+{
+ "schema": "daps.grid/v1",
+ "purpose": "H2b confirmatory block",
+ "cells": [
+  {
+   "name": "h2b-conf-w2-p1-b",
+   "workflow": "W2",
+   "policy": "P1",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 33,
+   "warmup": 3,
+   "latency_bound_s": 27.43,
+   "arrival_rate": 0.02619,
+   "trace_seed": 20261204
+  },
+  {
+   "name": "h2b-conf-w2-d-b",
+   "workflow": "W2",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 33,
+   "warmup": 3,
+   "latency_bound_s": 27.43,
+   "arrival_rate": 0.02619,
+   "trace_seed": 20261204
+  },
+  {
+   "name": "h2b-conf-w4-p1-b",
+   "workflow": "W4",
+   "policy": "P1",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 33,
+   "warmup": 3,
+   "latency_bound_s": 109.22,
+   "arrival_rate": 0.01093,
+   "trace_seed": 20261204
+  },
+  {
+   "name": "h2b-conf-w4-d-b",
+   "workflow": "W4",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 33,
+   "warmup": 3,
+   "latency_bound_s": 109.22,
+   "arrival_rate": 0.01093,
+   "trace_seed": 20261204
+  }
+ ]
+}

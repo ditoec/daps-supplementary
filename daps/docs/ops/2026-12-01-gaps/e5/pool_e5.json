@@ -1,0 +1,47 @@
+{
+ "name": "e5-sparks12-rtx3",
+ "note": "Gap E5 (exploratory, after the freeze, dev split): Sparks 1-2 (GB10, their pair fabric; operator decision 2026-12-01 'Start at 11:00', Sparks 3-6 stay with wpD3) + three rented RunPod pods (RTX 4090, RTX 3090, RTX 5090) through RunPod's HTTPS proxy with a per-run token (operator approval). Labels only; addresses and the token are built at launch time into a git-ignored workers file (tools/e5_setup.py workers).",
+ "providers": [
+  {
+   "id": "spark1",
+   "owner": "o1",
+   "device": "spark",
+   "mem_cap_gb": 24,
+   "kind": "spark"
+  },
+  {
+   "id": "spark2",
+   "owner": "o2",
+   "device": "spark",
+   "mem_cap_gb": 24,
+   "kind": "spark"
+  },
+  {
+   "id": "rtx4090",
+   "owner": "r1",
+   "device": "rtx4090",
+   "mem_cap_gb": 23,
+   "kind": "pod"
+  },
+  {
+   "id": "rtx3090",
+   "owner": "r2",
+   "device": "rtx3090",
+   "mem_cap_gb": 23,
+   "kind": "pod"
+  },
+  {
+   "id": "rtx5090",
+   "owner": "r3",
+   "device": "rtx5090",
+   "mem_cap_gb": 31,
+   "kind": "pod"
+  }
+ ],
+ "verifier": {
+  "id": "vfy",
+  "owner": "ov",
+  "device": "spark",
+  "mem_cap_gb": 24
+ }
+}

@@ -1,0 +1,23 @@
+[
+ "/work/esj/venv-main/bin/python",
+ "-m",
+ "daps.profile",
+ "--worker",
+ "http://127.0.0.1:47101",
+ "--handoff",
+ "127.0.0.1:47103",
+ "--workflow",
+ "W3",
+ "--device",
+ "rtx4090",
+ "--cap",
+ "23",
+ "--name",
+ "prof-w3-rtx4090",
+ "--cold",
+ "2",
+ "--warm",
+ "4",
+ "--power-ms",
+ "100"
+]

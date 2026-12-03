@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+daps/experiments/runs/*/raw/
+daps/.cache/
+.env
+.env.*

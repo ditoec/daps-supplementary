@@ -1,0 +1,4 @@
+{"event": "started", "container": "e14f191e7562", "attempt": 1, "mem_available_gb": 46.8, "time": "2026-12-01T01:36:12+0700"}
+{"event": "stopped_by_guard", "stops": 1, "mem_available_gb": 11.1, "disk_free_gb": 401.4, "time": "2026-12-01T01:38:53+0700"}
+{"event": "started", "container": "c7d064da9dd9", "attempt": 2, "mem_available_gb": 46.5, "time": "2026-12-01T01:48:54+0700"}
+{"event": "stopped_by_guard", "stops": 2, "mem_available_gb": 13.9, "disk_free_gb": 401.3, "time": "2026-12-01T01:52:15+0700"}

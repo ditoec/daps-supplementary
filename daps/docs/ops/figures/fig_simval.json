@@ -1,0 +1,807 @@
+{
+ "stats": {
+  "n_configs": 20,
+  "median_error": 0.03401030219158396,
+  "p90_error": 0.35357414469991694,
+  "max_error": 1.04721573662325,
+  "best_policy_groups": 10,
+  "best_policy_agreement_groups": 9,
+  "best_policy_agreement_configs": 18,
+  "configs_in_groups": 20,
+  "acceptance": {
+   "median_makespan_error": 0.1,
+   "p90_makespan_error": 0.2,
+   "best_policy_agreement_min": 18,
+   "of_configs": 20,
+   "below": "simulator-only results reported as indicative",
+   "above": "simulator-only results shown only as sensitivity"
+  },
+  "passes": {
+   "median": true,
+   "p90": false,
+   "best_policy": true
+  }
+ },
+ "ranking": [
+  {
+   "workflow": "W1",
+   "link_profile": "fabric",
+   "tol": 0.05,
+   "best_testbed": "P0",
+   "best_testbed_set": [
+    "P0",
+    "D"
+   ],
+   "best_sim_set": [
+    "P0",
+    "D"
+   ],
+   "agree": true
+  },
+  {
+   "workflow": "W1",
+   "link_profile": "home100m40ms",
+   "tol": 0.13686785650136693,
+   "best_testbed": "D",
+   "best_testbed_set": [
+    "P4",
+    "D"
+   ],
+   "best_sim_set": [
+    "P4",
+    "D"
+   ],
+   "agree": true
+  },
+  {
+   "workflow": "W2",
+   "link_profile": "fabric",
+   "tol": 0.07632052131724232,
+   "best_testbed": "P0",
+   "best_testbed_set": [
+    "P0",
+    "D"
+   ],
+   "best_sim_set": [
+    "P0",
+    "D"
+   ],
+   "agree": true
+  },
+  {
+   "workflow": "W2",
+   "link_profile": "home100m40ms",
+   "tol": 0.05,
+   "best_testbed": "D",
+   "best_testbed_set": [
+    "P4",
+    "D"
+   ],
+   "best_sim_set": [
+    "P4",
+    "D"
+   ],
+   "agree": true
+  },
+  {
+   "workflow": "W3",
+   "link_profile": "fabric",
+   "tol": 0.05,
+   "best_testbed": "D",
+   "best_testbed_set": [
+    "D"
+   ],
+   "best_sim_set": [
+    "D"
+   ],
+   "agree": true
+  },
+  {
+   "workflow": "W3",
+   "link_profile": "home100m40ms",
+   "tol": 0.05,
+   "best_testbed": "D",
+   "best_testbed_set": [
+    "P4",
+    "D"
+   ],
+   "best_sim_set": [
+    "P4",
+    "D"
+   ],
+   "agree": true
+  },
+  {
+   "workflow": "W4",
+   "link_profile": "fabric",
+   "tol": 0.05,
+   "best_testbed": "D",
+   "best_testbed_set": [
+    "P0",
+    "D"
+   ],
+   "best_sim_set": [
+    "P0",
+    "D"
+   ],
+   "agree": true
+  },
+  {
+   "workflow": "W4",
+   "link_profile": "home100m40ms",
+   "tol": 0.05,
+   "best_testbed": "D",
+   "best_testbed_set": [
+    "P4",
+    "D"
+   ],
+   "best_sim_set": [
+    "P4",
+    "D"
+   ],
+   "agree": true
+  },
+  {
+   "workflow": "W5",
+   "link_profile": "fabric",
+   "tol": 0.5373230724814575,
+   "best_testbed": "P0",
+   "best_testbed_set": [
+    "P0",
+    "D"
+   ],
+   "best_sim_set": [
+    "D"
+   ],
+   "agree": false
+  },
+  {
+   "workflow": "W5",
+   "link_profile": "home100m40ms",
+   "tol": 0.07083826868766865,
+   "best_testbed": "D",
+   "best_testbed_set": [
+    "P4",
+    "D"
+   ],
+   "best_sim_set": [
+    "D"
+   ],
+   "agree": true
+  }
+ ],
+ "configs": [
+  {
+   "cell": "sv-w1-p0-fab",
+   "workflow": "W1",
+   "policy": "P0",
+   "link_profile": "fabric",
+   "reps": 4,
+   "testbed": "20261201-wpD2-sv-w1-p0-fab-01",
+   "simulator": "20261201-wpD2-sim-sv-w1-p0-fab-01",
+   "testbed_median_s": 12.329726335359737,
+   "sim_median_s": 12.271499999999975,
+   "error": 0.004722435338469634,
+   "testbed_latencies_s": [
+    14.52297349087894,
+    12.227148308884352,
+    12.307040326762944,
+    12.35241234395653
+   ],
+   "sim_latencies_s": [
+    13.892999999999986,
+    12.271500000000003,
+    12.271499999999946,
+    12.271499999999946
+   ],
+   "n_testbed_done": 4,
+   "n_testbed": 4,
+   "n_sim": 4,
+   "testbed_iqr_over_median": 0.04931052740807626,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.05
+  },
+  {
+   "cell": "sv-w2-p0-fab",
+   "workflow": "W2",
+   "policy": "P0",
+   "link_profile": "fabric",
+   "reps": 4,
+   "testbed": "20261201-wpD2-sv-w2-p0-fab-01",
+   "simulator": "20261201-wpD2-sim-sv-w2-p0-fab-01",
+   "testbed_median_s": 23.130820906255394,
+   "sim_median_s": 23.289240037042646,
+   "error": 0.006848833053928034,
+   "testbed_latencies_s": [
+    29.988497080747038,
+    23.106791619211435,
+    23.071247562766075,
+    23.154850193299353
+   ],
+   "sim_latencies_s": [
+    26.701000000000008,
+    23.158999999999992,
+    23.158999999999992,
+    23.4194800740853
+   ],
+   "n_testbed_done": 4,
+   "n_testbed": 4,
+   "n_sim": 4,
+   "testbed_iqr_over_median": 0.07632052131724232,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.07632052131724232
+  },
+  {
+   "cell": "sv-w3-p0-fab",
+   "workflow": "W3",
+   "policy": "P0",
+   "link_profile": "fabric",
+   "reps": 4,
+   "testbed": "20261201-wpD2-sv-w3-p0-fab-01",
+   "simulator": "20261201-wpD2-sim-sv-w3-p0-fab-01",
+   "testbed_median_s": 49.860765968682244,
+   "sim_median_s": 51.232250000000015,
+   "error": 0.027506276822526255,
+   "testbed_latencies_s": [
+    51.72059665899724,
+    49.748531044926494,
+    49.78167811362073,
+    49.93985382374376
+   ],
+   "sim_latencies_s": [
+    52.04299999999999,
+    50.42149999999998,
+    50.42150000000004,
+    52.043000000000006
+   ],
+   "n_testbed_done": 4,
+   "n_testbed": 4,
+   "n_sim": 4,
+   "testbed_iqr_over_median": 0.012267123744030304,
+   "best_testbed": false,
+   "best_sim": false,
+   "best_agree": true,
+   "tie_tol": 0.05
+  },
+  {
+   "cell": "sv-w4-p0-fab",
+   "workflow": "W4",
+   "policy": "P0",
+   "link_profile": "fabric",
+   "reps": 3,
+   "testbed": "20261201-wpD2-sv-w4-p0-fab-01",
+   "simulator": "20261201-wpD2-sim-sv-w4-p0-fab-01",
+   "testbed_median_s": 89.1555003109388,
+   "sim_median_s": 88.53299999999996,
+   "error": 0.006982186278668328,
+   "testbed_latencies_s": [
+    92.69452665513381,
+    88.83556963130832,
+    89.1555003109388
+   ],
+   "sim_latencies_s": [
+    90.94330444092078,
+    88.53299999999996,
+    88.5329999999999
+   ],
+   "n_testbed_done": 3,
+   "n_testbed": 3,
+   "n_sim": 3,
+   "testbed_iqr_over_median": 0.02164172154475604,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.05
+  },
+  {
+   "cell": "sv-w5-p0-fab",
+   "workflow": "W5",
+   "policy": "P0",
+   "link_profile": "fabric",
+   "reps": 4,
+   "testbed": "20261201-wpD2-sv-w5-p0-fab-01",
+   "simulator": "20261201-wpD2-sim-sv-w5-p0-fab-01",
+   "testbed_median_s": 6.127223030664027,
+   "sim_median_s": 12.543747410175797,
+   "error": 1.04721573662325,
+   "testbed_latencies_s": [
+    18.723481382708997,
+    6.049986173864454,
+    6.204459887463599,
+    6.017709305044264
+   ],
+   "sim_latencies_s": [
+    12.617499999999993,
+    12.54374741017574,
+    12.543747410175797,
+    12.543747410175797
+   ],
+   "n_testbed_done": 4,
+   "n_testbed": 4,
+   "n_sim": 4,
+   "testbed_iqr_over_median": 0.5373230724814575,
+   "best_testbed": true,
+   "best_sim": false,
+   "best_agree": false,
+   "tie_tol": 0.5373230724814575
+  },
+  {
+   "cell": "sv-w1-p4-home",
+   "workflow": "W1",
+   "policy": "P4",
+   "link_profile": "home100m40ms",
+   "reps": 4,
+   "testbed": "20261201-wpD2-sv-w1-p4-home-01",
+   "simulator": "20261201-wpD2-sim-sv-w1-p4-home-01",
+   "testbed_median_s": 12.823379445122555,
+   "sim_median_s": 12.341404319999953,
+   "error": 0.03758565573023921,
+   "testbed_latencies_s": [
+    15.422672771848738,
+    12.628427186980844,
+    12.809401525184512,
+    12.837357365060598
+   ],
+   "sim_latencies_s": [
+    13.962904319999993,
+    12.341404319999981,
+    12.341404319999924,
+    12.341404319999924
+   ],
+   "n_testbed_done": 4,
+   "n_testbed": 4,
+   "n_sim": 4,
+   "testbed_iqr_over_median": 0.05611065937830565,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.13686785650136693
+  },
+  {
+   "cell": "sv-w2-p4-home",
+   "workflow": "W2",
+   "policy": "P4",
+   "link_profile": "home100m40ms",
+   "reps": 4,
+   "testbed": "20261201-wpD2-sv-w2-p4-home-01",
+   "simulator": "20261201-wpD2-sim-sv-w2-p4-home-01",
+   "testbed_median_s": 24.803121001459658,
+   "sim_median_s": 23.38713091704264,
+   "error": 0.05708918987790639,
+   "testbed_latencies_s": [
+    28.24899198813364,
+    24.704708493314683,
+    24.725289926864207,
+    24.88095207605511
+   ],
+   "sim_latencies_s": [
+    28.358390880000016,
+    23.258890880000024,
+    23.258890879999967,
+    23.515370954085256
+   ],
+   "n_testbed_done": 4,
+   "n_testbed": 4,
+   "n_sim": 4,
+   "testbed_iqr_over_median": 0.04043110080940622,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.05
+  },
+  {
+   "cell": "sv-w3-p4-home",
+   "workflow": "W3",
+   "policy": "P4",
+   "link_profile": "home100m40ms",
+   "reps": 4,
+   "testbed": "20261201-wpD2-sv-w3-p4-home-01",
+   "simulator": "20261201-wpD2-sim-sv-w3-p4-home-01",
+   "testbed_median_s": 23.249348210636526,
+   "sim_median_s": 17.58305680000001,
+   "error": 0.24371829090865446,
+   "testbed_latencies_s": [
+    25.481604871805757,
+    23.08914191927761,
+    23.2307393909432,
+    23.267957030329853
+   ],
+   "sim_latencies_s": [
+    19.20455679999999,
+    17.58305680000001,
+    17.58305680000001,
+    17.58305680000001
+   ],
+   "n_testbed_done": 4,
+   "n_testbed": 4,
+   "n_sim": 4,
+   "testbed_iqr_over_median": 0.026926731966860934,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.05
+  },
+  {
+   "cell": "sv-w4-p4-home",
+   "workflow": "W4",
+   "policy": "P4",
+   "link_profile": "home100m40ms",
+   "reps": 3,
+   "testbed": "20261201-wpD2-sv-w4-p4-home-01",
+   "simulator": "20261201-wpD2-sim-sv-w4-p4-home-01",
+   "testbed_median_s": 91.67102763103321,
+   "sim_median_s": 88.55840431999997,
+   "error": 0.033954275319801656,
+   "testbed_latencies_s": [
+    90.63749606115744,
+    91.98924958193675,
+    91.67102763103321
+   ],
+   "sim_latencies_s": [
+    92.59020876092079,
+    88.55840431999997,
+    88.55840431999991
+   ],
+   "n_testbed_done": 3,
+   "n_testbed": 3,
+   "n_sim": 3,
+   "testbed_iqr_over_median": 0.007372850265298571,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.05
+  },
+  {
+   "cell": "sv-w5-p4-home",
+   "workflow": "W5",
+   "policy": "P4",
+   "link_profile": "home100m40ms",
+   "reps": 4,
+   "testbed": "20261201-wpD2-sv-w5-p4-home-01",
+   "simulator": "20261201-wpD2-sim-sv-w5-p4-home-01",
+   "testbed_median_s": 9.540866498835385,
+   "sim_median_s": 12.542247410175833,
+   "error": 0.31458158561455757,
+   "testbed_latencies_s": [
+    11.917363164015114,
+    9.405694479122758,
+    9.572827361058444,
+    9.508905636612326
+   ],
+   "sim_latencies_s": [
+    12.971322720000003,
+    12.542247410175776,
+    12.542247410175833,
+    12.542247410175833
+   ],
+   "n_testbed_done": 4,
+   "n_testbed": 4,
+   "n_sim": 4,
+   "testbed_iqr_over_median": 0.07083826868766865,
+   "best_testbed": true,
+   "best_sim": false,
+   "best_agree": false,
+   "tie_tol": 0.07083826868766865
+  },
+  {
+   "cell": "sv-w1-d-home",
+   "workflow": "W1",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "reps": 4,
+   "testbed": "20261201-wpD2-sv-w1-d-home-01",
+   "simulator": "20261201-wpD2-sim-sv-w1-d-home-01",
+   "testbed_median_s": 12.515340857440606,
+   "sim_median_s": 12.341404319999953,
+   "error": 0.013897866580057597,
+   "testbed_latencies_s": [
+    19.112491306848824,
+    12.481807705946267,
+    12.461898709647357,
+    12.548874008934945
+   ],
+   "sim_latencies_s": [
+    13.962904319999993,
+    12.341404319999981,
+    12.341404319999924,
+    12.341404319999924
+   ],
+   "n_testbed_done": 4,
+   "n_testbed": 4,
+   "n_sim": 4,
+   "testbed_iqr_over_median": 0.13686785650136693,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.13686785650136693
+  },
+  {
+   "cell": "sv-w2-d-home",
+   "workflow": "W2",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "reps": 4,
+   "testbed": "20261201-wpD2-sv-w2-d-home-01",
+   "simulator": "20261201-wpD2-sim-sv-w2-d-home-01",
+   "testbed_median_s": 24.087497744476423,
+   "sim_median_s": 23.266925119999996,
+   "error": 0.03406632906336626,
+   "testbed_latencies_s": [
+    28.585759737994522,
+    24.09263645298779,
+    24.082359035965055,
+    23.82218389911577
+   ],
+   "sim_latencies_s": [
+    25.251425120000007,
+    23.266925119999996,
+    23.266925119999996,
+    23.266925119999996
+   ],
+   "n_testbed_done": 4,
+   "n_testbed": 4,
+   "n_sim": 4,
+   "testbed_iqr_over_median": 0.04976033771551028,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.05
+  },
+  {
+   "cell": "sv-w3-d-home",
+   "workflow": "W3",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "reps": 4,
+   "testbed": "20261201-wpD2-sv-w3-d-home-01",
+   "simulator": "20261201-wpD2-sim-sv-w3-d-home-01",
+   "testbed_median_s": 23.223628477193415,
+   "sim_median_s": 17.58305680000001,
+   "error": 0.24288072308479644,
+   "testbed_latencies_s": [
+    24.200318966060877,
+    23.10174402408302,
+    23.11444957833737,
+    23.33280737604946
+   ],
+   "sim_latencies_s": [
+    19.20455679999999,
+    17.58305680000001,
+    17.58305680000001,
+    17.58305680000001
+   ],
+   "n_testbed_done": 4,
+   "n_testbed": 4,
+   "n_sim": 4,
+   "testbed_iqr_over_median": 0.01887784607857767,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.05
+  },
+  {
+   "cell": "sv-w4-d-home",
+   "workflow": "W4",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "reps": 3,
+   "testbed": "20261201-wpD2-sv-w4-d-home-01",
+   "simulator": "20261201-wpD2-sim-sv-w4-d-home-01",
+   "testbed_median_s": 90.32147650234401,
+   "sim_median_s": 88.61030863999997,
+   "error": 0.018945304357371007,
+   "testbed_latencies_s": [
+    91.16975962743163,
+    90.32147650234401,
+    90.01365163410082
+   ],
+   "sim_latencies_s": [
+    90.96870876092079,
+    88.61030863999997,
+    88.61030863999986
+   ],
+   "n_testbed_done": 3,
+   "n_testbed": 3,
+   "n_sim": 3,
+   "testbed_iqr_over_median": 0.006399961770447825,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.05
+  },
+  {
+   "cell": "sv-w5-d-home",
+   "workflow": "W5",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "reps": 4,
+   "testbed": "20261201-wpD2-sv-w5-d-home-01",
+   "simulator": "20261201-wpD2-sim-sv-w5-d-home-01",
+   "testbed_median_s": 9.415071179624647,
+   "sim_median_s": 6.086145440000024,
+   "error": 0.35357414469991694,
+   "testbed_latencies_s": [
+    9.304149155970663,
+    9.21701853396371,
+    9.525993203278631,
+    9.676735491026193
+   ],
+   "sim_latencies_s": [
+    12.971322720000003,
+    6.0861454400000525,
+    6.086145439999996,
+    6.086145439999996
+   ],
+   "n_testbed_done": 4,
+   "n_testbed": 4,
+   "n_sim": 4,
+   "testbed_iqr_over_median": 0.02987893233939544,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.07083826868766865
+  },
+  {
+   "cell": "sv-w1-d-fab",
+   "workflow": "W1",
+   "policy": "D",
+   "link_profile": "fabric",
+   "reps": 4,
+   "testbed": "20261201-wpD2-sv-w1-d-fab-01",
+   "simulator": "20261201-wpD2-sim-sv-w1-d-fab-01",
+   "testbed_median_s": 12.463967764982954,
+   "sim_median_s": 12.270734199914187,
+   "error": 0.015503374905353062,
+   "testbed_latencies_s": [
+    14.573886153753847,
+    12.423654789105058,
+    12.374317294918,
+    12.50428074086085
+   ],
+   "sim_latencies_s": [
+    13.892234199914228,
+    12.270734199914216,
+    12.270734199914159,
+    12.270734199914159
+   ],
+   "n_testbed_done": 4,
+   "n_testbed": 4,
+   "n_sim": 4,
+   "testbed_iqr_over_median": 0.04897009443819275,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.05
+  },
+  {
+   "cell": "sv-w2-d-fab",
+   "workflow": "W2",
+   "policy": "D",
+   "link_profile": "fabric",
+   "reps": 4,
+   "testbed": "20261201-wpD2-sv-w2-d-fab-01",
+   "simulator": "20261201-wpD2-sim-sv-w2-d-fab-01",
+   "testbed_median_s": 23.559660570463166,
+   "sim_median_s": 23.15739983270467,
+   "error": 0.01707413129129763,
+   "testbed_latencies_s": [
+    26.281261840835214,
+    23.541819157078862,
+    23.541842052247375,
+    23.577479088678956
+   ],
+   "sim_latencies_s": [
+    25.1399449121176,
+    23.157399832704584,
+    23.157399832704755,
+    23.155444912117673
+   ],
+   "n_testbed_done": 4,
+   "n_testbed": 4,
+   "n_sim": 4,
+   "testbed_iqr_over_median": 0.03020367997809334,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.07632052131724232
+  },
+  {
+   "cell": "sv-w3-d-fab",
+   "workflow": "W3",
+   "policy": "D",
+   "link_profile": "fabric",
+   "reps": 4,
+   "testbed": "20261201-wpD2-sv-w3-d-fab-01",
+   "simulator": "20261201-wpD2-sim-sv-w3-d-fab-01",
+   "testbed_median_s": 15.621955804759637,
+   "sim_median_s": 13.558082818746811,
+   "error": 0.1321136106007938,
+   "testbed_latencies_s": [
+    16.03022102219984,
+    15.524442562833428,
+    15.590426650363952,
+    15.653484959155321
+   ],
+   "sim_latencies_s": [
+    15.179582818746795,
+    13.558082818746755,
+    13.558082818746811,
+    13.558082818746811
+   ],
+   "n_testbed_done": 4,
+   "n_testbed": 4,
+   "n_sim": 4,
+   "testbed_iqr_over_median": 0.011121420941556865,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.05
+  },
+  {
+   "cell": "sv-w4-d-fab",
+   "workflow": "W4",
+   "policy": "D",
+   "link_profile": "fabric",
+   "reps": 3,
+   "testbed": "20261201-wpD2-sv-w4-d-fab-01",
+   "simulator": "20261201-wpD2-sim-sv-w4-d-fab-01",
+   "testbed_median_s": 89.03350780997425,
+   "sim_median_s": 88.53049999999996,
+   "error": 0.005649646097824995,
+   "testbed_latencies_s": [
+    90.98216397315264,
+    89.03350780997425,
+    88.62394555099308
+   ],
+   "sim_latencies_s": [
+    90.89806623504658,
+    88.53049999999996,
+    88.53049999999985
+   ],
+   "n_testbed_done": 3,
+   "n_testbed": 3,
+   "n_sim": 3,
+   "testbed_iqr_over_median": 0.013243432052529812,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.05
+  },
+  {
+   "cell": "sv-w5-d-fab",
+   "workflow": "W5",
+   "policy": "D",
+   "link_profile": "fabric",
+   "reps": 4,
+   "testbed": "20261201-wpD2-sv-w5-d-fab-01",
+   "simulator": "20261201-wpD2-sim-sv-w5-d-fab-01",
+   "testbed_median_s": 9.120914314640686,
+   "sim_median_s": 5.3966250432736445,
+   "error": 0.40832411564144355,
+   "testbed_latencies_s": [
+    8.863286676816642,
+    8.987113771028817,
+    9.254714858252555,
+    9.302111873868853
+   ],
+   "sim_latencies_s": [
+    12.616602091612165,
+    5.396625043273673,
+    5.396625043273616,
+    5.396625043273616
+   ],
+   "n_testbed_done": 4,
+   "n_testbed": 4,
+   "n_sim": 4,
+   "testbed_iqr_over_median": 0.03403245595483755,
+   "best_testbed": true,
+   "best_sim": true,
+   "best_agree": true,
+   "tie_tol": 0.5373230724814575
+  }
+ ]
+}

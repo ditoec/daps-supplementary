@@ -1,0 +1,176 @@
+{
+ "run_id": "20261201-wpD5-sim-mixed12-none-d-part-s50-01",
+ "wp": "wpD5",
+ "purpose": "simulator run, policy D-part",
+ "git_commit": "5990d4a45ba898a9609b6c1f3a3c28f81783370d",
+ "git_dirty": false,
+ "trajver_version": "0.1.0",
+ "comfyui_commit": "unknown",
+ "cli_flags": [],
+ "node": {
+  "hostname": "operator-mac",
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "cpu_isa": "arm64",
+  "cpu_model": "arm",
+  "python": "3.12.0",
+  "torch": "2.15.0",
+  "cuda": null,
+  "gpu_name": "Apple MPS"
+ },
+ "start_time": "2026-12-01T07:50:41.930113+00:00",
+ "config": {
+  "schema": "daps.simconfig/v1",
+  "policy": "D-part",
+  "pool": "mixed12",
+  "link_profile": "home100m40ms",
+  "providers": [
+   {
+    "id": "p00",
+    "owner": "o00",
+    "device": "rtx3090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p01",
+    "owner": "o01",
+    "device": "rtx4090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p02",
+    "owner": "o02",
+    "device": "rtx5090",
+    "mem_cap_gb": 31,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p03",
+    "owner": "o03",
+    "device": "spark",
+    "mem_cap_gb": 32,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p04",
+    "owner": "o04",
+    "device": "rtx3090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p05",
+    "owner": "o05",
+    "device": "rtx4090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p06",
+    "owner": "o06",
+    "device": "rtx5090",
+    "mem_cap_gb": 31,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p07",
+    "owner": "o07",
+    "device": "spark",
+    "mem_cap_gb": 32,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p08",
+    "owner": "o08",
+    "device": "rtx3090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p09",
+    "owner": "o09",
+    "device": "rtx4090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p10",
+    "owner": "o10",
+    "device": "rtx5090",
+    "mem_cap_gb": 31,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p11",
+    "owner": "o11",
+    "device": "spark",
+    "mem_cap_gb": 32,
+    "link": "home100m40ms"
+   }
+  ],
+  "profiles": "../profiles_mixed.json",
+  "links": null,
+  "verification": "../verification_wpD5.json",
+  "mix": {
+   "W1": 1,
+   "W2": 1,
+   "W3": 1,
+   "W4": 1,
+   "W5": 1
+  },
+  "arrival_rate": 0.36,
+  "horizon_s": 3600,
+  "seed": 50,
+  "trace": null,
+  "settle_delay_s": 1.03,
+  "freeze": "../../freeze_wpD.json"
+ },
+ "config_sha256": "746d50ee324cc28ab94c66ca891bde90eca622930497918291846b0d59a77ade",
+ "daps_commit": "5990d4a45ba898a9609b6c1f3a3c28f81783370d",
+ "trajver_commit": "10a800730714b4ff6c9b6cdf6295ff0801939081",
+ "policy": "D-part",
+ "policy_params": {},
+ "workflow_id": "W1+W2+W3+W4+W5",
+ "workflow_sha256": "f0d382c5631a7c9436506fb87d77853b438da44926f9298c271a753717cb7aae",
+ "profiles_sha256": "167380dac5caa46dd762d9b6ade3fa26db3fa08d49f86795f1edfbe7e8742eac",
+ "links_sha256": null,
+ "link_profile": {
+  "p00": "home100m40ms",
+  "p01": "home100m40ms",
+  "p02": "home100m40ms",
+  "p03": "home100m40ms",
+  "p04": "home100m40ms",
+  "p05": "home100m40ms",
+  "p06": "home100m40ms",
+  "p07": "home100m40ms",
+  "p08": "home100m40ms",
+  "p09": "home100m40ms",
+  "p10": "home100m40ms",
+  "p11": "home100m40ms"
+ },
+ "mem_cap_gb": {
+  "p00": 23,
+  "p01": 23,
+  "p02": 31,
+  "p03": 32,
+  "p04": 23,
+  "p05": 23,
+  "p06": 31,
+  "p07": 32,
+  "p08": 23,
+  "p09": 23,
+  "p10": 31,
+  "p11": 32
+ },
+ "request_trace_sha256": "53bc18bb8da63542285f755fc2f513bef52afe72c8865d48742dacd973a648da",
+ "arrival_rate": 0.36,
+ "verification_config_sha256": "6312dc96d2f56c700fb93b4591efd7ea15549a13585131d71bdda9e54bf0d7af",
+ "checks_freeze_sha256": "7014c5d1bff7227453c954c9cc562cbacf77c21a64bb8f24269470507de384b8",
+ "availability_trace_sha256": null,
+ "reclaim_source": "none",
+ "power_sampling_ms": null,
+ "power_log_sha256": null,
+ "evidence_level": "simulator",
+ "end_time": "2026-12-01T07:50:43.809789+00:00"
+}

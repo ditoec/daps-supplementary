@@ -1,0 +1,5 @@
+{"provider": "runpod", "pod_id": "u7doyteaqbdtgs", "data_center": "EUR-IS-2", "card": "rtx4090",
+ "cloud_type": "SECURE", "hourly_rate_usd": 0.89, "role": "ref",
+ "gpu_name": "NVIDIA GeForce RTX 4090",
+ "gpu_uuid": "GPU-4fa3fee4-96e3-57e5-fad2-44b555c0799a",
+ "driver": "595.112.07", "start_utc": "2026-11-30T22:40:02Z"}

@@ -1,0 +1,4 @@
+# DAPS development install (CPU is enough for tests/unit). trajver + orchestrator come from the
+# pinned artifact submodule, editable, so that DAPS always runs the ESJ code at that commit.
+-e ../artifact/code
+-e .[dev]

@@ -1,0 +1,305 @@
+{
+ "workflow_id": "W2",
+ "items": [
+  {
+   "job_id": "hv-W2-0-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-0-u10/out.10.0.safetensors",
+     "sha256": "a351fb4b412a8b6461e67d2557e12a69ade8c66656319781ad431b583b3a875c"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-1-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-1-u10/out.10.0.safetensors",
+     "sha256": "3c58f88b47178e9300b42b3e46dca945701d5536438f4da21511c96b2a87a5b9"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-2-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-2-u10/out.10.0.safetensors",
+     "sha256": "01daa16a669d12f58288780e1184954ceaaa00477c9a92918eb05d1171b9d286"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-3-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-3-u10/out.10.0.safetensors",
+     "sha256": "058d3cd92bc2c5c44a9bfd37c462f6335893c353efd6f3e1594285fb70964698"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-4-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-4-u10/out.10.0.safetensors",
+     "sha256": "257f4788f74f8e39fa594f4ff9db4e58bd1e605edfc8510439496b777f0d35f6"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-5-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-5-u10/out.10.0.safetensors",
+     "sha256": "d09721639ad142b2325e4f6eb95284851ae3c79124b92a3a40b134daa2e56449"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-6-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-6-u10/out.10.0.safetensors",
+     "sha256": "ab572502f98e2cccd867cc7d2baed4619b143ceeac04e0ecca772cce046b3b05"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-7-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-7-u10/out.10.0.safetensors",
+     "sha256": "a8daad248f10ffc4a9756456eeb04499a02cef4b981890e350dd8c638c8ac321"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-8-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-8-u10/out.10.0.safetensors",
+     "sha256": "7405f0c6eb5aafcc2df8e2b9920b0a922af5d0bf70ec14a888dd55848e22c9bd"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-9-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-9-u10/out.10.0.safetensors",
+     "sha256": "80a345a4b88afc27c352b0ec43a83ea809062b6c4c88c36570eadb716b8c6a63"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-10-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-10-u10/out.10.0.safetensors",
+     "sha256": "b4c023e422ff518d661d85e548a1664e40c757f96fe6453af8cd9e40720a6ee0"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-11-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-11-u10/out.10.0.safetensors",
+     "sha256": "32d2288a4bced55c482c6a48c686971196c8ad0e56398aea937c39e5e7f747f7"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-12-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-12-u10/out.10.0.safetensors",
+     "sha256": "79bd4eddb7f26706dc7fedd172778aa78d4f32c707f61ffac3c6cf9c393abb70"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-13-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-13-u10/out.10.0.safetensors",
+     "sha256": "1c22d15de9bad8463cc319bdb75d5767c31697610055bdf13b6efed5f169ebec"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-14-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-14-u10/out.10.0.safetensors",
+     "sha256": "75853580b991cf8c9f283cf36a72cc8265e7326e6946c0f847c73e294bdf8cbc"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-15-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-15-u10/out.10.0.safetensors",
+     "sha256": "e384079c988874ed65ac03c963ef73878da46ec2c7efe3271539a8f5a60c9de2"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-16-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-16-u10/out.10.0.safetensors",
+     "sha256": "4ecbaf38879ebb9fe0a9ce685c6cab654254e561bd994c29ad87b0e32d0924c7"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-17-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-17-u10/out.10.0.safetensors",
+     "sha256": "a8f9b7b5a0d6806d3690e3837fd8aee4644d555e08cb127ed71b538d97552aa1"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-18-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-18-u10/out.10.0.safetensors",
+     "sha256": "183c8e646ae6d3f92362a20bfcc0870a419171c0274ee8c8adf21bc36013c19c"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W2-19-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/hv-W2-19-u10/out.10.0.safetensors",
+     "sha256": "53c344482b0b6287b6cc5328f8544257085b6e0c8d8451a7d01931fa182387f7"
+    }
+   }
+  }
+ ]
+}

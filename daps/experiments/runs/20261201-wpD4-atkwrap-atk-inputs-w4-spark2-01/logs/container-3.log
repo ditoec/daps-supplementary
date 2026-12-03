@@ -1,0 +1,6 @@
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+inputs ad-W4-p000-u21_3
+inputs ad-W4-p000-u23
+inputs ad-W4-p000-u26
+inputs ad-W4-p001-u21_3

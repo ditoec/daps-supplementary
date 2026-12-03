@@ -1,0 +1,44 @@
+{
+ "started_utc": "2026-12-02T07:31:42Z",
+ "steps": [
+  {
+   "t": "07:31:42",
+   "step": "waiting for workers",
+   "left_min": 73.6
+  },
+  {
+   "t": "07:31:42",
+   "step": "workers",
+   "left_min": 73.6,
+   "n": 3,
+   "ram_limit_gb": {
+    "p1": "0",
+    "p2": "16",
+    "p3": "0"
+   }
+  },
+  {
+   "t": "07:35:18",
+   "step": "pilot cell",
+   "left_min": 70.0,
+   "cell": "pilot-w2-p0-a",
+   "ok": true,
+   "loads": 5
+  },
+  {
+   "t": "07:38:18",
+   "step": "pilot cell",
+   "left_min": 67.0,
+   "cell": "pilot-w2-p1-sat",
+   "ok": false,
+   "loads": 5
+  },
+  {
+   "t": "07:38:18",
+   "step": "done",
+   "left_min": 67.0,
+   "why": "abort: pilot cell pilot-w2-p1-sat failed (see lead-coord-pilot-w2-p1-sat.log)"
+  }
+ ],
+ "end": "abort: pilot cell pilot-w2-p1-sat failed (see lead-coord-pilot-w2-p1-sat.log)"
+}

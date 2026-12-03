@@ -1,0 +1,164 @@
+{
+ "schema": "daps.analysis/v0-draft",
+ "run_ids": [],
+ "generated_by": {
+  "script": "daps/analysis/build_report.py",
+  "commit": "e382a9c54698a2354da99f7b953488ec1dfe2b0c"
+ },
+ "freeze_sha256": null,
+ "evidence_level": "testbed",
+ "components": [
+  {
+   "id": "2.1",
+   "status": "tested",
+   "tests": "test_manifest",
+   "passed": 4,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "id": "2.3",
+   "status": "tested",
+   "tests": "test_shaper_linkprobe",
+   "passed": 6,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "id": "3.1",
+   "status": "tested",
+   "tests": "test_dag",
+   "passed": 23,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "id": "3.2",
+   "status": "tested",
+   "tests": "test_handoff",
+   "passed": 13,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "id": "3.3",
+   "status": "tested",
+   "tests": "test_profile",
+   "passed": 5,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "id": "3.4",
+   "status": "tested",
+   "tests": "test_shaper_linkprobe",
+   "passed": 6,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "id": "3.5",
+   "status": "tested",
+   "tests": "test_policies",
+   "passed": 92,
+   "failed": 0,
+   "skipped": 2
+  },
+  {
+   "id": "3.6",
+   "status": "tested",
+   "tests": "test_coordinator",
+   "passed": 73,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "id": "3.6b",
+   "status": "tested",
+   "tests": "test_coordinator",
+   "passed": 73,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "id": "3.7",
+   "status": "tested",
+   "tests": "test_checks",
+   "passed": 5,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "id": "3.8",
+   "status": "no tests run",
+   "tests": "test_escrow_localnet",
+   "passed": 0,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "id": "3.9",
+   "status": "tested",
+   "tests": "test_attacks",
+   "passed": 15,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "id": "3.10",
+   "status": "tested",
+   "tests": "test_sim",
+   "passed": 7,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "id": "3.11",
+   "status": "tested",
+   "tests": "test_theory",
+   "passed": 12,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "id": "3.12",
+   "status": "tested",
+   "tests": "test_availability_economics",
+   "passed": 5,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "id": "3.13",
+   "status": "tested",
+   "tests": "test_sharing",
+   "passed": 6,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "id": "3.14",
+   "status": "tested",
+   "tests": "test_analysis",
+   "passed": 12,
+   "failed": 0,
+   "skipped": 0
+  },
+  {
+   "id": "6.3",
+   "status": "tested",
+   "tests": "test_hv",
+   "passed": 3,
+   "failed": 0,
+   "skipped": 0
+  }
+ ],
+ "tests": {
+  "passed": 325,
+  "failed": 0,
+  "skipped": 2
+ },
+ "junit": [
+  "pytest daps/tests/unit --junitxml (Mac, daps/.venv), 2026-12-01"
+ ]
+}

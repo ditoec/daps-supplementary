@@ -1,0 +1,15 @@
+{
+ "mode": "M3",
+ "label": "M3x2",
+ "slots": 2,
+ "n_jobs": 5,
+ "n_ok": 5,
+ "n_failed": 0,
+ "images_per_job": 2,
+ "wall_s": 134.93101119995117,
+ "throughput_per_s": 0.07411194736531863,
+ "latency_p50_s": 25.740158557891846,
+ "latency_p95_s": 31.97748327255249,
+ "jobs": "jobs.jsonl",
+ "note": "throughput = images finished / wall span of all jobs; latency per job (submit to finish); a timing result only if run in a quiet window"
+}

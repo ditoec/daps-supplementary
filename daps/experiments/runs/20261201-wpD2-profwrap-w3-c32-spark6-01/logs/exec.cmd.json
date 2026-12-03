@@ -1,0 +1,23 @@
+[
+ "python",
+ "-m",
+ "daps.profile",
+ "--worker",
+ "http://127.0.0.1:47101",
+ "--handoff",
+ "127.0.0.1:47103",
+ "--workflow",
+ "W3",
+ "--device",
+ "spark6",
+ "--cap",
+ "32",
+ "--name",
+ "prof-w3-c32-spark6",
+ "--cold",
+ "3",
+ "--warm",
+ "10",
+ "--power-ms",
+ "100"
+]

@@ -1,0 +1,42 @@
+{
+ "jobs": [
+  {
+   "workflow": "W2",
+   "kind": "attacked",
+   "job": "W2-p000",
+   "subjob": "u10",
+   "verdict": "fail",
+   "verify_run": "20261201-wpD4-atk-ver-ad5-w2-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-ad5-w2-spark1-01",
+   "output_sha256": "786de7571e9af95d27b561e05042190d6b65316e28670a498d61e4c620ef2e77",
+   "escrow_job": "W2-W2-p000-attacked",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 35.9
+  }
+ ],
+ "errors": [],
+ "sweep_lamports": {
+  "orchestrator": 49468025,
+  "requester": 47322450,
+  "pa": 48710675,
+  "pb": 48710675,
+  "va": 49975000,
+  "vb": 49985000
+ },
+ "by_kind": {
+  "W2:attacked": {
+   "n": 1,
+   "s0_released": 0,
+   "s0_slashed": 1,
+   "s0_other": 0,
+   "s1_released": 1
+  }
+ },
+ "n_jobs": 1,
+ "n_errors": 0,
+ "freeze_sha256": "7014c5d1bff7227453c954c9cc562cbacf77c21a64bb8f24269470507de384b8"
+}

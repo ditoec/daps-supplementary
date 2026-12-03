@@ -1,0 +1,265 @@
+{
+ "workflow_id": "W4",
+ "items": [
+  {
+   "job": "W4-c000",
+   "subjob": "u26",
+   "job_id": "ad-W4-c000-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c000-u26/out.26.0.safetensors",
+     "sha256": "d009ff30cfb41ad0572ebc91ff1b82a734e111010b9c8275ff4eb118159a1f7b"
+    }
+   }
+  },
+  {
+   "job": "W4-c001",
+   "subjob": "u26",
+   "job_id": "ad-W4-c001-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c001-u26/out.26.0.safetensors",
+     "sha256": "9598c65657ad9bec80a384503b55f8d686d67cd46a68a178712295a84fb0f7dc"
+    }
+   }
+  },
+  {
+   "job": "W4-c002",
+   "subjob": "u26",
+   "job_id": "ad-W4-c002-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c002-u26/out.26.0.safetensors",
+     "sha256": "8f11d976cd6313077abb3af10837c41b731dfa0dbb5879e2fcff07b9aff7c6dc"
+    }
+   }
+  },
+  {
+   "job": "W4-c003",
+   "subjob": "u26",
+   "job_id": "ad-W4-c003-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c003-u26/out.26.0.safetensors",
+     "sha256": "2416f0af53c4bdd9c55e5de827d916f175c3c7568c4d97c7732c61416a0d68a0"
+    }
+   }
+  },
+  {
+   "job": "W4-c004",
+   "subjob": "u26",
+   "job_id": "ad-W4-c004-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c004-u26/out.26.0.safetensors",
+     "sha256": "7537494b4cfa26c5c6a4a23b06a52836b8755179da81384d28464ae801cca7fc"
+    }
+   }
+  },
+  {
+   "job": "W4-c005",
+   "subjob": "u26",
+   "job_id": "ad-W4-c005-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c005-u26/out.26.0.safetensors",
+     "sha256": "7292a7db58802cf4001f0757bc1ab644ea0cb338a7a93cd85f57baa38fdc1be4"
+    }
+   }
+  },
+  {
+   "job": "W4-c006",
+   "subjob": "u26",
+   "job_id": "ad-W4-c006-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c006-u26/out.26.0.safetensors",
+     "sha256": "395b861e4f6d3ecf33e24501bc469a94e30168c593f5219b100214e6aeda11a8"
+    }
+   }
+  },
+  {
+   "job": "W4-c007",
+   "subjob": "u26",
+   "job_id": "ad-W4-c007-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c007-u26/out.26.0.safetensors",
+     "sha256": "c2337ead968968598b46a590c3acf7438d739174348b9ab7a5a621596aaa7fb5"
+    }
+   }
+  },
+  {
+   "job": "W4-c008",
+   "subjob": "u26",
+   "job_id": "ad-W4-c008-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c008-u26/out.26.0.safetensors",
+     "sha256": "a943ed258bc6c5d088f083160c261a4222e5fe309ad3626daee149e09b1a4e0a"
+    }
+   }
+  },
+  {
+   "job": "W4-c009",
+   "subjob": "u26",
+   "job_id": "ad-W4-c009-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c009-u26/out.26.0.safetensors",
+     "sha256": "2c9abd96af34058a3ae4fc7f2f5f39ee527de26629e77f0bc6f5a36d309ccfa1"
+    }
+   }
+  },
+  {
+   "job": "W4-c010",
+   "subjob": "u26",
+   "job_id": "ad-W4-c010-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c010-u26/out.26.0.safetensors",
+     "sha256": "5a4bbf6a78e4a8833257c16fe9c7cc9cfb491fd3b3e1d3f79db1e8650612a48e"
+    }
+   }
+  },
+  {
+   "job": "W4-c011",
+   "subjob": "u26",
+   "job_id": "ad-W4-c011-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c011-u26/out.26.0.safetensors",
+     "sha256": "29418927e1b3793705cd4151e5c4af521bcbab6139ceadb46b56557c0c119aa9"
+    }
+   }
+  },
+  {
+   "job": "W4-c012",
+   "subjob": "u26",
+   "job_id": "ad-W4-c012-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c012-u26/out.26.0.safetensors",
+     "sha256": "0cb67127b99d54517de71bb38374c1e4489df1fd962ff44da1ca9032676536b5"
+    }
+   }
+  },
+  {
+   "job": "W4-c013",
+   "subjob": "u26",
+   "job_id": "ad-W4-c013-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c013-u26/out.26.0.safetensors",
+     "sha256": "956f913edc1d62def94beaf7001d29662f7cd634d58fa486407681cf96e87b95"
+    }
+   }
+  },
+  {
+   "job": "W4-c014",
+   "subjob": "u26",
+   "job_id": "ad-W4-c014-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c014-u26/out.26.0.safetensors",
+     "sha256": "c8e297d7b474c16eafd107b2dc3156b4ddd93a832da121a0ddf025cd642185d7"
+    }
+   }
+  },
+  {
+   "job": "W4-c015",
+   "subjob": "u26",
+   "job_id": "ad-W4-c015-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c015-u26/out.26.0.safetensors",
+     "sha256": "104d8f47b4b4b5f2756f9e19545e43ef56039dfb353e4209004cb98f8c54b1de"
+    }
+   }
+  },
+  {
+   "job": "W4-c016",
+   "subjob": "u26",
+   "job_id": "ad-W4-c016-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c016-u26/out.26.0.safetensors",
+     "sha256": "98f522ae0b7f514762301fc90e6aa27f2ea5566dd8e9409805ae788e6d09fef6"
+    }
+   }
+  },
+  {
+   "job": "W4-c017",
+   "subjob": "u26",
+   "job_id": "ad-W4-c017-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c017-u26/out.26.0.safetensors",
+     "sha256": "45714130a40f31a8ee2e4372bd8ea2f851df42ea18e826bb94154473f608d6c1"
+    }
+   }
+  },
+  {
+   "job": "W4-c018",
+   "subjob": "u26",
+   "job_id": "ad-W4-c018-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c018-u26/out.26.0.safetensors",
+     "sha256": "1d85e6efcb93b425e44a17012037eef3c330188d4a07407c5f88126ec847ac6c"
+    }
+   }
+  },
+  {
+   "job": "W4-c019",
+   "subjob": "u26",
+   "job_id": "ad-W4-c019-u26",
+   "sink": "26",
+   "sink_type": "ImageUpscaleWithModel",
+   "outputs": {
+    "out.26.0": {
+     "file": "outputs/ad-W4-c019-u26/out.26.0.safetensors",
+     "sha256": "64700fa5641272c94f81f7cb82be1f460250c20b1ee14cf65bea2cf928bbd55e"
+    }
+   }
+  }
+ ]
+}

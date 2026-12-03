@@ -1,0 +1,109 @@
+{
+ "run_id": "20261201-wpD2-sim-sv-w3-d-fab-01",
+ "wp": "wpD2",
+ "purpose": "simulator run, policy D",
+ "git_commit": "a6593055eefa0899cfbb08496ac7ae4e6022ab7e",
+ "git_dirty": false,
+ "trajver_version": "0.1.0",
+ "comfyui_commit": "unknown",
+ "cli_flags": [],
+ "node": {
+  "hostname": "operator-mac",
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "cpu_isa": "arm64",
+  "cpu_model": "arm",
+  "python": "3.11.8",
+  "torch": "2.5.1",
+  "cuda": null,
+  "gpu_name": "Apple MPS"
+ },
+ "start_time": "2026-12-01T04:19:48.039388+00:00",
+ "config": {
+  "schema": "daps.simconfig/v1",
+  "policy": "D",
+  "pool": "spark3-6",
+  "link_profile": "fabric",
+  "providers": [
+   {
+    "id": "spark3",
+    "owner": "o3",
+    "device": "spark",
+    "mem_cap_gb": 32,
+    "link": null
+   },
+   {
+    "id": "spark4",
+    "owner": "o4",
+    "device": "spark",
+    "mem_cap_gb": 32,
+    "link": null
+   },
+   {
+    "id": "spark5",
+    "owner": "o5",
+    "device": "spark",
+    "mem_cap_gb": 32,
+    "link": null
+   },
+   {
+    "id": "spark6",
+    "owner": "o6",
+    "device": "spark",
+    "mem_cap_gb": 32,
+    "link": null
+   },
+   {
+    "id": "vfy",
+    "owner": "ov",
+    "device": "spark",
+    "mem_cap_gb": 32,
+    "link": null,
+    "can_provide": false
+   }
+  ],
+  "profiles": "../profiles_spark.json",
+  "links": "../../../../../experiments/configs/links_measured.json",
+  "verification": "../verification_simval.json",
+  "mix": {
+   "W3": 1
+  },
+  "arrival_rate": 0.002,
+  "horizon_s": 20000,
+  "seed": 11,
+  "trace": null,
+  "settle_delay_s": 0.0
+ },
+ "config_sha256": "86d6ddebaf2f64b2ce6bb4358b58127f9eade835840534a3731de79ddf828e05",
+ "daps_commit": "a6593055eefa0899cfbb08496ac7ae4e6022ab7e",
+ "trajver_commit": "10a800730714b4ff6c9b6cdf6295ff0801939081",
+ "policy": "D",
+ "policy_params": {},
+ "workflow_id": "W3",
+ "workflow_sha256": "8d45a9183daab24114505cbfad1df93df51925e78c2b012e81cb7a0aaa6f1321",
+ "profiles_sha256": "9d6b9bcf7aafec8f83c5971c10b5c5b03da24933ef5de0b0746acd545f011fc7",
+ "links_sha256": "c70e500402a1ade2eef09372654e579719368e8200d9b53ea2b4ef33458da2e3",
+ "link_profile": {
+  "spark3": null,
+  "spark4": null,
+  "spark5": null,
+  "spark6": null,
+  "vfy": null
+ },
+ "mem_cap_gb": {
+  "spark3": 32,
+  "spark4": 32,
+  "spark5": 32,
+  "spark6": 32,
+  "vfy": 32
+ },
+ "request_trace_sha256": "d2c96d40fd4ea35109a202e523fa3ab90b401f00e6102542e9469a2f7b240865",
+ "arrival_rate": 0.002,
+ "verification_config_sha256": "5306ab3f6b984fcd22dcbe721fdaed97e86441314ab7a30e1a5f59a2a02ccda3",
+ "checks_freeze_sha256": null,
+ "availability_trace_sha256": null,
+ "reclaim_source": "none",
+ "power_sampling_ms": null,
+ "power_log_sha256": null,
+ "evidence_level": "simulator",
+ "end_time": "2026-12-01T04:19:48.207345+00:00"
+}

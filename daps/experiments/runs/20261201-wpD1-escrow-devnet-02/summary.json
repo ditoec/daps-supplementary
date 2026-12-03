@@ -1,0 +1,360 @@
+{
+ "jobs": [
+  {
+   "job": "honest-00",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.2
+  },
+  {
+   "job": "honest-01",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.4
+  },
+  {
+   "job": "honest-02",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 26.8
+  },
+  {
+   "job": "honest-03",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.3
+  },
+  {
+   "job": "honest-04",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.5
+  },
+  {
+   "job": "honest-05",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.5
+  },
+  {
+   "job": "honest-06",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.1
+  },
+  {
+   "job": "honest-07",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.4
+  },
+  {
+   "job": "honest-08",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.6
+  },
+  {
+   "job": "honest-09",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.2
+  },
+  {
+   "job": "honest-10",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.5
+  },
+  {
+   "job": "honest-11",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.6
+  },
+  {
+   "job": "honest-12",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.2
+  },
+  {
+   "job": "honest-13",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.5
+  },
+  {
+   "job": "honest-14",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 22.5
+  },
+  {
+   "job": "honest-15",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 22.1
+  },
+  {
+   "job": "honest-16",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.4
+  },
+  {
+   "job": "honest-17",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.6
+  },
+  {
+   "job": "honest-18",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.5
+  },
+  {
+   "job": "honest-19",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.1
+  },
+  {
+   "job": "honest-20",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.5
+  },
+  {
+   "job": "honest-21",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 22.2
+  },
+  {
+   "job": "honest-22",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.5
+  },
+  {
+   "job": "honest-23",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.7
+  },
+  {
+   "job": "honest-24",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.5
+  },
+  {
+   "job": "honest-25",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.2
+  },
+  {
+   "job": "honest-26",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 22.7
+  },
+  {
+   "job": "honest-27",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.9
+  },
+  {
+   "job": "honest-28",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.4
+  },
+  {
+   "job": "honest-29",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 21.2
+  },
+  {
+   "job": "sampled-00",
+   "kind": "sampled",
+   "status": "done",
+   "K": 2,
+   "s": 27.8
+  },
+  {
+   "job": "sampled-01",
+   "kind": "sampled",
+   "status": "done",
+   "K": 2,
+   "s": 27.5
+  },
+  {
+   "job": "sampled-02",
+   "kind": "sampled",
+   "status": "done",
+   "K": 2,
+   "s": 27.5
+  },
+  {
+   "job": "sampled-03",
+   "kind": "sampled",
+   "status": "done",
+   "K": 2,
+   "s": 28.1
+  },
+  {
+   "job": "sampled-04",
+   "kind": "sampled",
+   "status": "done",
+   "K": 2,
+   "s": 27.7
+  },
+  {
+   "job": "sampled-05",
+   "kind": "sampled",
+   "status": "done",
+   "K": 2,
+   "s": 27.1
+  },
+  {
+   "job": "sampled-06",
+   "kind": "sampled",
+   "status": "done",
+   "K": 2,
+   "s": 27.4
+  },
+  {
+   "job": "sampled-07",
+   "kind": "sampled",
+   "status": "done",
+   "K": 2,
+   "s": 27.6
+  },
+  {
+   "job": "sampled-08",
+   "kind": "sampled",
+   "status": "done",
+   "K": 2,
+   "s": 27.7
+  },
+  {
+   "job": "sampled-09",
+   "kind": "sampled",
+   "status": "done",
+   "K": 2,
+   "s": 28.5
+  },
+  {
+   "job": "fraud-00",
+   "kind": "fraud",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 36.6
+  },
+  {
+   "job": "fraud-01",
+   "kind": "fraud",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 36.8
+  },
+  {
+   "job": "fraud-02",
+   "kind": "fraud",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 36.5
+  },
+  {
+   "job": "fraud-03",
+   "kind": "fraud",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 36.6
+  }
+ ],
+ "errors": [
+  {
+   "job": "fraud-04",
+   "error": "create_job: Simulation failed. \nMessage: Transaction simulation failed: Transaction results in an account (0) with insufficient funds for rent. \nLogs: \n[\n  \"Program 11111111111111111111111111111111 success\",\n  \"Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]\",\n  \"Program TokenkegQfeZy"
+  },
+  {
+   "job": "fraud-05",
+   "error": "create_job: Simulation failed. \nMessage: Transaction simulation failed: Transaction results in an account (0) with insufficient funds for rent. \nLogs: \n[\n  \"Program 11111111111111111111111111111111 success\",\n  \"Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]\",\n  \"Program TokenkegQfeZy"
+  },
+  {
+   "job": "fraud-06",
+   "error": "create_job: Simulation failed. \nMessage: Transaction simulation failed: Transaction results in an account (0) with insufficient funds for rent. \nLogs: \n[\n  \"Program 11111111111111111111111111111111 success\",\n  \"Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]\",\n  \"Program TokenkegQfeZy"
+  },
+  {
+   "job": "fraud-07",
+   "error": "create_job: Simulation failed. \nMessage: Transaction simulation failed: Transaction results in an account (0) with insufficient funds for rent. \nLogs: \n[\n  \"Program 11111111111111111111111111111111 success\",\n  \"Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]\",\n  \"Program TokenkegQfeZy"
+  },
+  {
+   "job": "fraud-08",
+   "error": "create_job: Simulation failed. \nMessage: Transaction simulation failed: Transaction results in an account (0) with insufficient funds for rent. \nLogs: \n[\n  \"Program 11111111111111111111111111111111 success\",\n  \"Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]\",\n  \"Program TokenkegQfeZy"
+  },
+  {
+   "job": "fraud-09",
+   "error": "create_job: Simulation failed. \nMessage: Transaction simulation failed: Transaction results in an account (0) with insufficient funds for rent. \nLogs: \n[\n  \"Program 11111111111111111111111111111111 success\",\n  \"Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]\",\n  \"Program TokenkegQfeZy"
+  }
+ ],
+ "sweep_lamports": {
+  "orchestrator": 117087100,
+  "requester": 2402800,
+  "pa": 118280675,
+  "pb": 118280675,
+  "va": 119715000,
+  "vb": 119955000
+ },
+ "n_jobs": 44,
+ "n_errors": 6
+}

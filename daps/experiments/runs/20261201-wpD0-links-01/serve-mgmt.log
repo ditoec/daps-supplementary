@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/home/<user>/esj/code/daps-ws/daps/tools/linkprobe.py", line 236, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/<user>/esj/code/daps-ws/daps/tools/linkprobe.py", line 216, in main
+    srv = Server(a.bind, a.port, (lo, hi))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/<user>/esj/code/daps-ws/daps/tools/linkprobe.py", line 88, in __init__
+    self.sock = netutil.listen(bind, port, port_range)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/<user>/esj/code/daps-ws/daps/daps/netutil.py", line 56, in listen
+    s.bind((addr, port))
+OSError: [Errno 98] Address already in use

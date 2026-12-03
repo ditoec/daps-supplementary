@@ -1,0 +1,9 @@
+{
+ "schema": "daps.prices/v1",
+ "_note": "EXAMPLE ONLY: shape of prices.json, with no values. Anjas supplies the real file (gap report G5). economics.py refuses any entry whose value, source_url or date is empty.",
+ "prices": [
+  {"id": "electricity-site", "kind": "electricity_per_kwh", "value": null, "currency": "", "source_url": "", "date": "", "note": "tariff of the provider's site"},
+  {"id": "cloud-rtx4090", "kind": "cloud_gpu_per_hour", "value": null, "currency": "", "source_url": "", "date": "", "note": "on-demand price of one comparable cloud GPU"},
+  {"id": "sol", "kind": "sol_in_currency", "value": null, "currency": "", "source_url": "", "date": "", "note": "to convert Devnet/Mainnet fees"}
+ ]
+}

@@ -1,0 +1,5 @@
+[
+ "bash",
+ "-c",
+ "python /opt/esj/code/daps-ws/daps/tools/hv_pair.py /runs/ref-rtx5090/20261201-wpD2-ks-w2-rtx5090-01 /runs/20261201-wpD2-ks-w2-spark1-01 --label-a rtx5090 --label-b spark1 > /runs/20261201-wpD2-kspair-w2-spark1-02/ks-w2-rtx5090-vs-spark1.pair.json"
+]

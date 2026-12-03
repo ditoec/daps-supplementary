@@ -1,0 +1,205 @@
+{
+ "a": "20261201-wpD2-hv-w4-spark4-01",
+ "b": "20261201-wpD2-hv-w4g-rtx5090-01",
+ "rows": [
+  {
+   "node_type": "CLIPTextEncode",
+   "device_a": "spark4",
+   "device_b": "rtx5090",
+   "n": 16,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs": {
+    "min": 0.0010986328125,
+    "median": 0.0010986328125,
+    "max": 0.0010986328125,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 1.0300853807040648e-06,
+    "median": 1.0493700472085193e-06,
+    "max": 2.2175045841582165e-06,
+    "n_inf": 0
+   },
+   "psnr": null,
+   "ssim": null,
+   "cosine": {
+    "min": 0.9999999999977047,
+    "median": 0.9999999999995787,
+    "max": 0.9999999999996397,
+    "n_inf": 0
+   }
+  },
+  {
+   "node_type": "Canny",
+   "device_a": "spark4",
+   "device_b": "rtx5090",
+   "n": 8,
+   "bitwise_equal_fraction": 1.0,
+   "max_abs": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "psnr": {
+    "min": Infinity,
+    "median": Infinity,
+    "max": Infinity,
+    "n_inf": 8
+   },
+   "ssim": {
+    "min": 1.0,
+    "median": 1.0,
+    "max": 1.0,
+    "n_inf": 0
+   },
+   "cosine": null
+  },
+  {
+   "node_type": "EmptyLatentImage",
+   "device_a": "spark4",
+   "device_b": "rtx5090",
+   "n": 8,
+   "bitwise_equal_fraction": 1.0,
+   "max_abs": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "psnr": null,
+   "ssim": null,
+   "cosine": null
+  },
+  {
+   "node_type": "ImageUpscaleWithModel",
+   "device_a": "spark4",
+   "device_b": "rtx5090",
+   "n": 8,
+   "bitwise_equal_fraction": 1.0,
+   "max_abs": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "psnr": {
+    "min": Infinity,
+    "median": Infinity,
+    "max": Infinity,
+    "n_inf": 8
+   },
+   "ssim": {
+    "min": 1.0,
+    "median": 1.0,
+    "max": 1.0,
+    "n_inf": 0
+   },
+   "cosine": null
+  },
+  {
+   "node_type": "LatentUpscaleBy",
+   "device_a": "spark4",
+   "device_b": "rtx5090",
+   "n": 8,
+   "bitwise_equal_fraction": 1.0,
+   "max_abs": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "psnr": null,
+   "ssim": null,
+   "cosine": null
+  },
+  {
+   "node_type": "LoadImage",
+   "device_a": "spark4",
+   "device_b": "rtx5090",
+   "n": 16,
+   "bitwise_equal_fraction": 1.0,
+   "max_abs": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "psnr": {
+    "min": Infinity,
+    "median": Infinity,
+    "max": Infinity,
+    "n_inf": 8
+   },
+   "ssim": {
+    "min": 1.0,
+    "median": 1.0,
+    "max": 1.0,
+    "n_inf": 0
+   },
+   "cosine": null
+  },
+  {
+   "node_type": "VAEDecode",
+   "device_a": "spark4",
+   "device_b": "rtx5090",
+   "n": 8,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs": {
+    "min": 0.001953125,
+    "median": 0.001953125,
+    "max": 0.00390625,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 0.00022332773059008547,
+    "median": 0.00025343554261930055,
+    "max": 0.0004000583225485372,
+    "n_inf": 0
+   },
+   "psnr": {
+    "min": 71.98585795361383,
+    "median": 77.36688535542004,
+    "max": 77.92840355372792,
+    "n_inf": 0
+   },
+   "ssim": {
+    "min": 0.9999613645498641,
+    "median": 0.9999856246414451,
+    "max": 0.9999909788521202,
+    "n_inf": 0
+   },
+   "cosine": null
+  }
+ ]
+}

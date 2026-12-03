@@ -1,0 +1,97 @@
+{
+ "schema": "daps.freeze_addendum/v1",
+ "addendum": "H2b",
+ "created_utc": "2026-12-02T10:52:53Z",
+ "prereg": {
+  "file": "daps/experiments/configs/prereg_wpD_h2b.md",
+  "sha256": "8d4160b48086d3ecc13331a6873627539dad2ba9f51634ec1f8626a60b31984b"
+ },
+ "deployed_commits": [
+  "d22e9a2f62c86e9707b7e2f737bad8a169cacdba",
+  "10a800730714b4ff6c9b6cdf6295ff0801939081"
+ ],
+ "hypothesis": "H2b: at load (b), for W2 and W4, D serves at least 10 percentage points more requests within the latency bound than P1, or cuts median latency by at least 10 % against P1",
+ "pool": {
+  "workers": 4,
+  "device": "rtx4090",
+  "mem_cap_gb": 12.0,
+  "link_profile": "home100m40ms",
+  "ram_limit_gb": {
+   "p1": "16",
+   "p2": "0",
+   "p3": "0",
+   "p4": "0"
+  }
+ },
+ "pilot": {
+  "schema": "daps.h2b_pilot/v1",
+  "bound_factor": 3.0,
+  "loads": {
+   "b": 0.7,
+   "c": 1.0
+  },
+  "workflows": {
+   "W2": {
+    "p0_median_s": 7.812399319955148,
+    "latency_bound_s": 23.44,
+    "p0_run": "20261202-wpD7-pilot-w2-p0-a-01",
+    "p1_throughput_per_s": 0.28465,
+    "p1_sat_run": "20261202-wpD7-pilot-w2-p1-sat-01",
+    "rates_per_s": {
+     "b": 0.19925,
+     "c": 0.28465
+    }
+   },
+   "W4": {
+    "p0_median_s": 30.029700143029913,
+    "latency_bound_s": 90.09,
+    "p0_run": "20261202-wpD7-pilot-w4-p0-a-01",
+    "p1_throughput_per_s": 0.0564,
+    "p1_sat_run": "20261202-wpD7-pilot-w4-p1-sat-01",
+    "rates_per_s": {
+     "b": 0.03948,
+     "c": 0.0564
+    }
+   }
+  },
+  "loads_per_request_p1": {
+   "W2": 1.25,
+   "W4": 1.25
+  }
+ },
+ "grids": {
+  "main": {
+   "file": "grid_h2b_main.json",
+   "sha256": "438bee8b3fc719423e49488091283cdff1477824dcf922d07c0d02d6eb79e2a0"
+  },
+  "confirm": {
+   "file": "grid_h2b_confirm.json",
+   "sha256": "cf141530024efeaaea3b15d57a286afa44d6e610986a8ddfaa39f5d19db74c03"
+  }
+ },
+ "prompts": {
+  "main": {
+   "file": "prompts_test.txt",
+   "sha256": "01bfcdb85c8ae32a4f926ab882addd6f502feb5bb2667a0c510e9e6c4915d51a"
+  },
+  "confirm": {
+   "file": "prompts_confirm200.txt",
+   "sha256": "e8c1c4e649ba114f67eb9ed5d98c9b07d43150ca740e6f89b9d15b1cea41ec83"
+  }
+ },
+ "profiles": {
+  "file": "daps/docs/ops/2026-12-02-h2-ext/profiles_h2_c12.json",
+  "sha256": "564005405546cd97d5a0c553e2fce4091ccb8660d5ecd04f34b7f4e7168805e5"
+ },
+ "verification": {
+  "file": "daps/docs/ops/2026-12-01-wpD3/verification_wpD3.json",
+  "sha256": "533e09c7fea2e55329a79f75451028e57da0d1090616c552e5ccc37daa10da39"
+ },
+ "order_seed": 20261204,
+ "reserve_min": 15.0,
+ "deviations_from_prereg": [
+  "cell order: the load-(b) cells, then the confirmatory block, then the secondary cells, because only the remaining balance of about US$5 was available (decided before any data)",
+  "host RAM limit of 16 GB applied only where the host delegates cgroup memory control (recorded per worker)",
+  "pool in EU-RO-1 with a separate relay pod after the 2026-12-02 networking incidents"
+ ]
+}

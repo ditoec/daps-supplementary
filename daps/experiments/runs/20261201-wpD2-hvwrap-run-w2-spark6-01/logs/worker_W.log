@@ -1,0 +1,1482 @@
+[32m[INFO][0m setup plugin alembic.autogenerate.schemas
+[32m[INFO][0m setup plugin alembic.autogenerate.tables
+[32m[INFO][0m setup plugin alembic.autogenerate.types
+[32m[INFO][0m setup plugin alembic.autogenerate.constraints
+[32m[INFO][0m setup plugin alembic.autogenerate.defaults
+[32m[INFO][0m setup plugin alembic.autogenerate.comments
+[32m[INFO][0m setup plugin alembic.ext.checkconstraint_byname
+[32m[INFO][0m Adding extra search path checkpoints /models/checkpoints
+[32m[INFO][0m Adding extra search path loras /models/loras
+[32m[INFO][0m Adding extra search path vae /models/vae
+[32m[INFO][0m Adding extra search path controlnet /models/controlnet
+[32m[INFO][0m Adding extra search path upscale_models /models/upscale_models
+[32m[INFO][0m Adding extra search path vae_approx /models/vae_approx
+[32m[INFO][0m Adding extra search path text_encoders /models/text_encoders
+[32m[INFO][0m Adding extra search path diffusion_models /models/diffusion_models
+[32m[INFO][0m Setting output directory to: /runs/20261201-wpD2-hvwrap-run-w2-spark6-01/raw/output_W
+[32m[INFO][0m Found comfy_kitchen backend ascend: {'available': False, 'disabled': False, 'unavailable_reason': "torch-npu is not installed: No module named 'torch_npu'", 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend cuda: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'closest_hit_on_mesh', 'closest_point_on_mesh', 'connected_components', 'convrot_w4a4_linear', 'delaunay3d', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'edge_collapse_checks', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'mesh_bvh', 'min_cut', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'w4a8_int8_linear', 'w4a8_packed_linear', 'window_attention']}
+[32m[INFO][0m Found comfy_kitchen backend eager: {'available': True, 'disabled': False, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'convrot_w4a4_linear', 'dequantize_convrot_w4a4_weight', 'dequantize_int8_convrot_weight', 'dequantize_int8_convrot_weight_dtype', 'dequantize_int8_embedding', 'dequantize_int8_simple', 'dequantize_int8_simple_dtype', 'dequantize_mxfp8', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'dequantize_w4a8_int8_weight', 'fp16_conv3d', 'fp16_conv3d_out', 'fp16_linear', 'gemv_awq_w4a16', 'group_norm_silu_pad3d', 'group_norm_silu_pad3d_out', 'group_norm_stats3d', 'int8_linear', 'int8_linear_modulated', 'int8_linear_rms_modulated', 'na3d', 'prepare_int4_weight_for_int8_linear', 'quantize_and_rotate_rowwise', 'quantize_convrot_w4a4_weight', 'quantize_int8_convrot_weight', 'quantize_int8_rowwise', 'quantize_int8_tensorwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'quantize_svdquant_w4a4', 'quantize_w4a8_int8_weight', 'rms_adaln', 'rms_gated_residual', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'rotate_int8_convrot_weight', 'scaled_mm_mxfp8', 'scaled_mm_nvfp4', 'scaled_mm_svdquant_w4a4', 'sol_attn', 'stochastic_rounding_fp8', 'w4a8_int8_linear', 'w4a8_packed_linear', 'window_attention']}
+[32m[INFO][0m Found comfy_kitchen backend hip: {'available': False, 'disabled': False, 'unavailable_reason': 'PyTorch ROCm/HIP runtime not available', 'capabilities': []}
+[32m[INFO][0m Found comfy_kitchen backend triton: {'available': True, 'disabled': True, 'unavailable_reason': None, 'capabilities': ['adaln', 'apply_rope', 'apply_rope1', 'apply_rope1_', 'apply_rope_', 'apply_rope_split_half', 'apply_rope_split_half1', 'apply_rope_split_half1_', 'apply_rope_split_half_', 'dequantize_nvfp4', 'dequantize_per_tensor_fp8', 'int8_linear', 'na3d', 'quantize_and_rotate_rowwise', 'quantize_int8_rowwise', 'quantize_mxfp8', 'quantize_nvfp4', 'quantize_per_tensor_fp8', 'rms_adaln', 'rms_rope', 'rms_rope1', 'rms_rope1_', 'rms_rope_', 'rms_rope_split_half', 'rms_rope_split_half1', 'rms_rope_split_half1_', 'rms_rope_split_half_', 'w4a8_int8_linear']}
+[32m[INFO][0m Checkpoint files will always be loaded safely.
+[32m[INFO][0m Total VRAM 124544 MB, total RAM 124544 MB
+[32m[INFO][0m pytorch version: 2.14.1+cu130
+[32m[INFO][0m Set vram state to: NORMAL_VRAM
+[32m[INFO][0m Device: cuda:0 NVIDIA GB10 : cudaMallocAsync
+[32m[INFO][0m Using async weight offloading with 2 streams
+[32m[INFO][0m Using pytorch attention
+[32m[INFO][0m aimdo: /project/src/control.c:261:INFO:comfy-aimdo integrated Linux GPU RAM headroom: 7784 MB
+[32m[INFO][0m aimdo: /project/src/control.c:283:INFO:comfy-aimdo inited for GPU: NVIDIA GB10 (VRAM: 124544 MB)
+[32m[INFO][0m DynamicVRAM support detected and enabled
+[32m[INFO][0m Python version: 3.12.13 (main, Jun 11 2026, 04:03:08) [Clang 22.1.3 ]
+[32m[INFO][0m ComfyUI version: 0.46.0
+[32m[INFO][0m comfy-aimdo version: 0.6.0
+[32m[INFO][0m comfy-kitchen version: 0.2.42
+[1m[33m[WARNING][0m ****** User settings have been changed to be stored on the server instead of browser storage. ******
+[1m[33m[WARNING][0m ****** For multi-user setups add the --multi-user CLI argument to enable multiple user profiles. ******
+[32m[INFO][0m comfyui-frontend-package version: 1.59.11
+[32m[INFO][0m comfyui-workflow-templates version: 0.11.114
+[32m[INFO][0m comfyui-embedded-docs version: 0.5.17
+[32m[INFO][0m comfy-aimdo version: 0.6.0
+[32m[INFO][0m comfy-kitchen version: 0.2.42
+[32m[INFO][0m [Prompt Server] web root: /opt/esj/venv-main/lib/python3.12/site-packages/comfyui_frontend_package/static
+[32m[INFO][0m Asset seeder disabled
+[1m[33m[WARNING][0m Traceback (most recent call last):
+  File "/opt/esj/ComfyUI/nodes.py", line 2276, in load_custom_node
+    module_spec.loader.exec_module(module)
+  File "<frozen importlib._bootstrap_external>", line 999, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/opt/esj/ComfyUI/comfy_extras/nodes_glsl.py", line 12, in <module>
+    import comfy_angle
+ModuleNotFoundError: No module named 'comfy_angle'
+
+[1m[33m[WARNING][0m Cannot import /opt/esj/ComfyUI/comfy_extras/nodes_glsl.py module for custom nodes: No module named 'comfy_angle'
+[32m[INFO][0m 
+Import times for custom nodes:
+[32m[INFO][0m    0.0 seconds: /opt/esj/ComfyUI/custom_nodes/websocket_image_save.py
+[32m[INFO][0m    0.0 seconds: /opt/esj/ComfyUI/custom_nodes/comfyui_trajectory
+[32m[INFO][0m    0.0 seconds: /opt/esj/ComfyUI/custom_nodes/comfyui_daps
+[32m[INFO][0m 
+[1m[33m[WARNING][0m WARNING: some comfy_extras/ nodes did not import correctly. This may be because they are missing some dependencies.
+
+[1m[33m[WARNING][0m IMPORT FAILED: nodes_glsl.py
+[1m[33m[WARNING][0m 
+This issue might be caused by new missing dependencies added the last time you updated ComfyUI.
+[1m[33m[WARNING][0m Please do a: pip install -r requirements.txt
+[1m[33m[WARNING][0m 
+[32m[INFO][0m Using RAM pressure cache.
+[32m[INFO][0m ComfyUI is developed by Comfy Org. We also offer commercial products to deploy ComfyUI as scalable cloud endpoints. Visit platform.comfy.org/ascii for more information.
+[32m[INFO][0m Starting server
+
+[32m[INFO][0m To see the GUI go to: http://127.0.0.1:47101
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.02 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.60 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.08 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.31 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.13 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 1.19 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.44 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.22 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.77 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.37 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.30 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.70 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.35 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.49 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.77 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.39 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.38 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.71 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.39 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.30 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.69 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.56 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.39 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.77 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.38 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.28 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.70 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.61 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.42 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.76 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.56 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.43 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.77 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.46 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.63 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.76 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.29 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.29 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.75 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.41 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.41 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.70 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.51 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.24 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.72 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.40 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.49 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.78 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.48 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.40 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.76 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.53 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.40 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.76 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.29 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.51 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.88 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.37 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.39 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.76 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.39 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.12 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.35 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.76 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.59 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.45 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.08 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.76 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.28 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.29 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.70 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.44 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.28 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.76 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.52 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.32 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.71 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.28 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.63 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.08 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.76 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.25 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.32 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.73 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.30 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.13 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.33 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.72 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.50 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.32 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.08 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.75 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.33 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.34 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.77 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m [32mPrompt executed in 0.00 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_base_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 1.49 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLClipModel prepared for dynamic VRAM loading. 1560MB Staged. 0 patches attached. Force pre-loaded 180 weights: 400 KB.
+[32m[INFO][0m [32mPrompt executed in 0.09 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m model weight dtype torch.float16, manual cast: None
+[32m[INFO][0m model_type EPS
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/checkpoints/sd_xl_refiner_1.0.safetensors']
+[32m[INFO][0m CLIP/text encoder model load device: cuda:0, offload device: cpu, current: cpu, dtype: torch.float16
+[32m[INFO][0m Requested to load SDXLRefinerClipModel
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 1.31 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model SDXLRefinerClipModel prepared for dynamic VRAM loading. 1324MB Staged. 0 patches attached. Force pre-loaded 130 weights: 325 KB.
+[32m[INFO][0m [32mPrompt executed in 0.07 seconds[0m
+[32m[INFO][0m got prompt
+[32m[INFO][0m Model storage policy: fast_disk=True paths=['/models/vae/sdxl_vae.safetensors']
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m Using pytorch attention in VAE
+[32m[INFO][0m VAE load device: cuda:0, offload device: cpu, dtype: torch.bfloat16
+[32m[INFO][0m Requested to load AutoencoderKL
+[32m[INFO][0m 0 models unloaded.
+[32m[INFO][0m Model AutoencoderKL prepared for dynamic VRAM loading. 159MB Staged. 0 patches attached. Force pre-loaded 112 weights: 182 KB.
+[32m[INFO][0m [32mPrompt executed in 0.75 seconds[0m

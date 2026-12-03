@@ -1,0 +1,19 @@
+{
+ "cmd": [
+  "/opt/esj/venv-main/bin/python",
+  "/opt/esj/ComfyUI/main.py",
+  "--listen",
+  "127.0.0.1",
+  "--port",
+  "47101",
+  "--output-directory",
+  "/runs/20261201-wpD2-memcap-w5-c12-spark4-01/raw/output_W",
+  "--extra-model-paths-config",
+  "/runs/20261201-wpD2-memcap-w5-c12-spark4-01/extra_model_paths.yaml",
+  "--disable-auto-launch",
+  "--disable-metadata",
+  "--reserve-vram",
+  "109.625"
+ ],
+ "cap_gb": 12.0
+}

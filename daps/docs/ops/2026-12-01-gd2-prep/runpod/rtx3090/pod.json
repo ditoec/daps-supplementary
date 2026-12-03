@@ -1,0 +1,5 @@
+{"provider": "runpod", "pod_id": "s455f14rmcj5n0", "data_center": "EUR-IS-2", "card": "rtx3090",
+ "cloud_type": "SECURE", "hourly_rate_usd": 0.5, "role": "follower",
+ "gpu_name": "NVIDIA GeForce RTX 3090",
+ "gpu_uuid": "GPU-ca346bcc-6a2b-8a41-3d09-a2371abda438",
+ "driver": "595.112.07", "start_utc": "2026-11-30T22:40:50Z"}

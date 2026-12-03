@@ -1,0 +1,1572 @@
+{
+ "run_id": "20261201-wpD2-sim-sv-w5-d-home-01",
+ "policy": "D",
+ "pool": "spark3-6",
+ "link_profile": "home100m40ms",
+ "mix": {
+  "W5": 1
+ },
+ "seed": 11,
+ "evidence_level": "simulator",
+ "requests": [
+  {
+   "id": "j11-00000",
+   "arrival": 114.79621565872019,
+   "complete": 127.76753837872019,
+   "settled": 127.76753837872019,
+   "served": true,
+   "K": 4,
+   "workflow_id": "W5",
+   "latency": 12.971322720000003,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00001",
+   "arrival": 383.9497195798752,
+   "complete": 390.03586501987525,
+   "settled": 390.03586501987525,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.0861454400000525,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00002",
+   "arrival": 945.1535601800497,
+   "complete": 951.2397056200497,
+   "settled": 951.2397056200497,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145439999996,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00003",
+   "arrival": 968.0520801059644,
+   "complete": 974.1382255459644,
+   "settled": 974.1382255459644,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145439999996,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00004",
+   "arrival": 1026.3442670739992,
+   "complete": 1032.4304125139993,
+   "settled": 1032.4304125139993,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00005",
+   "arrival": 2921.774989402361,
+   "complete": 2927.8611348423606,
+   "settled": 2927.8611348423606,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145439999655,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00006",
+   "arrival": 2957.4784195336883,
+   "complete": 2963.564564973688,
+   "settled": 2963.564564973688,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145439999655,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00007",
+   "arrival": 3051.825496506068,
+   "complete": 3057.9116419460674,
+   "settled": 3057.9116419460674,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145439999655,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00008",
+   "arrival": 3197.788871395626,
+   "complete": 3203.8750168356255,
+   "settled": 3203.8750168356255,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145439999655,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00009",
+   "arrival": 3549.6796213954067,
+   "complete": 3555.7657668354063,
+   "settled": 3555.7657668354063,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145439999655,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00010",
+   "arrival": 3722.7093475998886,
+   "complete": 3728.7954930398882,
+   "settled": 3728.7954930398882,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145439999655,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00011",
+   "arrival": 4130.191454673783,
+   "complete": 4136.277600113783,
+   "settled": 4136.277600113783,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00012",
+   "arrival": 4638.301555118509,
+   "complete": 4644.387700558509,
+   "settled": 4644.387700558509,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00013",
+   "arrival": 4703.092901857438,
+   "complete": 4709.179047297438,
+   "settled": 4709.179047297438,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00014",
+   "arrival": 5438.341537827231,
+   "complete": 5444.427683267231,
+   "settled": 5444.427683267231,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00015",
+   "arrival": 6115.937101931478,
+   "complete": 6122.023247371478,
+   "settled": 6122.023247371478,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00016",
+   "arrival": 7479.665816040821,
+   "complete": 7485.751961480821,
+   "settled": 7485.751961480821,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00017",
+   "arrival": 8953.233460183385,
+   "complete": 8959.319605623385,
+   "settled": 8959.319605623385,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00018",
+   "arrival": 9821.885184321995,
+   "complete": 9827.971329761995,
+   "settled": 9827.971329761995,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00019",
+   "arrival": 10490.199500632121,
+   "complete": 10496.285646072121,
+   "settled": 10496.285646072121,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00020",
+   "arrival": 10754.503828900813,
+   "complete": 10760.589974340814,
+   "settled": 10760.589974340814,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00021",
+   "arrival": 11032.289733223166,
+   "complete": 11038.375878663166,
+   "settled": 11038.375878663166,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00022",
+   "arrival": 11353.647796749086,
+   "complete": 11359.733942189087,
+   "settled": 11359.733942189087,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00023",
+   "arrival": 11810.213828724907,
+   "complete": 11816.299974164907,
+   "settled": 11816.299974164907,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00024",
+   "arrival": 12985.892970770703,
+   "complete": 12991.979116210703,
+   "settled": 12991.979116210703,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00025",
+   "arrival": 13415.223070497874,
+   "complete": 13421.309215937874,
+   "settled": 13421.309215937874,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00026",
+   "arrival": 14075.210235397395,
+   "complete": 14081.296380837395,
+   "settled": 14081.296380837395,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00027",
+   "arrival": 16052.616705996461,
+   "complete": 16058.702851436461,
+   "settled": 16058.702851436461,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00028",
+   "arrival": 16071.320848012236,
+   "complete": 16077.406993452236,
+   "settled": 16077.406993452236,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00029",
+   "arrival": 16318.112755826254,
+   "complete": 16324.198901266254,
+   "settled": 16324.198901266254,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00030",
+   "arrival": 16861.74112332778,
+   "complete": 16867.82726876778,
+   "settled": 16867.82726876778,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00031",
+   "arrival": 17026.919785048885,
+   "complete": 17033.005930488885,
+   "settled": 17033.005930488885,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00032",
+   "arrival": 18559.319795366853,
+   "complete": 18565.405940806853,
+   "settled": 18565.405940806853,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00033",
+   "arrival": 18802.64365097378,
+   "complete": 18808.72979641378,
+   "settled": 18808.72979641378,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00034",
+   "arrival": 18980.788661618997,
+   "complete": 18986.874807058997,
+   "settled": 18986.874807058997,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00035",
+   "arrival": 19599.922443709926,
+   "complete": 19606.008589149926,
+   "settled": 19606.008589149926,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00036",
+   "arrival": 19715.453741012287,
+   "complete": 19721.539886452287,
+   "settled": 19721.539886452287,
+   "served": true,
+   "K": 3,
+   "workflow_id": "W5",
+   "latency": 6.086145440000109,
+   "within_bound": false
+  }
+ ],
+ "providers": {
+  "spark3": {
+   "busy_s": 206.80000000000746,
+   "verify_s": 0.0
+  },
+  "spark4": {
+   "busy_s": 3.060999999994351,
+   "verify_s": 0.0
+  },
+  "spark5": {
+   "busy_s": 0.0010000000000047748,
+   "verify_s": 0.0
+  },
+  "spark6": {
+   "busy_s": 0.0,
+   "verify_s": 0.0
+  },
+  "vfy": {
+   "busy_s": 0.0,
+   "verify_s": 0.0
+  }
+ },
+ "subjobs": [
+  {
+   "request": "j11-00000",
+   "id": "s0",
+   "provider": "spark5",
+   "start": 114.79621565872019,
+   "finish": 114.79721565872019,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 114.79721565872019
+  },
+  {
+   "request": "j11-00000",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 114.79621565872019,
+   "finish": 117.80321565872019,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 117.80321565872019
+  },
+  {
+   "request": "j11-00000",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 114.79621565872019,
+   "finish": 117.80371565872018,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 117.80371565872018
+  },
+  {
+   "request": "j11-00000",
+   "id": "s3",
+   "provider": "spark3",
+   "start": 118.1590383787202,
+   "finish": 127.76753837872019,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 127.76753837872019
+  },
+  {
+   "request": "j11-00001",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 383.9497195798752,
+   "finish": 383.95071957987517,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 383.95071957987517
+  },
+  {
+   "request": "j11-00001",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 383.9497195798752,
+   "finish": 383.9512195798752,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 383.9512195798752
+  },
+  {
+   "request": "j11-00001",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 384.6428650198752,
+   "finish": 390.03586501987525,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 390.03586501987525
+  },
+  {
+   "request": "j11-00002",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 945.1535601800497,
+   "finish": 945.1545601800497,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 945.1545601800497
+  },
+  {
+   "request": "j11-00002",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 945.1535601800497,
+   "finish": 945.1550601800496,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 945.1550601800496
+  },
+  {
+   "request": "j11-00002",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 945.8467056200496,
+   "finish": 951.2397056200497,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 951.2397056200497
+  },
+  {
+   "request": "j11-00003",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 968.0520801059644,
+   "finish": 968.0530801059643,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 968.0530801059643
+  },
+  {
+   "request": "j11-00003",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 968.0520801059644,
+   "finish": 968.0535801059643,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 968.0535801059643
+  },
+  {
+   "request": "j11-00003",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 968.7452255459643,
+   "finish": 974.1382255459644,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 974.1382255459644
+  },
+  {
+   "request": "j11-00004",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 1026.3442670739992,
+   "finish": 1026.3452670739991,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 1026.3452670739991
+  },
+  {
+   "request": "j11-00004",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 1026.3442670739992,
+   "finish": 1026.3457670739992,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 1026.3457670739992
+  },
+  {
+   "request": "j11-00004",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 1027.0374125139992,
+   "finish": 1032.4304125139993,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 1032.4304125139993
+  },
+  {
+   "request": "j11-00005",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 2921.774989402361,
+   "finish": 2921.775989402361,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2921.775989402361
+  },
+  {
+   "request": "j11-00005",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 2921.774989402361,
+   "finish": 2921.7764894023608,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2921.7764894023608
+  },
+  {
+   "request": "j11-00005",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 2922.4681348423605,
+   "finish": 2927.8611348423606,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2927.8611348423606
+  },
+  {
+   "request": "j11-00006",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 2957.4784195336883,
+   "finish": 2957.4794195336885,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2957.4794195336885
+  },
+  {
+   "request": "j11-00006",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 2957.4784195336883,
+   "finish": 2957.479919533688,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2957.479919533688
+  },
+  {
+   "request": "j11-00006",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 2958.171564973688,
+   "finish": 2963.564564973688,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2963.564564973688
+  },
+  {
+   "request": "j11-00007",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 3051.825496506068,
+   "finish": 3051.826496506068,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3051.826496506068
+  },
+  {
+   "request": "j11-00007",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 3051.825496506068,
+   "finish": 3051.8269965060676,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3051.8269965060676
+  },
+  {
+   "request": "j11-00007",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 3052.5186419460674,
+   "finish": 3057.9116419460674,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3057.9116419460674
+  },
+  {
+   "request": "j11-00008",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 3197.788871395626,
+   "finish": 3197.789871395626,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3197.789871395626
+  },
+  {
+   "request": "j11-00008",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 3197.788871395626,
+   "finish": 3197.7903713956257,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3197.7903713956257
+  },
+  {
+   "request": "j11-00008",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 3198.4820168356255,
+   "finish": 3203.8750168356255,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3203.8750168356255
+  },
+  {
+   "request": "j11-00009",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 3549.6796213954067,
+   "finish": 3549.680621395407,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3549.680621395407
+  },
+  {
+   "request": "j11-00009",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 3549.6796213954067,
+   "finish": 3549.6811213954065,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3549.6811213954065
+  },
+  {
+   "request": "j11-00009",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 3550.3727668354063,
+   "finish": 3555.7657668354063,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3555.7657668354063
+  },
+  {
+   "request": "j11-00010",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 3722.7093475998886,
+   "finish": 3722.710347599889,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3722.710347599889
+  },
+  {
+   "request": "j11-00010",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 3722.7093475998886,
+   "finish": 3722.7108475998884,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3722.7108475998884
+  },
+  {
+   "request": "j11-00010",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 3723.402493039888,
+   "finish": 3728.7954930398882,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3728.7954930398882
+  },
+  {
+   "request": "j11-00011",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 4130.191454673783,
+   "finish": 4130.192454673783,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4130.192454673783
+  },
+  {
+   "request": "j11-00011",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 4130.191454673783,
+   "finish": 4130.192954673783,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4130.192954673783
+  },
+  {
+   "request": "j11-00011",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 4130.884600113783,
+   "finish": 4136.277600113783,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4136.277600113783
+  },
+  {
+   "request": "j11-00012",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 4638.301555118509,
+   "finish": 4638.302555118509,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4638.302555118509
+  },
+  {
+   "request": "j11-00012",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 4638.301555118509,
+   "finish": 4638.303055118509,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4638.303055118509
+  },
+  {
+   "request": "j11-00012",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 4638.994700558509,
+   "finish": 4644.387700558509,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4644.387700558509
+  },
+  {
+   "request": "j11-00013",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 4703.092901857438,
+   "finish": 4703.093901857438,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4703.093901857438
+  },
+  {
+   "request": "j11-00013",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 4703.092901857438,
+   "finish": 4703.094401857438,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4703.094401857438
+  },
+  {
+   "request": "j11-00013",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 4703.786047297438,
+   "finish": 4709.179047297438,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4709.179047297438
+  },
+  {
+   "request": "j11-00014",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 5438.341537827231,
+   "finish": 5438.342537827231,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 5438.342537827231
+  },
+  {
+   "request": "j11-00014",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 5438.341537827231,
+   "finish": 5438.3430378272315,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 5438.3430378272315
+  },
+  {
+   "request": "j11-00014",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 5439.034683267231,
+   "finish": 5444.427683267231,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 5444.427683267231
+  },
+  {
+   "request": "j11-00015",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 6115.937101931478,
+   "finish": 6115.938101931478,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 6115.938101931478
+  },
+  {
+   "request": "j11-00015",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 6115.937101931478,
+   "finish": 6115.938601931478,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 6115.938601931478
+  },
+  {
+   "request": "j11-00015",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 6116.630247371478,
+   "finish": 6122.023247371478,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 6122.023247371478
+  },
+  {
+   "request": "j11-00016",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 7479.665816040821,
+   "finish": 7479.666816040821,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 7479.666816040821
+  },
+  {
+   "request": "j11-00016",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 7479.665816040821,
+   "finish": 7479.667316040821,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 7479.667316040821
+  },
+  {
+   "request": "j11-00016",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 7480.358961480821,
+   "finish": 7485.751961480821,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 7485.751961480821
+  },
+  {
+   "request": "j11-00017",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 8953.233460183385,
+   "finish": 8953.234460183385,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 8953.234460183385
+  },
+  {
+   "request": "j11-00017",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 8953.233460183385,
+   "finish": 8953.234960183385,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 8953.234960183385
+  },
+  {
+   "request": "j11-00017",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 8953.926605623385,
+   "finish": 8959.319605623385,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 8959.319605623385
+  },
+  {
+   "request": "j11-00018",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 9821.885184321995,
+   "finish": 9821.886184321995,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 9821.886184321995
+  },
+  {
+   "request": "j11-00018",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 9821.885184321995,
+   "finish": 9821.886684321995,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 9821.886684321995
+  },
+  {
+   "request": "j11-00018",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 9822.578329761995,
+   "finish": 9827.971329761995,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 9827.971329761995
+  },
+  {
+   "request": "j11-00019",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 10490.199500632121,
+   "finish": 10490.200500632121,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10490.200500632121
+  },
+  {
+   "request": "j11-00019",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 10490.199500632121,
+   "finish": 10490.201000632122,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10490.201000632122
+  },
+  {
+   "request": "j11-00019",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 10490.892646072121,
+   "finish": 10496.285646072121,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10496.285646072121
+  },
+  {
+   "request": "j11-00020",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 10754.503828900813,
+   "finish": 10754.504828900814,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10754.504828900814
+  },
+  {
+   "request": "j11-00020",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 10754.503828900813,
+   "finish": 10754.505328900814,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10754.505328900814
+  },
+  {
+   "request": "j11-00020",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 10755.196974340814,
+   "finish": 10760.589974340814,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10760.589974340814
+  },
+  {
+   "request": "j11-00021",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 11032.289733223166,
+   "finish": 11032.290733223166,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11032.290733223166
+  },
+  {
+   "request": "j11-00021",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 11032.289733223166,
+   "finish": 11032.291233223166,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11032.291233223166
+  },
+  {
+   "request": "j11-00021",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 11032.982878663166,
+   "finish": 11038.375878663166,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11038.375878663166
+  },
+  {
+   "request": "j11-00022",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 11353.647796749086,
+   "finish": 11353.648796749087,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11353.648796749087
+  },
+  {
+   "request": "j11-00022",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 11353.647796749086,
+   "finish": 11353.649296749087,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11353.649296749087
+  },
+  {
+   "request": "j11-00022",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 11354.340942189086,
+   "finish": 11359.733942189087,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11359.733942189087
+  },
+  {
+   "request": "j11-00023",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 11810.213828724907,
+   "finish": 11810.214828724907,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11810.214828724907
+  },
+  {
+   "request": "j11-00023",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 11810.213828724907,
+   "finish": 11810.215328724908,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11810.215328724908
+  },
+  {
+   "request": "j11-00023",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 11810.906974164907,
+   "finish": 11816.299974164907,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11816.299974164907
+  },
+  {
+   "request": "j11-00024",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 12985.892970770703,
+   "finish": 12985.893970770703,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 12985.893970770703
+  },
+  {
+   "request": "j11-00024",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 12985.892970770703,
+   "finish": 12985.894470770703,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 12985.894470770703
+  },
+  {
+   "request": "j11-00024",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 12986.586116210703,
+   "finish": 12991.979116210703,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 12991.979116210703
+  },
+  {
+   "request": "j11-00025",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 13415.223070497874,
+   "finish": 13415.224070497874,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 13415.224070497874
+  },
+  {
+   "request": "j11-00025",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 13415.223070497874,
+   "finish": 13415.224570497874,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 13415.224570497874
+  },
+  {
+   "request": "j11-00025",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 13415.916215937874,
+   "finish": 13421.309215937874,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 13421.309215937874
+  },
+  {
+   "request": "j11-00026",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 14075.210235397395,
+   "finish": 14075.211235397395,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 14075.211235397395
+  },
+  {
+   "request": "j11-00026",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 14075.210235397395,
+   "finish": 14075.211735397395,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 14075.211735397395
+  },
+  {
+   "request": "j11-00026",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 14075.903380837395,
+   "finish": 14081.296380837395,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 14081.296380837395
+  },
+  {
+   "request": "j11-00027",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 16052.616705996461,
+   "finish": 16052.617705996461,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16052.617705996461
+  },
+  {
+   "request": "j11-00027",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 16052.616705996461,
+   "finish": 16052.618205996461,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16052.618205996461
+  },
+  {
+   "request": "j11-00027",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 16053.309851436461,
+   "finish": 16058.702851436461,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16058.702851436461
+  },
+  {
+   "request": "j11-00028",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 16071.320848012236,
+   "finish": 16071.321848012236,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16071.321848012236
+  },
+  {
+   "request": "j11-00028",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 16071.320848012236,
+   "finish": 16071.322348012236,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16071.322348012236
+  },
+  {
+   "request": "j11-00028",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 16072.013993452236,
+   "finish": 16077.406993452236,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16077.406993452236
+  },
+  {
+   "request": "j11-00029",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 16318.112755826254,
+   "finish": 16318.113755826254,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16318.113755826254
+  },
+  {
+   "request": "j11-00029",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 16318.112755826254,
+   "finish": 16318.114255826255,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16318.114255826255
+  },
+  {
+   "request": "j11-00029",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 16318.805901266254,
+   "finish": 16324.198901266254,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16324.198901266254
+  },
+  {
+   "request": "j11-00030",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 16861.74112332778,
+   "finish": 16861.742123327782,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16861.742123327782
+  },
+  {
+   "request": "j11-00030",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 16861.74112332778,
+   "finish": 16861.74262332778,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16861.74262332778
+  },
+  {
+   "request": "j11-00030",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 16862.43426876778,
+   "finish": 16867.82726876778,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16867.82726876778
+  },
+  {
+   "request": "j11-00031",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 17026.919785048885,
+   "finish": 17026.920785048886,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 17026.920785048886
+  },
+  {
+   "request": "j11-00031",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 17026.919785048885,
+   "finish": 17026.921285048884,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 17026.921285048884
+  },
+  {
+   "request": "j11-00031",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 17027.612930488885,
+   "finish": 17033.005930488885,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 17033.005930488885
+  },
+  {
+   "request": "j11-00032",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 18559.319795366853,
+   "finish": 18559.320795366853,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18559.320795366853
+  },
+  {
+   "request": "j11-00032",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 18559.319795366853,
+   "finish": 18559.32129536685,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18559.32129536685
+  },
+  {
+   "request": "j11-00032",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 18560.012940806853,
+   "finish": 18565.405940806853,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18565.405940806853
+  },
+  {
+   "request": "j11-00033",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 18802.64365097378,
+   "finish": 18802.64465097378,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18802.64465097378
+  },
+  {
+   "request": "j11-00033",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 18802.64365097378,
+   "finish": 18802.645150973778,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18802.645150973778
+  },
+  {
+   "request": "j11-00033",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 18803.33679641378,
+   "finish": 18808.72979641378,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18808.72979641378
+  },
+  {
+   "request": "j11-00034",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 18980.788661618997,
+   "finish": 18980.789661618997,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18980.789661618997
+  },
+  {
+   "request": "j11-00034",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 18980.788661618997,
+   "finish": 18980.790161618996,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18980.790161618996
+  },
+  {
+   "request": "j11-00034",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 18981.481807058997,
+   "finish": 18986.874807058997,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18986.874807058997
+  },
+  {
+   "request": "j11-00035",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 19599.922443709926,
+   "finish": 19599.923443709926,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19599.923443709926
+  },
+  {
+   "request": "j11-00035",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 19599.922443709926,
+   "finish": 19599.923943709924,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19599.923943709924
+  },
+  {
+   "request": "j11-00035",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 19600.615589149926,
+   "finish": 19606.008589149926,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19606.008589149926
+  },
+  {
+   "request": "j11-00036",
+   "id": "s0",
+   "provider": "spark3",
+   "start": 19715.453741012287,
+   "finish": 19715.454741012287,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19715.454741012287
+  },
+  {
+   "request": "j11-00036",
+   "id": "s1",
+   "provider": "spark4",
+   "start": 19715.453741012287,
+   "finish": 19715.455241012285,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19715.455241012285
+  },
+  {
+   "request": "j11-00036",
+   "id": "s2",
+   "provider": "spark3",
+   "start": 19716.146886452287,
+   "finish": 19721.539886452287,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19721.539886452287
+  }
+ ],
+ "loads": 6,
+ "evictions": 1,
+ "bytes": 349445760,
+ "work_lost_s": 0.0,
+ "replacements": 0,
+ "verifications": 0,
+ "unserved": 0,
+ "reclaims": 0
+}

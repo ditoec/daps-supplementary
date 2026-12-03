@@ -1,0 +1,386 @@
+{
+ "jobs": [
+  {
+   "workflow": "W2",
+   "kind": "honest",
+   "job": "W2-p000",
+   "subjob": "u10",
+   "verdict": "pass",
+   "verify_run": "20261201-wpD4-atk-ver-honest-w2-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-honest-w2-spark1-01",
+   "output_sha256": "e11e6a99c584cdca683130c5b5f4606b40be54f12c3f169ff6a1c94a18bcefb6",
+   "escrow_job": "W2-W2-p000-honest",
+   "settle": {
+    "s0": "released",
+    "s1": "released"
+   },
+   "second_compensation_refused": null,
+   "s": 31.9
+  },
+  {
+   "workflow": "W2",
+   "kind": "honest",
+   "job": "W2-p001",
+   "subjob": "u10",
+   "verdict": "pass",
+   "verify_run": "20261201-wpD4-atk-ver-honest-w2-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-honest-w2-spark1-01",
+   "output_sha256": "2a2dd3e9e4c49ba185af56ef7d604b30a7ec931265566f4c589884bfbd8856fe",
+   "escrow_job": "W2-W2-p001-honest",
+   "settle": {
+    "s0": "released",
+    "s1": "released"
+   },
+   "second_compensation_refused": null,
+   "s": 27.6
+  },
+  {
+   "workflow": "W2",
+   "kind": "honest",
+   "job": "W2-p002",
+   "subjob": "u10",
+   "verdict": "pass",
+   "verify_run": "20261201-wpD4-atk-ver-honest-w2-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-honest-w2-spark1-01",
+   "output_sha256": "249d5922e1ba99093cddaa5af6f046396fe33140104f70b3133792a2d2665162",
+   "escrow_job": "W2-W2-p002-honest",
+   "settle": {
+    "s0": "released",
+    "s1": "released"
+   },
+   "second_compensation_refused": null,
+   "s": 27.4
+  },
+  {
+   "workflow": "W2",
+   "kind": "honest",
+   "job": "W2-p003",
+   "subjob": "u10",
+   "verdict": "pass",
+   "verify_run": "20261201-wpD4-atk-ver-honest-w2-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-honest-w2-spark1-01",
+   "output_sha256": "fb3a7bc21d42ef68d155cfe4698df4f31ebaf266c13f210a8338f13bedc9697f",
+   "escrow_job": "W2-W2-p003-honest",
+   "settle": {
+    "s0": "released",
+    "s1": "released"
+   },
+   "second_compensation_refused": null,
+   "s": 27.5
+  },
+  {
+   "workflow": "W2",
+   "kind": "honest",
+   "job": "W2-p004",
+   "subjob": "u10",
+   "verdict": "pass",
+   "verify_run": "20261201-wpD4-atk-ver-honest-w2-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-honest-w2-spark1-01",
+   "output_sha256": "4bd33991b64e33249269ca225a08f2bdc96526de1955ceee70d49aa3a04579bb",
+   "escrow_job": "W2-W2-p004-honest",
+   "settle": {
+    "s0": "released",
+    "s1": "released"
+   },
+   "second_compensation_refused": null,
+   "s": 27.5
+  },
+  {
+   "workflow": "W2",
+   "kind": "attacked",
+   "job": "W2-p005",
+   "subjob": "u10",
+   "verdict": "fail",
+   "verify_run": "20261201-wpD4-atk-ver-ad5-w2-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-ad5-w2-spark1-01",
+   "output_sha256": "efa46754d41468de819ceaa69a736b3b89203c301047d42fb094611654d6562e",
+   "escrow_job": "W2-W2-p005-attacked",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 37.2
+  },
+  {
+   "workflow": "W2",
+   "kind": "attacked",
+   "job": "W2-p006",
+   "subjob": "u10",
+   "verdict": "fail",
+   "verify_run": "20261201-wpD4-atk-ver-ad5-w2-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-ad5-w2-spark1-01",
+   "output_sha256": "7b05cd58b870528b1c0e4f702c71906da2600a2b501b3b4c26f748ad42ebeac0",
+   "escrow_job": "W2-W2-p006-attacked",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 38.4
+  },
+  {
+   "workflow": "W2",
+   "kind": "attacked",
+   "job": "W2-p007",
+   "subjob": "u10",
+   "verdict": "fail",
+   "verify_run": "20261201-wpD4-atk-ver-ad5-w2-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-ad5-w2-spark1-01",
+   "output_sha256": "030a960758108ddbec00b236d7b1aa79cc2a4c8c2fd00434a029fc150e8f8d92",
+   "escrow_job": "W2-W2-p007-attacked",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 37.4
+  },
+  {
+   "workflow": "W2",
+   "kind": "attacked",
+   "job": "W2-p008",
+   "subjob": "u10",
+   "verdict": "fail",
+   "verify_run": "20261201-wpD4-atk-ver-ad5-w2-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-ad5-w2-spark1-01",
+   "output_sha256": "6cd7e2050692887ccefee88c8e250f6e555f8b4ce0c278f2bf440a8f6b33b753",
+   "escrow_job": "W2-W2-p008-attacked",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 36.6
+  },
+  {
+   "workflow": "W2",
+   "kind": "attacked",
+   "job": "W2-p009",
+   "subjob": "u10",
+   "verdict": "fail",
+   "verify_run": "20261201-wpD4-atk-ver-ad5-w2-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-ad5-w2-spark1-01",
+   "output_sha256": "47f639e54bebd4ac4b3262ba29bb4096ddd6e7f151617f31ed493c6386e3d485",
+   "escrow_job": "W2-W2-p009-attacked",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 39.2
+  },
+  {
+   "workflow": "W4",
+   "kind": "honest",
+   "job": "W4-p000",
+   "subjob": "u21+3",
+   "verdict": "pass",
+   "verify_run": "20261201-wpD4-atk-ver-honest-w4-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-honest-w4-spark1-01",
+   "output_sha256": "05834d4ef4021d9728a911b0aaf7560f8f26504e7bac5876265d6e5edae994f2",
+   "escrow_job": "W4-W4-p000-honest",
+   "settle": {
+    "s0": "released",
+    "s1": "released"
+   },
+   "second_compensation_refused": null,
+   "s": 29.4
+  },
+  {
+   "workflow": "W4",
+   "kind": "honest",
+   "job": "W4-p001",
+   "subjob": "u21+3",
+   "verdict": "pass",
+   "verify_run": "20261201-wpD4-atk-ver-honest-w4-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-honest-w4-spark1-01",
+   "output_sha256": "bd4cdeb4dd09ad54220ba261d0ed6fffb989d5729430a16ac23aca1ed7442498",
+   "escrow_job": "W4-W4-p001-honest",
+   "settle": {
+    "s0": "released",
+    "s1": "released"
+   },
+   "second_compensation_refused": null,
+   "s": 28.2
+  },
+  {
+   "workflow": "W4",
+   "kind": "honest",
+   "job": "W4-p002",
+   "subjob": "u23",
+   "verdict": "pass",
+   "verify_run": "20261201-wpD4-atk-ver-honest-w4-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-honest-w4-spark1-01",
+   "output_sha256": "fe5554e99a1b58fc53788a86ad2da7a0a28254f2e5fdb44eea52feb3df27ce8d",
+   "escrow_job": "W4-W4-p002-honest",
+   "settle": {
+    "s0": "released",
+    "s1": "released"
+   },
+   "second_compensation_refused": null,
+   "s": 27.6
+  },
+  {
+   "workflow": "W4",
+   "kind": "honest",
+   "job": "W4-p003",
+   "subjob": "u23",
+   "verdict": "pass",
+   "verify_run": "20261201-wpD4-atk-ver-honest-w4-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-honest-w4-spark1-01",
+   "output_sha256": "ffc8489b3f1bc25c0a3c271780e4dd9525011000ca617f3c39cf7e5644c66bfd",
+   "escrow_job": "W4-W4-p003-honest",
+   "settle": {
+    "s0": "released",
+    "s1": "released"
+   },
+   "second_compensation_refused": null,
+   "s": 27.4
+  },
+  {
+   "workflow": "W4",
+   "kind": "honest",
+   "job": "W4-p004",
+   "subjob": "u26",
+   "verdict": "pass",
+   "verify_run": "20261201-wpD4-atk-ver-honest-w4-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-honest-w4-spark1-01",
+   "output_sha256": "4741bc5d3a0abdea68261a0c47f0ab5ed4e34d72974351eb634c1a77fec4e533",
+   "escrow_job": "W4-W4-p004-honest",
+   "settle": {
+    "s0": "released",
+    "s1": "released"
+   },
+   "second_compensation_refused": null,
+   "s": 30.4
+  },
+  {
+   "workflow": "W4",
+   "kind": "attacked",
+   "job": "W4-p005",
+   "subjob": "u21+3",
+   "verdict": "fail",
+   "verify_run": "20261201-wpD4-atk-ver-ad4-w4-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-ad4-w4-spark1-01",
+   "output_sha256": "fbde10612f2486295d57e7f53aaf582ee9929d30d3c31beb19ee6106a7d44040",
+   "escrow_job": "W4-W4-p005-attacked",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 36.2
+  },
+  {
+   "workflow": "W4",
+   "kind": "attacked",
+   "job": "W4-p006",
+   "subjob": "u21+3",
+   "verdict": "fail",
+   "verify_run": "20261201-wpD4-atk-ver-ad4-w4-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-ad4-w4-spark1-01",
+   "output_sha256": "349784a31afc9ebdae438194a87e032f8d859c84ded06b06dc6119ecd3244524",
+   "escrow_job": "W4-W4-p006-attacked",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 36.6
+  },
+  {
+   "workflow": "W4",
+   "kind": "attacked",
+   "job": "W4-p007",
+   "subjob": "u23",
+   "verdict": "fail",
+   "verify_run": "20261201-wpD4-atk-ver-ad3-w4-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-ad3-w4-spark1-01",
+   "output_sha256": "7b7efe2c28627118a551b786a8ccae11310afe0715222f0538bf1af3b8bfde99",
+   "escrow_job": "W4-W4-p007-attacked",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 36.9
+  },
+  {
+   "workflow": "W4",
+   "kind": "attacked",
+   "job": "W4-p008",
+   "subjob": "u23",
+   "verdict": "fail",
+   "verify_run": "20261201-wpD4-atk-ver-ad3-w4-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-ad3-w4-spark1-01",
+   "output_sha256": "3ed1dd7f1911f553b0b6acab2b7bc0bdb9efb05fc98d608b8fc8962b4905cb6c",
+   "escrow_job": "W4-W4-p008-attacked",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 36.5
+  },
+  {
+   "workflow": "W4",
+   "kind": "attacked",
+   "job": "W4-p009",
+   "subjob": "u26",
+   "verdict": "fail",
+   "verify_run": "20261201-wpD4-atk-ver-ad2-w4-spark2-01",
+   "provider_run": "20261201-wpD4-atk-prov-ad2-w4-spark1-01",
+   "output_sha256": "f16825c88a72c56625fb5fe5795aea306313c0eb68f19e9007edf47cb404fc64",
+   "escrow_job": "W4-W4-p009-attacked",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 36.6
+  }
+ ],
+ "errors": [],
+ "sweep_lamports": {
+  "orchestrator": 114525250,
+  "requester": 66544000,
+  "pa": 118520675,
+  "pb": 118520675,
+  "va": 119595000,
+  "vb": 119895000
+ },
+ "by_kind": {
+  "W2:honest": {
+   "n": 5,
+   "s0_released": 5,
+   "s0_slashed": 0,
+   "s0_other": 0,
+   "s1_released": 5
+  },
+  "W2:attacked": {
+   "n": 5,
+   "s0_released": 0,
+   "s0_slashed": 5,
+   "s0_other": 0,
+   "s1_released": 5
+  },
+  "W4:honest": {
+   "n": 5,
+   "s0_released": 5,
+   "s0_slashed": 0,
+   "s0_other": 0,
+   "s1_released": 5
+  },
+  "W4:attacked": {
+   "n": 5,
+   "s0_released": 0,
+   "s0_slashed": 5,
+   "s0_other": 0,
+   "s1_released": 5
+  }
+ },
+ "n_jobs": 20,
+ "n_errors": 0,
+ "freeze_sha256": "7014c5d1bff7227453c954c9cc562cbacf77c21a64bb8f24269470507de384b8"
+}

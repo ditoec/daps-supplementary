@@ -1,0 +1,42 @@
+2026-11-30T22:01:13Z [rtx4090] start; host c125cc4cd5a6
+2026-11-30T22:01:15Z [rtx4090] code e23bfbceb29f3f920f360230c4bc09a4ca1daf2e
+2026-11-30T22:02:17Z [rtx4090] env ok: 2.14.1+cu130 NVIDIA GeForce RTX 4090
+/gpu_pass.sh: line 108:    80 Killed                  ( sleep $(( ${LIFETIME_MIN:-105} * 60 )); log "LIFETIME reached"; finish "TIMEOUT after ${LIFETIME_MIN:-105} min" )
+2026-11-30T22:40:02Z [rtx4090] start; host c125cc4cd5a6
+2026-11-30T22:40:04Z [rtx4090] code e23bfbceb29f3f920f360230c4bc09a4ca1daf2e
+2026-11-30T22:40:13Z [rtx4090] env ok: 2.14.1+cu130 NVIDIA GeForce RTX 4090
+2026-11-30T22:40:35Z [rtx4090] models in 22s: 11/11 ok
+2026-11-30T22:40:35Z [rtx4090] run 20261130-wpD2-hvwrap-inputs-w2-rtx4090-01
+2026-11-30T22:45:41Z [rtx4090] end 20261130-wpD2-hvwrap-inputs-w2-rtx4090-01 rc=0
+2026-11-30T22:45:43Z [rtx4090] inputs w2 uploaded
+2026-11-30T22:45:43Z [rtx4090] run 20261130-wpD2-hvwrap-inputs-w4-rtx4090-01
+2026-11-30T22:52:00Z [rtx4090] end 20261130-wpD2-hvwrap-inputs-w4-rtx4090-01 rc=0
+2026-11-30T22:52:14Z [rtx4090] inputs w4 uploaded
+2026-11-30T22:52:14Z [rtx4090] run 20261130-wpD2-hvwrap-inputs-w5-rtx4090-01
+2026-11-30T22:54:17Z [rtx4090] end 20261130-wpD2-hvwrap-inputs-w5-rtx4090-01 rc=0
+2026-11-30T22:54:19Z [rtx4090] inputs w5 uploaded
+2026-11-30T22:54:20Z [rtx4090] run 20261130-wpD2-hvwrap-run-w2-rtx4090-01
+2026-11-30T23:00:15Z [rtx4090] end 20261130-wpD2-hvwrap-run-w2-rtx4090-01 rc=0
+2026-11-30T23:00:16Z [rtx4090] run 20261130-wpD2-hvwrap-run-w4-rtx4090-01
+2026-11-30T23:04:35Z [rtx4090] end 20261130-wpD2-hvwrap-run-w4-rtx4090-01 rc=0
+2026-11-30T23:04:36Z [rtx4090] run 20261130-wpD2-hvwrap-run-w5-rtx4090-01
+2026-11-30T23:08:37Z [rtx4090] end 20261130-wpD2-hvwrap-run-w5-rtx4090-01 rc=0
+curl: (56) Recv failure: Connection reset by peer
+2026-11-30T23:09:07Z [rtx4090] reference w2 uploaded
+2026-11-30T23:11:56Z [rtx4090] reference w4 uploaded
+2026-11-30T23:12:09Z [rtx4090] reference w5 uploaded
+2026-11-30T23:12:10Z [rtx4090] run 20261130-wpD2-hvwrap-run-w1-rtx4090-01
+2026-11-30T23:19:34Z [rtx4090] end 20261130-wpD2-hvwrap-run-w1-rtx4090-01 rc=0
+2026-11-30T23:20:26Z [rtx4090] pair w1-spark4-vs-rtx4090 ok
+2026-11-30T23:20:26Z [rtx4090] run 20261130-wpD2-profwrap-w1-rtx4090-01
+2026-11-30T23:22:45Z [rtx4090] end 20261130-wpD2-profwrap-w1-rtx4090-01 rc=0
+2026-11-30T23:22:45Z [rtx4090] run 20261130-wpD2-profwrap-w2-rtx4090-01
+2026-11-30T23:26:55Z [rtx4090] end 20261130-wpD2-profwrap-w2-rtx4090-01 rc=0
+2026-11-30T23:26:55Z [rtx4090] run 20261130-wpD2-profwrap-w3-rtx4090-01
+2026-11-30T23:36:11Z [rtx4090] end 20261130-wpD2-profwrap-w3-rtx4090-01 rc=0
+2026-11-30T23:36:11Z [rtx4090] run 20261130-wpD2-profwrap-w4-rtx4090-01
+2026-11-30T23:45:57Z [rtx4090] end 20261130-wpD2-profwrap-w4-rtx4090-01 rc=0
+2026-11-30T23:45:57Z [rtx4090] run 20261130-wpD2-profwrap-w5-rtx4090-01
+2026-11-30T23:48:24Z [rtx4090] end 20261130-wpD2-profwrap-w5-rtx4090-01 rc=0
+2026-11-30T23:48:24Z [rtx4090] finishing: DONE
+2026-11-30T23:48:25Z [rtx4090] put runs-meta.tar

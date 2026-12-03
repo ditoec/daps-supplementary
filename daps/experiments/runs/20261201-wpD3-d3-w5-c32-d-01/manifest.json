@@ -1,0 +1,77 @@
+{
+ "run_id": "20261201-wpD3-d3-w5-c32-d-01",
+ "wp": "wpD3",
+ "purpose": "testbed cell d3-w5-c32-d: W5, policy D, links home100m40ms, 5 requests (closed loop)",
+ "git_commit": "9868fb162e9c9e0dc9d79974c437c70e7c3bf300",
+ "git_dirty": false,
+ "trajver_version": "0.1.0",
+ "comfyui_commit": "8b25bbc371b73e876996cf14c917d075d78de2ee",
+ "cli_flags": [],
+ "node": {
+  "hostname": "spark4-esj",
+  "os": "Linux-7.0.0-1019-nvidia-aarch64-with-glibc2.39",
+  "cpu_isa": "aarch64",
+  "cpu_model": "aarch64",
+  "python": "3.12.13",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu_name": "NVIDIA GB10",
+  "compute_capability": [
+   12,
+   1
+  ],
+  "gpu_uuid": "cd3626b6-dc9e-2fee-89ab-82ba0ad4bb6e",
+  "driver": "580.178.04"
+ },
+ "start_time": "2026-12-01T10:05:47.401609+00:00",
+ "prompt_set": {
+  "file": "prompts_test.txt",
+  "sha256": "01bfcdb85c8ae32a4f926ab882addd6f502feb5bb2667a0c510e9e6c4915d51a"
+ },
+ "seed": 11,
+ "freeze_sha256": "7014c5d1bff7227453c954c9cc562cbacf77c21a64bb8f24269470507de384b8",
+ "cell": {
+  "name": "d3-w5-c32-d",
+  "workflow": "W5",
+  "policy": "D",
+  "link_profile": "home100m40ms",
+  "mem_cap_gb": 32,
+  "reps": 5
+ },
+ "grid": {
+  "file": "grid_wpD3_c32.json",
+  "sha256": "f6a2b47c18ca91d7a5f2f0b5a5881860e101ab8222641de3625aaefd37635ac0",
+  "shuffle_seed": 20261201
+ },
+ "daps_commit": "9868fb162e9c9e0dc9d79974c437c70e7c3bf300",
+ "trajver_commit": "10a800730714b4ff6c9b6cdf6295ff0801939081",
+ "policy": "D",
+ "policy_params": {},
+ "workflow_id": "W5",
+ "workflow_sha256": "c5eb4749d1f8137947bcd09a08ffb1fffd23af4999fa2c8768b83033ad813bd4",
+ "profiles_sha256": "9d6b9bcf7aafec8f83c5971c10b5c5b03da24933ef5de0b0746acd545f011fc7",
+ "links_sha256": null,
+ "link_profile": {
+  "spark3": "home100m40ms",
+  "spark4": "home100m40ms",
+  "spark5": "home100m40ms",
+  "spark6": "home100m40ms"
+ },
+ "mem_cap_gb": {
+  "spark3": 32.0,
+  "spark4": 32.0,
+  "spark5": 32.0,
+  "spark6": 32.0
+ },
+ "request_trace_sha256": "317430acf205faa7d0092181b76511718318e53f2f15b2c65b86507a6131156f",
+ "arrival_rate": 0.0,
+ "verification_config_sha256": "533e09c7fea2e55329a79f75451028e57da0d1090616c552e5ccc37daa10da39",
+ "checks_freeze_sha256": "7014c5d1bff7227453c954c9cc562cbacf77c21a64bb8f24269470507de384b8",
+ "availability_trace_sha256": null,
+ "reclaim_source": "none",
+ "power_sampling_ms": null,
+ "power_log_sha256": null,
+ "evidence_level": "testbed",
+ "image_digest": "sha256:5a4781c0b6041dedc2ebf42c75c4ce91899b9e3c5aca968ada3a8e28e3814c7f",
+ "end_time": "2026-12-01T10:06:37.053247+00:00"
+}

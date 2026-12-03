@@ -1,0 +1,32 @@
+{
+ "purpose": "wpD3 reclaim block (freeze grids.wpD3_testbed.reclaim): W4, policy D, home100m40ms, worker cap 32 GB (the freeze names no cap or policy for this block; D and the last cap block were chosen), owner reclaim of the provider running the target node, timed at its profiled midpoint; 5 repetitions, test split",
+ "cells": [
+  {
+   "name": "d3-rc-mid-sampler-w4-c32-d",
+   "workflow": "W4",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 32,
+   "reps": 5,
+   "reclaim_point": "mid-sampler"
+  },
+  {
+   "name": "d3-rc-mid-vae-w4-c32-d",
+   "workflow": "W4",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 32,
+   "reps": 5,
+   "reclaim_point": "mid-VAE"
+  },
+  {
+   "name": "d3-rc-mid-upscale-w4-c32-d",
+   "workflow": "W4",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 32,
+   "reps": 5,
+   "reclaim_point": "mid-upscale"
+  }
+ ]
+}

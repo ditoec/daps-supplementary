@@ -1,0 +1,145 @@
+{
+ "purpose": "simulator validation (runbook 6.4), pre-freeze, calibration prompts",
+ "cells": [
+  {
+   "name": "sv-w1-p0-fab",
+   "workflow": "W1",
+   "policy": "P0",
+   "link_profile": "fabric",
+   "reps": 4
+  },
+  {
+   "name": "sv-w2-p0-fab",
+   "workflow": "W2",
+   "policy": "P0",
+   "link_profile": "fabric",
+   "reps": 4
+  },
+  {
+   "name": "sv-w3-p0-fab",
+   "workflow": "W3",
+   "policy": "P0",
+   "link_profile": "fabric",
+   "reps": 4
+  },
+  {
+   "name": "sv-w4-p0-fab",
+   "workflow": "W4",
+   "policy": "P0",
+   "link_profile": "fabric",
+   "reps": 3
+  },
+  {
+   "name": "sv-w5-p0-fab",
+   "workflow": "W5",
+   "policy": "P0",
+   "link_profile": "fabric",
+   "reps": 4
+  },
+  {
+   "name": "sv-w1-p4-home",
+   "workflow": "W1",
+   "policy": "P4",
+   "link_profile": "home100m40ms",
+   "reps": 4
+  },
+  {
+   "name": "sv-w2-p4-home",
+   "workflow": "W2",
+   "policy": "P4",
+   "link_profile": "home100m40ms",
+   "reps": 4
+  },
+  {
+   "name": "sv-w3-p4-home",
+   "workflow": "W3",
+   "policy": "P4",
+   "link_profile": "home100m40ms",
+   "reps": 4
+  },
+  {
+   "name": "sv-w4-p4-home",
+   "workflow": "W4",
+   "policy": "P4",
+   "link_profile": "home100m40ms",
+   "reps": 3
+  },
+  {
+   "name": "sv-w5-p4-home",
+   "workflow": "W5",
+   "policy": "P4",
+   "link_profile": "home100m40ms",
+   "reps": 4
+  },
+  {
+   "name": "sv-w1-d-home",
+   "workflow": "W1",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "reps": 4
+  },
+  {
+   "name": "sv-w2-d-home",
+   "workflow": "W2",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "reps": 4
+  },
+  {
+   "name": "sv-w3-d-home",
+   "workflow": "W3",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "reps": 4
+  },
+  {
+   "name": "sv-w4-d-home",
+   "workflow": "W4",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "reps": 3
+  },
+  {
+   "name": "sv-w5-d-home",
+   "workflow": "W5",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "reps": 4
+  },
+  {
+   "name": "sv-w1-d-fab",
+   "workflow": "W1",
+   "policy": "D",
+   "link_profile": "fabric",
+   "reps": 4
+  },
+  {
+   "name": "sv-w2-d-fab",
+   "workflow": "W2",
+   "policy": "D",
+   "link_profile": "fabric",
+   "reps": 4
+  },
+  {
+   "name": "sv-w3-d-fab",
+   "workflow": "W3",
+   "policy": "D",
+   "link_profile": "fabric",
+   "reps": 4
+  },
+  {
+   "name": "sv-w4-d-fab",
+   "workflow": "W4",
+   "policy": "D",
+   "link_profile": "fabric",
+   "reps": 3
+  },
+  {
+   "name": "sv-w5-d-fab",
+   "workflow": "W5",
+   "policy": "D",
+   "link_profile": "fabric",
+   "reps": 4
+  }
+ ]
+}

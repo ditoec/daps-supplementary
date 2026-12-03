@@ -1,0 +1,47 @@
+{
+ "calibrated_pairs": [
+  [
+   "spark",
+   "spark"
+  ],
+  [
+   "rtx3090",
+   "spark"
+  ],
+  [
+   "rtx4090",
+   "spark"
+  ],
+  [
+   "rtx5090",
+   "spark"
+  ],
+  [
+   "spark",
+   "rtx4090"
+  ],
+  [
+   "rtx3090",
+   "rtx4090"
+  ],
+  [
+   "rtx5090",
+   "rtx4090"
+  ]
+ ],
+ "p": {
+  "sampler": 0.1,
+  "default": 0.1
+ },
+ "k": 3,
+ "c0": 0.0,
+ "T": 30,
+ "rho": 1.0,
+ "v0": 0.0,
+ "settlement_fee": 0.0,
+ "value_of_time": 1.0,
+ "price_per_s": 1.0,
+ "base_bond": 0.0,
+ "replace_delay_s": 0.0,
+ "_note": "from freeze_wpD.json verification; money terms 0 (no dated price for SOL or electricity); the settlement delay is modelled as time (settle_delay_s 1.03 s)"
+}

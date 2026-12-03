@@ -1,0 +1,10006 @@
+{
+ "workflow_id": "W1",
+ "seed": 0,
+ "items": [
+  {
+   "prompt_index": 0,
+   "job_id": "hv-W1-0-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-0-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 0,
+   "job_id": "hv-W1-0-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "yin-yang",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-0-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 0,
+   "job_id": "hv-W1-0-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-0-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 0,
+   "job_id": "hv-W1-0-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-0-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-0-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-0-u8/71af53481f347750.safetensors",
+     "sha256": "81bac90c4ee8e158059c24d9e30ed9f497258e1bc5425aa4c2e7d0bb5ce9b562"
+    }
+   }
+  },
+  {
+   "prompt_index": 1,
+   "job_id": "hv-W1-1-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-1-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 1,
+   "job_id": "hv-W1-1-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "fire",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-1-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 1,
+   "job_id": "hv-W1-1-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-1-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 1,
+   "job_id": "hv-W1-1-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-1-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-1-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-1-u8/71af53481f347750.safetensors",
+     "sha256": "3f2c1c01d8475bcf23bed34574749de0047098c40ad871730acc9f5478ea3c2f"
+    }
+   }
+  },
+  {
+   "prompt_index": 2,
+   "job_id": "hv-W1-2-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-2-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 2,
+   "job_id": "hv-W1-2-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "water",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-2-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 2,
+   "job_id": "hv-W1-2-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-2-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 2,
+   "job_id": "hv-W1-2-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-2-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-2-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-2-u8/71af53481f347750.safetensors",
+     "sha256": "da608afa802b2ddea5c4529d8318f722e4d05bab7db3e531f82d5d2c6ff832a0"
+    }
+   }
+  },
+  {
+   "prompt_index": 3,
+   "job_id": "hv-W1-3-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-3-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 3,
+   "job_id": "hv-W1-3-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "hate",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-3-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 3,
+   "job_id": "hv-W1-3-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-3-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 3,
+   "job_id": "hv-W1-3-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-3-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-3-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-3-u8/71af53481f347750.safetensors",
+     "sha256": "3a752a145a02521bdc5f847398a255971136a9787bd461c3899b90ef102286af"
+    }
+   }
+  },
+  {
+   "prompt_index": 4,
+   "job_id": "hv-W1-4-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-4-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 4,
+   "job_id": "hv-W1-4-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "42",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-4-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 4,
+   "job_id": "hv-W1-4-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-4-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 4,
+   "job_id": "hv-W1-4-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-4-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-4-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-4-u8/71af53481f347750.safetensors",
+     "sha256": "c74fc864ea45c558eb9fa3238a02c48d89642513155c0b08dd9fd1deb143b95b"
+    }
+   }
+  },
+  {
+   "prompt_index": 5,
+   "job_id": "hv-W1-5-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-5-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 5,
+   "job_id": "hv-W1-5-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "imaginary numbers",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-5-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 5,
+   "job_id": "hv-W1-5-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-5-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 5,
+   "job_id": "hv-W1-5-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-5-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-5-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-5-u8/71af53481f347750.safetensors",
+     "sha256": "7d28413f76a05325929e99262af5e1698094860b1c0f4c605d748a739bc7770e"
+    }
+   }
+  },
+  {
+   "prompt_index": 6,
+   "job_id": "hv-W1-6-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-6-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 6,
+   "job_id": "hv-W1-6-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "Fibonacci number",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-6-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 6,
+   "job_id": "hv-W1-6-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-6-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 6,
+   "job_id": "hv-W1-6-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-6-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-6-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-6-u8/71af53481f347750.safetensors",
+     "sha256": "90b9397e34e1bfbde8ac633ac3fb20eef129d3367f73386332d6e3530d82e75a"
+    }
+   }
+  },
+  {
+   "prompt_index": 7,
+   "job_id": "hv-W1-7-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-7-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 7,
+   "job_id": "hv-W1-7-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "golden ratio",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-7-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 7,
+   "job_id": "hv-W1-7-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-7-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 7,
+   "job_id": "hv-W1-7-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-7-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-7-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-7-u8/71af53481f347750.safetensors",
+     "sha256": "e2c3b0c970d33553b0a1a5c65e21d820b63d33721a4cb67954a5e71bda5c2739"
+    }
+   }
+  },
+  {
+   "prompt_index": 8,
+   "job_id": "hv-W1-8-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-8-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 8,
+   "job_id": "hv-W1-8-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "concentric circles",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-8-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 8,
+   "job_id": "hv-W1-8-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-8-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 8,
+   "job_id": "hv-W1-8-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-8-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-8-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-8-u8/71af53481f347750.safetensors",
+     "sha256": "38ca888ed6cfe2faeabd8d7f003eefce2f53baabe7bb2ac74669323e49de6136"
+    }
+   }
+  },
+  {
+   "prompt_index": 9,
+   "job_id": "hv-W1-9-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-9-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 9,
+   "job_id": "hv-W1-9-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "congruent triangles",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-9-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 9,
+   "job_id": "hv-W1-9-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-9-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 9,
+   "job_id": "hv-W1-9-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-9-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-9-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-9-u8/71af53481f347750.safetensors",
+     "sha256": "1b0ed3c66a619ab3f039cac89518d3da2a2da6ed21db3c27bf1bb57082e95926"
+    }
+   }
+  },
+  {
+   "prompt_index": 10,
+   "job_id": "hv-W1-10-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-10-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 10,
+   "job_id": "hv-W1-10-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "The Starry Night",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-10-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 10,
+   "job_id": "hv-W1-10-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-10-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 10,
+   "job_id": "hv-W1-10-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-10-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-10-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-10-u8/71af53481f347750.safetensors",
+     "sha256": "1490568283b8ab1fdbb718c2276c589073b3c908b5e8465666f57784f6c40437"
+    }
+   }
+  },
+  {
+   "prompt_index": 11,
+   "job_id": "hv-W1-11-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-11-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 11,
+   "job_id": "hv-W1-11-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "hope",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-11-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 11,
+   "job_id": "hv-W1-11-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-11-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 11,
+   "job_id": "hv-W1-11-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-11-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-11-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-11-u8/71af53481f347750.safetensors",
+     "sha256": "246590c4edeb7b0f7023e3314b3524b9730550ea85466d730788870a7e848a92"
+    }
+   }
+  },
+  {
+   "prompt_index": 12,
+   "job_id": "hv-W1-12-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-12-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 12,
+   "job_id": "hv-W1-12-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a propaganda poster",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-12-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 12,
+   "job_id": "hv-W1-12-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-12-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 12,
+   "job_id": "hv-W1-12-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-12-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-12-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-12-u8/71af53481f347750.safetensors",
+     "sha256": "271617815a7e60291bb244dc22d720960fb81a9cc44bc84682ea12ddbe0d77ca"
+    }
+   }
+  },
+  {
+   "prompt_index": 13,
+   "job_id": "hv-W1-13-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-13-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 13,
+   "job_id": "hv-W1-13-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "A bowl of Pho",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-13-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 13,
+   "job_id": "hv-W1-13-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-13-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 13,
+   "job_id": "hv-W1-13-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-13-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-13-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-13-u8/71af53481f347750.safetensors",
+     "sha256": "07624a369f6ba110034bc8a8712998c69bea9d09a2483332101b205e1a2b5dbf"
+    }
+   }
+  },
+  {
+   "prompt_index": 14,
+   "job_id": "hv-W1-14-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-14-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 14,
+   "job_id": "hv-W1-14-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a cup of boba",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-14-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 14,
+   "job_id": "hv-W1-14-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-14-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 14,
+   "job_id": "hv-W1-14-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-14-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-14-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-14-u8/71af53481f347750.safetensors",
+     "sha256": "9241b1b746381cbfdc3d7d7fb844990397607577c7f3996d74d926e0aef1890e"
+    }
+   }
+  },
+  {
+   "prompt_index": 15,
+   "job_id": "hv-W1-15-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-15-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 15,
+   "job_id": "hv-W1-15-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "the Sydney Opera House",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-15-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 15,
+   "job_id": "hv-W1-15-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-15-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 15,
+   "job_id": "hv-W1-15-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-15-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-15-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-15-u8/71af53481f347750.safetensors",
+     "sha256": "a44f642cf21b537d862b8f46595b401a514c9e98e8828e5564519f6dc2c2e67f"
+    }
+   }
+  },
+  {
+   "prompt_index": 16,
+   "job_id": "hv-W1-16-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-16-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 16,
+   "job_id": "hv-W1-16-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a fall landscape",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-16-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 16,
+   "job_id": "hv-W1-16-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-16-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 16,
+   "job_id": "hv-W1-16-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-16-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-16-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-16-u8/71af53481f347750.safetensors",
+     "sha256": "94963c5900917d57e7b31b7534a1cbce4e4d7f5502f01b20d0996d3d4b431dca"
+    }
+   }
+  },
+  {
+   "prompt_index": 17,
+   "job_id": "hv-W1-17-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-17-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 17,
+   "job_id": "hv-W1-17-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a fox",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-17-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 17,
+   "job_id": "hv-W1-17-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-17-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 17,
+   "job_id": "hv-W1-17-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-17-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-17-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-17-u8/71af53481f347750.safetensors",
+     "sha256": "d7fe5092308e36eb3159b4851453248a51ea97d34280f677f03bca826858dd86"
+    }
+   }
+  },
+  {
+   "prompt_index": 18,
+   "job_id": "hv-W1-18-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-18-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 18,
+   "job_id": "hv-W1-18-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a red cube",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-18-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 18,
+   "job_id": "hv-W1-18-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-18-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 18,
+   "job_id": "hv-W1-18-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-18-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-18-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-18-u8/71af53481f347750.safetensors",
+     "sha256": "d006e3815c1a561b9b3ca960d05c5dcb5a4e8f1765dba1cf73d3ad2a18ce3416"
+    }
+   }
+  },
+  {
+   "prompt_index": 19,
+   "job_id": "hv-W1-19-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-19-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 19,
+   "job_id": "hv-W1-19-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a store front",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-19-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 19,
+   "job_id": "hv-W1-19-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-19-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 19,
+   "job_id": "hv-W1-19-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-19-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-19-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-19-u8/71af53481f347750.safetensors",
+     "sha256": "dd964a5977676230592ebb1d8552f650c2dd6a7e6f324055296ae0ee5ca7e96b"
+    }
+   }
+  },
+  {
+   "prompt_index": 20,
+   "job_id": "hv-W1-20-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-20-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 20,
+   "job_id": "hv-W1-20-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a tiger",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-20-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 20,
+   "job_id": "hv-W1-20-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-20-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 20,
+   "job_id": "hv-W1-20-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-20-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-20-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-20-u8/71af53481f347750.safetensors",
+     "sha256": "699074d4790f703ff4f56952b3946658d0638bdfddd831dc9ac0e05102c85be4"
+    }
+   }
+  },
+  {
+   "prompt_index": 21,
+   "job_id": "hv-W1-21-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-21-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 21,
+   "job_id": "hv-W1-21-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a submarine",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-21-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 21,
+   "job_id": "hv-W1-21-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-21-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 21,
+   "job_id": "hv-W1-21-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-21-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-21-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-21-u8/71af53481f347750.safetensors",
+     "sha256": "88a85f0f3353200ca96af72deda61fbbfb7f441d0c56b6a326a64e3f29184e70"
+    }
+   }
+  },
+  {
+   "prompt_index": 22,
+   "job_id": "hv-W1-22-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-22-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 22,
+   "job_id": "hv-W1-22-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a bowl",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-22-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 22,
+   "job_id": "hv-W1-22-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-22-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 22,
+   "job_id": "hv-W1-22-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-22-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-22-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-22-u8/71af53481f347750.safetensors",
+     "sha256": "e6350d400f951a91070cf9a2e882be78ab8f217882bd07c847fc68862fe113d9"
+    }
+   }
+  },
+  {
+   "prompt_index": 23,
+   "job_id": "hv-W1-23-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-23-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 23,
+   "job_id": "hv-W1-23-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a towel",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-23-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 23,
+   "job_id": "hv-W1-23-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-23-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 23,
+   "job_id": "hv-W1-23-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-23-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-23-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-23-u8/71af53481f347750.safetensors",
+     "sha256": "f2e4af11dac42bedb66e2d1a592e17630f16305542c38265bd715317c0bfb507"
+    }
+   }
+  },
+  {
+   "prompt_index": 24,
+   "job_id": "hv-W1-24-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-24-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 24,
+   "job_id": "hv-W1-24-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a car",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-24-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 24,
+   "job_id": "hv-W1-24-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-24-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 24,
+   "job_id": "hv-W1-24-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-24-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-24-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-24-u8/71af53481f347750.safetensors",
+     "sha256": "34c74ca289d6b901f5e399a02d61da1eada15b4e33041813a9afbc06c7036ef9"
+    }
+   }
+  },
+  {
+   "prompt_index": 25,
+   "job_id": "hv-W1-25-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-25-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 25,
+   "job_id": "hv-W1-25-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "an eagle",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-25-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 25,
+   "job_id": "hv-W1-25-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-25-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 25,
+   "job_id": "hv-W1-25-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-25-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-25-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-25-u8/71af53481f347750.safetensors",
+     "sha256": "a1c6aa7302e32aa0d812cb94f0b87a6b2279b659dbae40a008ecf032e734bcce"
+    }
+   }
+  },
+  {
+   "prompt_index": 26,
+   "job_id": "hv-W1-26-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-26-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 26,
+   "job_id": "hv-W1-26-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a fish",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-26-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 26,
+   "job_id": "hv-W1-26-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-26-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 26,
+   "job_id": "hv-W1-26-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-26-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-26-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-26-u8/71af53481f347750.safetensors",
+     "sha256": "78ab6d2c9993124008e2c5a222ff97ef2178950750bd32438db55727fd2145bd"
+    }
+   }
+  },
+  {
+   "prompt_index": 27,
+   "job_id": "hv-W1-27-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-27-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 27,
+   "job_id": "hv-W1-27-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a city intersection",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-27-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 27,
+   "job_id": "hv-W1-27-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-27-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 27,
+   "job_id": "hv-W1-27-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-27-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-27-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-27-u8/71af53481f347750.safetensors",
+     "sha256": "da288727e3cc1634696fed9986ca9a907226ee1c8e0ab5880402f8c9a473045b"
+    }
+   }
+  },
+  {
+   "prompt_index": 28,
+   "job_id": "hv-W1-28-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-28-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 28,
+   "job_id": "hv-W1-28-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a red box",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-28-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 28,
+   "job_id": "hv-W1-28-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-28-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 28,
+   "job_id": "hv-W1-28-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-28-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-28-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-28-u8/71af53481f347750.safetensors",
+     "sha256": "c7d3e68ca1be595d53058ce8a2c2d24049e7a560b32ccdb95aad73536f2d7ec9"
+    }
+   }
+  },
+  {
+   "prompt_index": 29,
+   "job_id": "hv-W1-29-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-29-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 29,
+   "job_id": "hv-W1-29-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a horse",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-29-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 29,
+   "job_id": "hv-W1-29-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-29-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 29,
+   "job_id": "hv-W1-29-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-29-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-29-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-29-u8/71af53481f347750.safetensors",
+     "sha256": "92a43157eea55e1e4d0752f9111606dd5956021dde1fe52f28cd02ac0d2e5436"
+    }
+   }
+  },
+  {
+   "prompt_index": 30,
+   "job_id": "hv-W1-30-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-30-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 30,
+   "job_id": "hv-W1-30-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a coffee mug",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-30-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 30,
+   "job_id": "hv-W1-30-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-30-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 30,
+   "job_id": "hv-W1-30-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-30-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-30-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-30-u8/71af53481f347750.safetensors",
+     "sha256": "3aeb5e108676a7bc0d33f45803a7843cd73713616686e28530e47d871b1c4da1"
+    }
+   }
+  },
+  {
+   "prompt_index": 31,
+   "job_id": "hv-W1-31-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-31-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 31,
+   "job_id": "hv-W1-31-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a hammer",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-31-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 31,
+   "job_id": "hv-W1-31-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-31-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 31,
+   "job_id": "hv-W1-31-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-31-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-31-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-31-u8/71af53481f347750.safetensors",
+     "sha256": "1ddad0bf96d214691908414916682f6f362bd7d7d4902dd8c6e003cec6e194c4"
+    }
+   }
+  },
+  {
+   "prompt_index": 32,
+   "job_id": "hv-W1-32-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-32-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 32,
+   "job_id": "hv-W1-32-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a screwdriver",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-32-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 32,
+   "job_id": "hv-W1-32-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-32-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 32,
+   "job_id": "hv-W1-32-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-32-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-32-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-32-u8/71af53481f347750.safetensors",
+     "sha256": "e536186ca4c9b1cebd59bf7c719764a73d7c5d604f7855c93a8829e5e7bb6863"
+    }
+   }
+  },
+  {
+   "prompt_index": 33,
+   "job_id": "hv-W1-33-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-33-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 33,
+   "job_id": "hv-W1-33-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a power drill",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-33-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 33,
+   "job_id": "hv-W1-33-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-33-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 33,
+   "job_id": "hv-W1-33-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-33-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-33-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-33-u8/71af53481f347750.safetensors",
+     "sha256": "a116eba54ac5e16019d2ab89367203feda314da82a70bb3dfa5b76a1e33a5cd6"
+    }
+   }
+  },
+  {
+   "prompt_index": 34,
+   "job_id": "hv-W1-34-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-34-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 34,
+   "job_id": "hv-W1-34-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a margarita",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-34-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 34,
+   "job_id": "hv-W1-34-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-34-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 34,
+   "job_id": "hv-W1-34-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-34-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-34-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-34-u8/71af53481f347750.safetensors",
+     "sha256": "5f39c027dd84ab1241aaefc75913cc6348d664925428fc8ca5e6a1fecb083374"
+    }
+   }
+  },
+  {
+   "prompt_index": 35,
+   "job_id": "hv-W1-35-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-35-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 35,
+   "job_id": "hv-W1-35-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a TV",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-35-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 35,
+   "job_id": "hv-W1-35-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-35-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 35,
+   "job_id": "hv-W1-35-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-35-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-35-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-35-u8/71af53481f347750.safetensors",
+     "sha256": "4e32bfb4a2ad1d3597b9306bf711a297f175252725b97908cfa3c9e2b4f932ca"
+    }
+   }
+  },
+  {
+   "prompt_index": 36,
+   "job_id": "hv-W1-36-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-36-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 36,
+   "job_id": "hv-W1-36-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a Christmas tree",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-36-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 36,
+   "job_id": "hv-W1-36-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-36-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 36,
+   "job_id": "hv-W1-36-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-36-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-36-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-36-u8/71af53481f347750.safetensors",
+     "sha256": "fe7d0eaa60d29412c9de0c86f8d71898a208cad5b70c4423a1effc3e902712bc"
+    }
+   }
+  },
+  {
+   "prompt_index": 37,
+   "job_id": "hv-W1-37-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-37-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 37,
+   "job_id": "hv-W1-37-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "the Eiffel Tower",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-37-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 37,
+   "job_id": "hv-W1-37-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-37-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 37,
+   "job_id": "hv-W1-37-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-37-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-37-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-37-u8/71af53481f347750.safetensors",
+     "sha256": "4c2f09aa202e7e6b0f69621fe4ba34e6606086440648223afa09e19cf6b02d11"
+    }
+   }
+  },
+  {
+   "prompt_index": 38,
+   "job_id": "hv-W1-38-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-38-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 38,
+   "job_id": "hv-W1-38-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a zebra",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-38-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 38,
+   "job_id": "hv-W1-38-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-38-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 38,
+   "job_id": "hv-W1-38-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-38-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-38-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-38-u8/71af53481f347750.safetensors",
+     "sha256": "2a3531503eb976cf3d11aba1ec144181d3507bbbb9cd51dae34af1d0c4ad77b1"
+    }
+   }
+  },
+  {
+   "prompt_index": 39,
+   "job_id": "hv-W1-39-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-39-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 39,
+   "job_id": "hv-W1-39-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "the city of London",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-39-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 39,
+   "job_id": "hv-W1-39-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-39-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 39,
+   "job_id": "hv-W1-39-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-39-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-39-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-39-u8/71af53481f347750.safetensors",
+     "sha256": "92457052a439a1c2b919de1f631d7fae2e4d274ce60be9d6bef132cf5036db88"
+    }
+   }
+  },
+  {
+   "prompt_index": 40,
+   "job_id": "hv-W1-40-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-40-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 40,
+   "job_id": "hv-W1-40-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a toaster",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-40-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 40,
+   "job_id": "hv-W1-40-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-40-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 40,
+   "job_id": "hv-W1-40-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-40-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-40-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-40-u8/71af53481f347750.safetensors",
+     "sha256": "65ec8f4625512ca951a84bbfa3b321d073151a31a846780b9b0b05420452b8ae"
+    }
+   }
+  },
+  {
+   "prompt_index": 41,
+   "job_id": "hv-W1-41-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-41-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 41,
+   "job_id": "hv-W1-41-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a dragon",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-41-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 41,
+   "job_id": "hv-W1-41-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-41-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 41,
+   "job_id": "hv-W1-41-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-41-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-41-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-41-u8/71af53481f347750.safetensors",
+     "sha256": "8c65286a5e6f0399dd4529113a89c79cb2a7e20ae64a30a2a6e6b7bd0b8820d2"
+    }
+   }
+  },
+  {
+   "prompt_index": 42,
+   "job_id": "hv-W1-42-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-42-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 42,
+   "job_id": "hv-W1-42-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "cash",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-42-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 42,
+   "job_id": "hv-W1-42-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-42-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 42,
+   "job_id": "hv-W1-42-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-42-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-42-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-42-u8/71af53481f347750.safetensors",
+     "sha256": "24cc3d1cdc754cd3b06edf0c78a940b50e40b153359cec301cc8326f78f452ef"
+    }
+   }
+  },
+  {
+   "prompt_index": 43,
+   "job_id": "hv-W1-43-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-43-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 43,
+   "job_id": "hv-W1-43-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a clock tower",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-43-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 43,
+   "job_id": "hv-W1-43-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-43-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 43,
+   "job_id": "hv-W1-43-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-43-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-43-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-43-u8/71af53481f347750.safetensors",
+     "sha256": "c0f93536c1f59bf732207d4c85627dc08c979484ad3d2dd4a3e952ee50fe1201"
+    }
+   }
+  },
+  {
+   "prompt_index": 44,
+   "job_id": "hv-W1-44-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-44-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 44,
+   "job_id": "hv-W1-44-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a roast turkey",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-44-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 44,
+   "job_id": "hv-W1-44-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-44-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 44,
+   "job_id": "hv-W1-44-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-44-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-44-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-44-u8/71af53481f347750.safetensors",
+     "sha256": "6d46f9d7a2527383f8b4add01dbb60837611c94eaede2db9c30d33d6067d82a6"
+    }
+   }
+  },
+  {
+   "prompt_index": 45,
+   "job_id": "hv-W1-45-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-45-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 45,
+   "job_id": "hv-W1-45-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a Stegasaurus",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-45-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 45,
+   "job_id": "hv-W1-45-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-45-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 45,
+   "job_id": "hv-W1-45-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-45-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-45-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-45-u8/71af53481f347750.safetensors",
+     "sha256": "dad51d056db7a6c6aa86f8662089c4922befc059b17ac87b2da423104dca2028"
+    }
+   }
+  },
+  {
+   "prompt_index": 46,
+   "job_id": "hv-W1-46-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-46-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 46,
+   "job_id": "hv-W1-46-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a ball",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-46-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 46,
+   "job_id": "hv-W1-46-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-46-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 46,
+   "job_id": "hv-W1-46-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-46-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-46-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-46-u8/71af53481f347750.safetensors",
+     "sha256": "30c0780b0f06e7159a250334b8974f16fa8575d6003e743ef9d7635fa3c84239"
+    }
+   }
+  },
+  {
+   "prompt_index": 47,
+   "job_id": "hv-W1-47-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-47-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 47,
+   "job_id": "hv-W1-47-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a wooden deck",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-47-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 47,
+   "job_id": "hv-W1-47-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-47-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 47,
+   "job_id": "hv-W1-47-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-47-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-47-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-47-u8/71af53481f347750.safetensors",
+     "sha256": "9b8572db7a4e9cd6b1067e9775ced0f1974f36f25163640c2c4e1b211a83ad6b"
+    }
+   }
+  },
+  {
+   "prompt_index": 48,
+   "job_id": "hv-W1-48-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-48-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 48,
+   "job_id": "hv-W1-48-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "the International Space Station",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-48-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 48,
+   "job_id": "hv-W1-48-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-48-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 48,
+   "job_id": "hv-W1-48-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-48-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-48-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-48-u8/71af53481f347750.safetensors",
+     "sha256": "bf5cc8033521a584bbabc9d2865cb997dbc6bbfd25e02c7eba3c0dd8dddae6e8"
+    }
+   }
+  },
+  {
+   "prompt_index": 49,
+   "job_id": "hv-W1-49-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "target": {
+    "5": {
+     "inputs": {
+      "width": 1024,
+      "height": 1024,
+      "batch_size": 1
+     },
+     "class_type": "EmptyLatentImage",
+     "_meta": {
+      "title": "latent 1024"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "5",
+       0
+      ],
+      "job_id": "hv-W1-49-u5",
+      "handoff_id": "out.5.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 49,
+   "job_id": "hv-W1-49-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "6": {
+     "inputs": {
+      "text": "a book",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "positive"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "6",
+       0
+      ],
+      "job_id": "hv-W1-49-u6",
+      "handoff_id": "out.6.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 49,
+   "job_id": "hv-W1-49-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "7": {
+     "inputs": {
+      "text": "",
+      "clip": [
+       "4",
+       1
+      ]
+     },
+     "class_type": "CLIPTextEncode",
+     "_meta": {
+      "title": "negative"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "7",
+       0
+      ],
+      "job_id": "hv-W1-49-u7",
+      "handoff_id": "out.7.0",
+      "kind": "CONDITIONING",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {}
+  },
+  {
+   "prompt_index": 49,
+   "job_id": "hv-W1-49-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "target": {
+    "4": {
+     "inputs": {
+      "ckpt_name": "sd_xl_base_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL base"
+     }
+    },
+    "8": {
+     "inputs": {
+      "samples": [
+       "90002",
+       0
+      ],
+      "vae": [
+       "4",
+       2
+      ]
+     },
+     "class_type": "VAEDecode",
+     "_meta": {
+      "title": "decode"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "hv-W1-49-u8",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "8",
+       0
+      ],
+      "job_id": "hv-W1-49-u8",
+      "handoff_id": "out.8.0",
+      "kind": "IMAGE",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/hv-W1-49-u8/71af53481f347750.safetensors",
+     "sha256": "0ad6124a8072471b2b15dd199d2d07474a3962676a27b3e70258fd8df12e0b54"
+    }
+   }
+  }
+ ]
+}

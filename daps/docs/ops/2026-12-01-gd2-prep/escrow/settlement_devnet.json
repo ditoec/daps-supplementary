@@ -1,0 +1,30 @@
+{
+ "run_ids": [
+  "20261201-wpD1-escrow-devnet-02",
+  "20261201-wpD1-escrow-devnet-03"
+ ],
+ "generated_by": {
+  "script": "daps/analysis/settlement.py",
+  "commit": "109a3cf62f91399db6109011d04bb039252398e6"
+ },
+ "freeze_sha256": null,
+ "evidence_level": "testbed",
+ "rows": [
+  {
+   "path": "release",
+   "cluster": "devnet",
+   "fee_per_subjob": 25000.0,
+   "compute_units": 86836.0,
+   "confirm_latency_s": 1.0325,
+   "n": 90
+  },
+  {
+   "path": "slash+compensate",
+   "cluster": "devnet",
+   "fee_per_subjob": 55000.0,
+   "compute_units": 145279.0,
+   "confirm_latency_s": 1.1025,
+   "n": 10
+  }
+ ]
+}

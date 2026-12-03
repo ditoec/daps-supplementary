@@ -1,0 +1,182 @@
+{
+ "checks": "docs/ops/2026-12-01-wpD5/theory_checks.json",
+ "rows": [
+  {
+   "label": "D1 gain, sub-job s3 (W4/3, sampler) x illustrative-separable",
+   "closed_form": -0.0001044463850000001,
+   "estimate": -9.952421538888889e-05,
+   "ci": [
+    -0.00010768361650600997,
+    -9.13648142717678e-05
+   ],
+   "z": 1.1823726152565868,
+   "inside": true
+  },
+  {
+   "label": "D1 gain, sub-job s3 (W4/3, sampler) x illustrative-weak",
+   "closed_form": -1.6280786666666677e-05,
+   "estimate": -1.659231638888895e-05,
+   "ci": [
+    -2.2478319029416946e-05,
+    -1.0706313748360956e-05
+   ],
+   "z": -0.10373733972720155,
+   "inside": true
+  },
+  {
+   "label": "D1 gain, sub-job s23 (W4/23, exact) x illustrative-separable",
+   "closed_form": 0.0004908419444444444,
+   "estimate": 0.00048675294247222214,
+   "ci": [
+    0.0004800506465781642,
+    0.00049345523836628
+   ],
+   "z": -1.195775894147121,
+   "inside": true
+  },
+  {
+   "label": "D1 gain, sub-job s23 (W4/23, exact) x illustrative-weak",
+   "closed_form": 4.6934166666666574e-05,
+   "estimate": 4.3607090527777783e-05,
+   "ci": [
+    3.690922448478279e-05,
+    5.030495657077278e-05
+   ],
+   "z": -0.9736040091518596,
+   "inside": true
+  },
+  {
+   "label": "D1 gain, sub-job s8 (W4/8, tolerance) x illustrative-separable",
+   "closed_form": -0.00015046700000000005,
+   "estimate": -0.00014872242033333338,
+   "ci": [
+    -0.0001522984888121584,
+    -0.00014514635185450836
+   ],
+   "z": 0.9561830728113347,
+   "inside": true
+  },
+  {
+   "label": "D1 gain, sub-job s8 (W4/8, tolerance) x illustrative-weak",
+   "closed_form": 2.2062222222222103e-06,
+   "estimate": 3.7220045555555844e-06,
+   "ci": [
+    1.99016135458321e-06,
+    5.453847756527958e-06
+   ],
+   "z": 1.7154748026064541,
+   "inside": true
+  },
+  {
+   "label": "D1 gain, sub-job s26 (W4/26, tolerance) x illustrative-separable",
+   "closed_form": 0.0009440440000000001,
+   "estimate": 0.0009438866593333333,
+   "ci": [
+    0.0009405966565593563,
+    0.0009471766621073103
+   ],
+   "z": -0.0937347862154596,
+   "inside": true
+  },
+  {
+   "label": "D1 gain, sub-job s26 (W4/26, tolerance) x illustrative-weak",
+   "closed_form": 0.0006031392222222223,
+   "estimate": 0.0006026934236666668,
+   "ci": [
+    0.0006010777552708138,
+    0.0006043090920625199
+   ],
+   "z": -0.5408072418396712,
+   "inside": true
+  },
+  {
+   "label": "D2 coalition 0 of 2",
+   "closed_form": 0.0007935770000000001,
+   "estimate": 0.0007928324755555559,
+   "ci": [
+    0.0007879540308027705,
+    0.0007977109203083413
+   ],
+   "z": -0.2991256404568976,
+   "inside": true
+  },
+  {
+   "label": "D2 coalition 1 of 3",
+   "closed_form": 0.0012844189444444444,
+   "estimate": 0.0012846070026944446,
+   "ci": [
+    0.0012763357272773757,
+    0.0012928782781115135
+   ],
+   "z": 0.044563160022432824,
+   "inside": true
+  },
+  {
+   "label": "D9 P(complete)",
+   "closed_form": 0.9532375817736034,
+   "estimate": 0.953225,
+   "ci": [
+    0.9522908453964068,
+    0.9541417444862542
+   ],
+   "z": -0.026646807919417242,
+   "inside": true
+  },
+  {
+   "label": "D10 work lost | departure",
+   "closed_form": 43.88813642068635,
+   "estimate": 43.5322619964408,
+   "ci": [
+    43.015165780774765,
+    44.04935821210684
+   ],
+   "z": -1.34890538818362,
+   "inside": true
+  },
+  {
+   "label": "D11 departure cost",
+   "closed_form": 2.0523153904812856,
+   "estimate": 2.036221554883518,
+   "ci": [
+    1.9892333562323843,
+    2.083209753534652
+   ],
+   "z": -0.6713157489995247,
+   "inside": true
+  },
+  {
+   "label": "D9 P(complete), trace replay",
+   "closed_form": 0.9301737697509456,
+   "estimate": 0.929855,
+   "ci": [
+    0.9287274432691748,
+    0.9309660443451697
+   ],
+   "z": -0.5581956683154469,
+   "inside": true
+  },
+  {
+   "label": "D10 work lost, trace replay",
+   "closed_form": 43.80594365557239,
+   "estimate": 43.68659353171222,
+   "ci": [
+    43.2665543656851,
+    44.106632697739336
+   ],
+   "z": -0.5569153109661129,
+   "inside": true
+  }
+ ],
+ "other": [
+  {
+   "result": "D3",
+   "check": "square-root rule vs grid search",
+   "inside": true
+  },
+  {
+   "result": "D4",
+   "check": "fraud at every position",
+   "inside": true
+  }
+ ]
+}

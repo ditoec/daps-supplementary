@@ -1,0 +1,5 @@
+{"provider": "runpod", "pod_id": "vbsi2s4ic8u0qs", "data_center": "EUR-NO-1", "card": "rtx5090",
+ "cloud_type": "SECURE", "hourly_rate_usd": 1.39, "role": "follower",
+ "gpu_name": "NVIDIA GeForce RTX 5090",
+ "gpu_uuid": "GPU-4322755e-2311-17d3-6553-32b387458ea9",
+ "driver": "595.112.07", "start_utc": "2026-12-01T01:16:11Z"}

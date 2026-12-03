@@ -1,0 +1,11 @@
+sd_xl_base_1.0.safetensors 6938078334
+sd_xl_refiner_1.0.safetensors 6075981930
+controlnet-canny-sdxl-1.0.fp16.safetensors 2502139136
+sdxl_vae.safetensors 334641164
+ae.safetensors 335304388
+RealESRGAN_x4plus.pth 67040989
+taesdxl_decoder.pth 4913541
+taesdxl_encoder.pth 4912964
+clip_l.safetensors 246144152
+t5xxl_fp16.safetensors 9787841024
+flux1-schnell.safetensors 23782506688

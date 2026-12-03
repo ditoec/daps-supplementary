@@ -1,0 +1,23 @@
+[
+ "python",
+ "-m",
+ "daps.profile",
+ "--worker",
+ "http://127.0.0.1:47101",
+ "--handoff",
+ "127.0.0.1:47103",
+ "--workflow",
+ "W5",
+ "--device",
+ "spark4",
+ "--cap",
+ "32",
+ "--name",
+ "memcap-w5-c32-spark4",
+ "--cold",
+ "1",
+ "--warm",
+ "2",
+ "--power-ms",
+ "100"
+]

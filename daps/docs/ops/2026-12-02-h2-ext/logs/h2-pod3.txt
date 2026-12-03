@@ -1,0 +1,16 @@
+2026-12-01T18:30:18Z [pod3] profile W5 cap=23.6
+2026-12-01T18:30:19Z [pod3] profile W5 rc=1
+2026-12-01T18:30:19Z [pod3] merge rc=2
+2026-12-01T18:32:55Z [pod3] profile W5 cap=23.5
+2026-12-01T18:33:07Z [pod3] profile W5 rc=1
+2026-12-01T18:33:07Z [pod3] merge rc=2
+2026-12-01T18:36:26Z [pod3] profile W5 cap=23.5
+2026-12-01T18:37:50Z [pod3] profile W5 rc=0
+2026-12-01T18:37:50Z [pod3] merge rc=0
+2026-12-01T18:37:51Z [pod3] put h2/profiles-c23.5-pod3.json
+2026-12-01T18:40:26Z [pod3] serve 20261201-h2ext-serve-c12-pod3-01 cap=12 bind=<private-ip> started (pid 1245)
+2026-12-01T18:41:48Z [pod3] put h2/measure-pod3to4.json
+2026-12-01T18:42:24Z [pod3] put h2/links-pod3.json
+2026-12-01T19:15:20Z [pod3] serve 20261201-h2ext-serve-c16-pod3-01 cap=16 bind=<private-ip> started (pid 1859)
+2026-12-01T19:44:58Z [pod3] serve 20261201-h2ext-serve-c235-pod3-01 cap=23.5 bind=<private-ip> started (pid 2323)
+2026-12-01T19:55:33Z [pod3] put h2/h2-runs-all-pod3.tar (chunked)

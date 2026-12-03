@@ -1,0 +1,19 @@
+[
+ "python",
+ "tools/attack_run.py",
+ "inputs",
+ "--workflow",
+ "W4",
+ "--units",
+ "21+3,23,26",
+ "--limit",
+ "20",
+ "--name",
+ "atk-inputs-w4-spark1",
+ "--device",
+ "spark1",
+ "--worker",
+ "http://127.0.0.1:47101",
+ "--handoff",
+ "127.0.0.1:47103"
+]

@@ -1,0 +1,75 @@
+{
+ "jobs": [
+  {
+   "job": "fraud-00",
+   "kind": "fraud",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 39.1
+  },
+  {
+   "job": "fraud-01",
+   "kind": "fraud",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 41.1
+  },
+  {
+   "job": "fraud-02",
+   "kind": "fraud",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 40.8
+  },
+  {
+   "job": "fraud-03",
+   "kind": "fraud",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 40.0
+  },
+  {
+   "job": "fraud-04",
+   "kind": "fraud",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 41.0
+  },
+  {
+   "job": "fraud-05",
+   "kind": "fraud",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 41.5
+  }
+ ],
+ "errors": [],
+ "sweep_lamports": {
+  "orchestrator": 146833150,
+  "requester": 133959700,
+  "pa": 148660675,
+  "pb": 148660675,
+  "va": 149875000,
+  "vb": 149935000
+ },
+ "n_jobs": 6,
+ "n_errors": 0
+}

@@ -1,0 +1,21 @@
+{
+ "reference": "inputs-spark4",
+ "pairs": {
+  "inputs-spark1": {
+   "VAEDecode": {
+    "n": 200,
+    "equal": 200,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "ImageCompositeMasked": {
+    "n": 400,
+    "equal": 400,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  }
+ }
+}

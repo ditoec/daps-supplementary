@@ -1,0 +1,355 @@
+{
+ "run_id": "20261201-wpD5-sim-mixed32-none-p1-s18-01",
+ "wp": "wpD5",
+ "purpose": "simulator run, policy P1",
+ "git_commit": "f9d99d7f4d50fc0a9a0b3143ce43d676956190f2",
+ "git_dirty": true,
+ "trajver_version": "0.1.0",
+ "comfyui_commit": "unknown",
+ "cli_flags": [],
+ "node": {
+  "hostname": "spark1",
+  "os": "Linux-7.0.0-1019-nvidia-aarch64-with-glibc2.39",
+  "cpu_isa": "aarch64",
+  "cpu_model": "aarch64",
+  "python": "3.12.3",
+  "torch": "2.15.0+cpu",
+  "cuda": null
+ },
+ "start_time": "2026-12-01T07:40:45.727126+00:00",
+ "config": {
+  "schema": "daps.simconfig/v1",
+  "policy": "P1",
+  "pool": "mixed32",
+  "link_profile": "home100m40ms",
+  "providers": [
+   {
+    "id": "p00",
+    "owner": "o00",
+    "device": "rtx3090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p01",
+    "owner": "o01",
+    "device": "rtx4090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p02",
+    "owner": "o02",
+    "device": "rtx5090",
+    "mem_cap_gb": 31,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p03",
+    "owner": "o03",
+    "device": "spark",
+    "mem_cap_gb": 32,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p04",
+    "owner": "o04",
+    "device": "rtx3090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p05",
+    "owner": "o05",
+    "device": "rtx4090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p06",
+    "owner": "o06",
+    "device": "rtx5090",
+    "mem_cap_gb": 31,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p07",
+    "owner": "o07",
+    "device": "spark",
+    "mem_cap_gb": 32,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p08",
+    "owner": "o08",
+    "device": "rtx3090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p09",
+    "owner": "o09",
+    "device": "rtx4090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p10",
+    "owner": "o10",
+    "device": "rtx5090",
+    "mem_cap_gb": 31,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p11",
+    "owner": "o11",
+    "device": "spark",
+    "mem_cap_gb": 32,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p12",
+    "owner": "o12",
+    "device": "rtx3090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p13",
+    "owner": "o13",
+    "device": "rtx4090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p14",
+    "owner": "o14",
+    "device": "rtx5090",
+    "mem_cap_gb": 31,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p15",
+    "owner": "o15",
+    "device": "spark",
+    "mem_cap_gb": 32,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p16",
+    "owner": "o16",
+    "device": "rtx3090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p17",
+    "owner": "o17",
+    "device": "rtx4090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p18",
+    "owner": "o18",
+    "device": "rtx5090",
+    "mem_cap_gb": 31,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p19",
+    "owner": "o19",
+    "device": "spark",
+    "mem_cap_gb": 32,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p20",
+    "owner": "o20",
+    "device": "rtx3090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p21",
+    "owner": "o21",
+    "device": "rtx4090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p22",
+    "owner": "o22",
+    "device": "rtx5090",
+    "mem_cap_gb": 31,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p23",
+    "owner": "o23",
+    "device": "spark",
+    "mem_cap_gb": 32,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p24",
+    "owner": "o24",
+    "device": "rtx3090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p25",
+    "owner": "o25",
+    "device": "rtx4090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p26",
+    "owner": "o26",
+    "device": "rtx5090",
+    "mem_cap_gb": 31,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p27",
+    "owner": "o27",
+    "device": "spark",
+    "mem_cap_gb": 32,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p28",
+    "owner": "o28",
+    "device": "rtx3090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p29",
+    "owner": "o29",
+    "device": "rtx4090",
+    "mem_cap_gb": 23,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p30",
+    "owner": "o30",
+    "device": "rtx5090",
+    "mem_cap_gb": 31,
+    "link": "home100m40ms"
+   },
+   {
+    "id": "p31",
+    "owner": "o31",
+    "device": "spark",
+    "mem_cap_gb": 32,
+    "link": "home100m40ms"
+   }
+  ],
+  "profiles": "../profiles_mixed.json",
+  "links": null,
+  "verification": "../verification_wpD5.json",
+  "mix": {
+   "W1": 1,
+   "W2": 1,
+   "W3": 1,
+   "W4": 1,
+   "W5": 1
+  },
+  "arrival_rate": 0.96,
+  "horizon_s": 3600,
+  "seed": 18,
+  "trace": null,
+  "settle_delay_s": 1.03,
+  "freeze": "../../freeze_wpD.json"
+ },
+ "config_sha256": "56a159361d7e35c3f9cf6abd1720817525277bd9dd83edafd4c73d6feab2f760",
+ "daps_commit": "f9d99d7f4d50fc0a9a0b3143ce43d676956190f2",
+ "trajver_commit": "f9d99d7f4d50fc0a9a0b3143ce43d676956190f2",
+ "policy": "P1",
+ "policy_params": {},
+ "workflow_id": "W1+W2+W3+W4+W5",
+ "workflow_sha256": "f0d382c5631a7c9436506fb87d77853b438da44926f9298c271a753717cb7aae",
+ "profiles_sha256": "167380dac5caa46dd762d9b6ade3fa26db3fa08d49f86795f1edfbe7e8742eac",
+ "links_sha256": null,
+ "link_profile": {
+  "p00": "home100m40ms",
+  "p01": "home100m40ms",
+  "p02": "home100m40ms",
+  "p03": "home100m40ms",
+  "p04": "home100m40ms",
+  "p05": "home100m40ms",
+  "p06": "home100m40ms",
+  "p07": "home100m40ms",
+  "p08": "home100m40ms",
+  "p09": "home100m40ms",
+  "p10": "home100m40ms",
+  "p11": "home100m40ms",
+  "p12": "home100m40ms",
+  "p13": "home100m40ms",
+  "p14": "home100m40ms",
+  "p15": "home100m40ms",
+  "p16": "home100m40ms",
+  "p17": "home100m40ms",
+  "p18": "home100m40ms",
+  "p19": "home100m40ms",
+  "p20": "home100m40ms",
+  "p21": "home100m40ms",
+  "p22": "home100m40ms",
+  "p23": "home100m40ms",
+  "p24": "home100m40ms",
+  "p25": "home100m40ms",
+  "p26": "home100m40ms",
+  "p27": "home100m40ms",
+  "p28": "home100m40ms",
+  "p29": "home100m40ms",
+  "p30": "home100m40ms",
+  "p31": "home100m40ms"
+ },
+ "mem_cap_gb": {
+  "p00": 23,
+  "p01": 23,
+  "p02": 31,
+  "p03": 32,
+  "p04": 23,
+  "p05": 23,
+  "p06": 31,
+  "p07": 32,
+  "p08": 23,
+  "p09": 23,
+  "p10": 31,
+  "p11": 32,
+  "p12": 23,
+  "p13": 23,
+  "p14": 31,
+  "p15": 32,
+  "p16": 23,
+  "p17": 23,
+  "p18": 31,
+  "p19": 32,
+  "p20": 23,
+  "p21": 23,
+  "p22": 31,
+  "p23": 32,
+  "p24": 23,
+  "p25": 23,
+  "p26": 31,
+  "p27": 32,
+  "p28": 23,
+  "p29": 23,
+  "p30": 31,
+  "p31": 32
+ },
+ "request_trace_sha256": "2628f31222e6813888d1ee5c9570662a7fb8ea67c2a6811d09c221a0990a7981",
+ "arrival_rate": 0.96,
+ "verification_config_sha256": "6312dc96d2f56c700fb93b4591efd7ea15549a13585131d71bdda9e54bf0d7af",
+ "checks_freeze_sha256": "7014c5d1bff7227453c954c9cc562cbacf77c21a64bb8f24269470507de384b8",
+ "availability_trace_sha256": null,
+ "reclaim_source": "none",
+ "power_sampling_ms": null,
+ "power_log_sha256": null,
+ "evidence_level": "simulator",
+ "end_time": "2026-12-01T07:40:48.836681+00:00"
+}

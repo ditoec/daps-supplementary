@@ -1,0 +1,42 @@
+order: ['d3-w5-c32-d-res', 'd3-w5-c32-d', 'd3-w5-c32-p0', 'd3-w5-c32-d-ver', 'd3-w5-c32-p4']
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-w5-c32-d-res j11-00000 done 19.724524282384664 4
+d3-w5-c32-d-res j11-00001 done 9.397161595989019 4
+d3-w5-c32-d-res j11-00002 done 9.708475859835744 4
+d3-w5-c32-d-res j11-00003 done 9.604462435934693 4
+d3-w5-c32-d-res j11-00004 done 9.414370618294924 4
+run: /runs/20261201-wpD3-d3-w5-c32-d-res-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-w5-c32-d j11-00000 done 9.40910537308082 4
+d3-w5-c32-d j11-00001 done 9.53097550291568 4
+d3-w5-c32-d j11-00002 done 9.706175589933991 4
+d3-w5-c32-d j11-00003 done 9.65202040085569 4
+d3-w5-c32-d j11-00004 done 9.341007145121694 4
+run: /runs/20261201-wpD3-d3-w5-c32-d-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-w5-c32-p0 j11-00000 done 9.062835093587637 1
+d3-w5-c32-p0 j11-00001 done 6.184641013853252 1
+d3-w5-c32-p0 j11-00002 done 6.285108637064695 1
+d3-w5-c32-p0 j11-00003 done 6.059527655132115 1
+d3-w5-c32-p0 j11-00004 done 6.209694704040885 1
+run: /runs/20261201-wpD3-d3-w5-c32-p0-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-w5-c32-d-ver j11-00000 done 9.325338826980442 4
+d3-w5-c32-d-ver j11-00001 done 9.506949174683541 4
+d3-w5-c32-d-ver j11-00002 done 9.665460067801178 4
+d3-w5-c32-d-ver j11-00003 done 9.706775108817965 4
+d3-w5-c32-d-ver j11-00004 done 9.52462059399113 4
+run: /runs/20261201-wpD3-d3-w5-c32-d-ver-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-w5-c32-p4 j11-00000 done 9.329011344350874 4
+d3-w5-c32-p4 j11-00001 done 9.518864836078137 4
+d3-w5-c32-p4 j11-00002 done 9.522589214146137 4
+d3-w5-c32-p4 j11-00003 done 9.666355839930475 4
+d3-w5-c32-p4 j11-00004 done 9.601957838051021 4
+run: /runs/20261201-wpD3-d3-w5-c32-p4-01
+{"runs": ["20261201-wpD3-d3-w5-c32-d-res-01", "20261201-wpD3-d3-w5-c32-d-01", "20261201-wpD3-d3-w5-c32-p0-01", "20261201-wpD3-d3-w5-c32-d-ver-01", "20261201-wpD3-d3-w5-c32-p4-01"]}

@@ -1,0 +1,138 @@
+{
+ "schema": "daps.profiles/v1",
+ "evidence_level": "testbed",
+ "run_id": "20261130-wpD2-prof-w1-rtx4090-01",
+ "device": "rtx4090",
+ "mem_cap_gb": 23.0,
+ "nodes": {
+  "W1/5": {
+   "rtx4090": {
+    "exec_s": 0.003,
+    "exec_s_iqr": 0.0,
+    "cold_s": 0.022,
+    "cold_s_iqr": 0.041999999999999996,
+    "load_s": 0.019,
+    "energy_j": 15.318507927816826,
+    "energy_j_iqr": 0.026490437978644366,
+    "peak_mem_gb": 0.40625,
+    "out_bytes": 262480,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "5"
+    ],
+    "mem_cap_gb": 23.0,
+    "run_id": "20261130-wpD2-prof-w1-rtx4090-01"
+   }
+  },
+  "W1/6": {
+   "rtx4090": {
+    "exec_s": 0.002,
+    "exec_s_iqr": 0.0,
+    "cold_s": 6.6535,
+    "cold_s_iqr": 1.0394999999999985,
+    "load_s": 6.6515,
+    "energy_j": 15.610664414105464,
+    "energy_j_iqr": 0.08831892565079436,
+    "peak_mem_gb": 2.072265625,
+    "out_bytes": 636304,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "6"
+    ],
+    "mem_cap_gb": 23.0,
+    "run_id": "20261130-wpD2-prof-w1-rtx4090-01"
+   }
+  },
+  "W1/7": {
+   "rtx4090": {
+    "exec_s": 0.002,
+    "exec_s_iqr": 0.00075,
+    "cold_s": 6.5545,
+    "cold_s_iqr": 2.5785,
+    "load_s": 6.5525,
+    "energy_j": 15.58319252360845,
+    "energy_j_iqr": 0.10664094385773204,
+    "peak_mem_gb": 2.087890625,
+    "out_bytes": 636304,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "7"
+    ],
+    "mem_cap_gb": 23.0,
+    "run_id": "20261130-wpD2-prof-w1-rtx4090-01"
+   }
+  },
+  "W1/3": {
+   "rtx4090": {
+    "exec_s": 4.1605,
+    "exec_s_iqr": 0.2082499999999996,
+    "cold_s": 11.693,
+    "cold_s_iqr": 0.8369999999999997,
+    "load_s": 7.5325,
+    "energy_j": 1667.7323312151966,
+    "energy_j_iqr": 202.88842567858296,
+    "peak_mem_gb": 5.775390625,
+    "out_bytes": 262760,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "3"
+    ],
+    "mem_cap_gb": 23.0,
+    "run_id": "20261130-wpD2-prof-w1-rtx4090-01"
+   }
+  },
+  "W1/8": {
+   "rtx4090": {
+    "exec_s": 0.2815,
+    "exec_s_iqr": 0.013749999999999929,
+    "cold_s": 3.4575,
+    "cold_s_iqr": 0.7334999999999989,
+    "load_s": 3.176,
+    "energy_j": 67.7093277216528,
+    "energy_j_iqr": 27.887669817653375,
+    "peak_mem_gb": 6.279296875,
+    "out_bytes": 12583216,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "8"
+    ],
+    "mem_cap_gb": 23.0,
+    "run_id": "20261130-wpD2-prof-w1-rtx4090-01"
+   }
+  },
+  "W1/9": {
+   "rtx4090": {
+    "exec_s": 0.2565,
+    "exec_s_iqr": 0.005500000000000005,
+    "cold_s": 0.2595,
+    "cold_s_iqr": 0.007499999999999951,
+    "load_s": 0.0030000000000000027,
+    "energy_j": 33.191160465477736,
+    "energy_j_iqr": 0.8300742646754955,
+    "peak_mem_gb": 5.66015625,
+    "out_bytes": 12583216,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "9"
+    ],
+    "mem_cap_gb": 23.0,
+    "run_id": "20261130-wpD2-prof-w1-rtx4090-01"
+   }
+  }
+ },
+ "outputs": {
+  "W1/5.0": 262480,
+  "W1/6.0": 636304,
+  "W1/7.0": 636304,
+  "W1/3.0": 262760,
+  "W1/8.0": 12583216,
+  "W1/9.0": 12583216
+ },
+ "models": {}
+}

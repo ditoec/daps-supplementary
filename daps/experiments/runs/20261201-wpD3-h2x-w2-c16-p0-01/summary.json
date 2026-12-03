@@ -1,0 +1,125 @@
+{
+ "run_id": "20261201-wpD3-h2x-w2-c16-p0-01",
+ "policy": "P0",
+ "workflow": "W2",
+ "link_profile": "fabric",
+ "evidence_level": "testbed",
+ "requests": [
+  {
+   "id": "j11-00000",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 15.369657621020451,
+   "K": 1,
+   "est_makespan_s": 12.918405416887254,
+   "assign": {
+    "s0": "pod1"
+   }
+  },
+  {
+   "id": "j11-00001",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 7.659527322044596,
+   "K": 1,
+   "est_makespan_s": 12.918405416887254,
+   "assign": {
+    "s0": "pod1"
+   }
+  },
+  {
+   "id": "j11-00002",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 8.090558923082426,
+   "K": 1,
+   "est_makespan_s": 12.918405416887254,
+   "assign": {
+    "s0": "pod1"
+   }
+  },
+  {
+   "id": "j11-00003",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 7.66606913600117,
+   "K": 1,
+   "est_makespan_s": 12.918405416887254,
+   "assign": {
+    "s0": "pod1"
+   }
+  },
+  {
+   "id": "j11-00004",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 8.122540466953069,
+   "K": 1,
+   "est_makespan_s": 12.918405416887254,
+   "assign": {
+    "s0": "pod1"
+   }
+  },
+  {
+   "id": "j11-00005",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 7.71112306509167,
+   "K": 1,
+   "est_makespan_s": 12.918405416887254,
+   "assign": {
+    "s0": "pod1"
+   }
+  },
+  {
+   "id": "j11-00006",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 8.139996366808191,
+   "K": 1,
+   "est_makespan_s": 12.918405416887254,
+   "assign": {
+    "s0": "pod1"
+   }
+  },
+  {
+   "id": "j11-00007",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 7.704116163076833,
+   "K": 1,
+   "est_makespan_s": 12.918405416887254,
+   "assign": {
+    "s0": "pod1"
+   }
+  },
+  {
+   "id": "j11-00008",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 8.139149230904877,
+   "K": 1,
+   "est_makespan_s": 12.918405416887254,
+   "assign": {
+    "s0": "pod1"
+   }
+  },
+  {
+   "id": "j11-00009",
+   "workflow": "W2",
+   "status": "done",
+   "latency": 7.743521380936727,
+   "K": 1,
+   "est_makespan_s": 12.918405416887254,
+   "assign": {
+    "s0": "pod1"
+   }
+  }
+ ],
+ "n": 10,
+ "n_done": 10,
+ "latency_median_s": 7.917040152009577,
+ "closed_loop": true,
+ "reclaim_point": null,
+ "mem_cap_gb": 16.0
+}

@@ -1,0 +1,3 @@
+{"calibrated_pairs": [["spark", "spark"]], "p": 0.0, "k": 3, "c0": 0.0, "T": 30, "rho": 1.0, "v0": 0.0,
+ "settlement_fee": 0.0, "value_of_time": 1.0, "price_per_s": 1.0, "base_bond": 0.0, "replace_delay_s": 0.0,
+ "note": "pre-freeze simulator validation only (runbook 6.4): no sampling (p = 0), no settlement delay; a verifier-only provider makes plans feasible"}

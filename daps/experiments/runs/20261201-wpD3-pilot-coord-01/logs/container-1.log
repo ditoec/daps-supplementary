@@ -1,0 +1,41 @@
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+pilot-w2-c12-p0 j11-00000 done 34.307924828026444 1
+pilot-w2-c12-p0 j11-00001 done 24.803890402894467 1
+pilot-w2-c12-p0 j11-00002 done 24.948602446820587 1
+pilot-w2-c12-p0 j11-00003 done 25.153397472109646 1
+pilot-w2-c12-p0 j11-00004 done 24.98026080802083 1
+run: /runs/20261201-wpD3-pilot-w2-c12-p0-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+pilot-w2-c12-p4 j11-00000 done 27.682933581992984 5
+pilot-w2-c12-p4 j11-00001 done 25.462405954953283 5
+pilot-w2-c12-p4 j11-00002 done 25.295663197990507 5
+pilot-w2-c12-p4 j11-00003 done 25.355158356018364 5
+pilot-w2-c12-p4 j11-00004 done 25.49627436324954 5
+run: /runs/20261201-wpD3-pilot-w2-c12-p4-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+pilot-w2-c12-d j11-00000 done 29.53105142014101 6
+pilot-w2-c12-d j11-00001 done 23.783523966558278 6
+pilot-w2-c12-d j11-00002 done 23.74533324688673 6
+pilot-w2-c12-d j11-00003 done 23.73205719422549 6
+pilot-w2-c12-d j11-00004 done 23.758266772609204 6
+run: /runs/20261201-wpD3-pilot-w2-c12-d-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+pilot-w2-c12-d-res j11-00000 done 26.512652778998017 5
+pilot-w2-c12-d-res j11-00001 done 25.313863488845527 5
+pilot-w2-c12-d-res j11-00002 done 25.363471939228475 5
+pilot-w2-c12-d-res j11-00003 done 25.36839345889166 5
+pilot-w2-c12-d-res j11-00004 done 25.517298326827586 5
+run: /runs/20261201-wpD3-pilot-w2-c12-d-res-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+pilot-w2-c12-d-ver j11-00000 done 26.55929606873542 6
+pilot-w2-c12-d-ver j11-00001 done 23.771381725091487 6
+pilot-w2-c12-d-ver j11-00002 done 23.7688496443443 6
+pilot-w2-c12-d-ver j11-00003 done 23.874047407880425 6
+pilot-w2-c12-d-ver j11-00004 done 23.79029756691307 6
+run: /runs/20261201-wpD3-pilot-w2-c12-d-ver-01
+{"runs": ["20261201-wpD3-pilot-w2-c12-p0-01", "20261201-wpD3-pilot-w2-c12-p4-01", "20261201-wpD3-pilot-w2-c12-d-01", "20261201-wpD3-pilot-w2-c12-d-res-01", "20261201-wpD3-pilot-w2-c12-d-ver-01"]}

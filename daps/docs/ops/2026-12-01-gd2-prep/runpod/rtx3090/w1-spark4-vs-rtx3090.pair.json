@@ -1,0 +1,87 @@
+{
+ "a": "20261130-wpD2-hv-w1-spark4-01",
+ "b": "20261130-wpD2-hv-w1-rtx3090-01",
+ "rows": [
+  {
+   "node_type": "CLIPTextEncode",
+   "device_a": "spark4",
+   "device_b": "rtx3090",
+   "n": 100,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs": {
+    "min": 0.001220703125,
+    "median": 0.001220703125,
+    "max": 0.001220703125,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 1.0487100437756625e-06,
+    "median": 1.0628851510260194e-06,
+    "max": 1.8812681913848649e-06,
+    "n_inf": 0
+   },
+   "psnr": null,
+   "ssim": null,
+   "cosine": {
+    "min": 0.9999999999982645,
+    "median": 0.9999999999996928,
+    "max": 0.9999999999997111,
+    "n_inf": 0
+   }
+  },
+  {
+   "node_type": "EmptyLatentImage",
+   "device_a": "spark4",
+   "device_b": "rtx3090",
+   "n": 50,
+   "bitwise_equal_fraction": 1.0,
+   "max_abs": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "psnr": null,
+   "ssim": null,
+   "cosine": null
+  },
+  {
+   "node_type": "VAEDecode",
+   "device_a": "spark4",
+   "device_b": "rtx3090",
+   "n": 50,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs": {
+    "min": 0.009765625,
+    "median": 0.09228515625,
+    "max": 0.22412109375,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 0.0008302686918824013,
+    "median": 0.003079001313700533,
+    "max": 0.006928029775476248,
+    "n_inf": 0
+   },
+   "psnr": {
+    "min": 48.033574414685575,
+    "median": 55.12464816823552,
+    "max": 65.10528849228588,
+    "n_inf": 0
+   },
+   "ssim": {
+    "min": 0.9987426873313037,
+    "median": 0.9994598759654791,
+    "max": 0.9999732224070845,
+    "n_inf": 0
+   },
+   "cosine": null
+  }
+ ]
+}

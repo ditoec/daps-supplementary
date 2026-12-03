@@ -1,0 +1,62 @@
+{
+ "schema": "daps.simconfig/v1",
+ "policy": "D",
+ "pool": "e5-sparks12-rtx3",
+ "link_profile": "fabric",
+ "providers": [
+  {
+   "id": "spark1",
+   "owner": "o1",
+   "device": "spark",
+   "mem_cap_gb": 24.0,
+   "link": null
+  },
+  {
+   "id": "spark2",
+   "owner": "o2",
+   "device": "spark",
+   "mem_cap_gb": 24.0,
+   "link": null
+  },
+  {
+   "id": "rtx4090",
+   "owner": "r1",
+   "device": "rtx4090",
+   "mem_cap_gb": 23,
+   "link": null
+  },
+  {
+   "id": "rtx3090",
+   "owner": "r2",
+   "device": "rtx3090",
+   "mem_cap_gb": 23,
+   "link": null
+  },
+  {
+   "id": "rtx5090",
+   "owner": "r3",
+   "device": "rtx5090",
+   "mem_cap_gb": 31,
+   "link": null
+  },
+  {
+   "id": "vfy",
+   "owner": "ov",
+   "device": "spark",
+   "mem_cap_gb": 24,
+   "link": null,
+   "can_provide": false
+  }
+ ],
+ "profiles": "../../../../../experiments/configs/wpD5/profiles_mixed.json",
+ "links": "../links_e5.json",
+ "verification": "../../../../../experiments/configs/wpD5/verification_wpD5.json",
+ "mix": {
+  "W2": 1
+ },
+ "arrival_rate": 0.002,
+ "horizon_s": 20000,
+ "seed": 11,
+ "trace": null,
+ "settle_delay_s": 0.0
+}

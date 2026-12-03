@@ -1,0 +1,80 @@
+order: ['e5-w5-p0', 'e5-w2-dver', 'e5-w2-p0', 'e5-w5-d', 'e5-w5-dver', 'e5-w2-d']
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+e5-w5-p0 j11-00000 done 11.994310982059687 1
+e5-w5-p0 j11-00001 done 6.371298463083804 1
+e5-w5-p0 j11-00002 done 2.3994537256658077 1
+e5-w5-p0 j11-00003 done 3.342490268871188 1
+e5-w5-p0 j11-00004 done 3.087558478116989 1
+e5-w5-p0 j11-00005 done 3.5273754820227623 1
+e5-w5-p0 j11-00006 done 3.427808679174632 1
+e5-w5-p0 j11-00007 done 3.172363370191306 1
+e5-w5-p0 j11-00008 done 2.664121047127992 1
+e5-w5-p0 j11-00009 done 3.320099003612995 1
+run: /runs/20261201-wpD3-e5-w5-p0-02
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+e5-w2-dver j11-00000 done 33.08958861231804 7
+e5-w2-dver j11-00001 done 27.512497812043875 7
+e5-w2-dver j11-00002 done 27.05559998890385 7
+e5-w2-dver j11-00003 done 26.810023648198694 7
+e5-w2-dver j11-00004 done 24.878176509868354 7
+e5-w2-dver j11-00005 done 27.26894264528528 7
+e5-w2-dver j11-00006 done 27.228180591017008 7
+e5-w2-dver j11-00007 done 27.609494116157293 7
+e5-w2-dver j11-00008 done 27.15517719183117 7
+e5-w2-dver j11-00009 done 26.062234048731625 7
+run: /runs/20261201-wpD3-e5-w2-dver-02
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+e5-w2-p0 j11-00000 done 12.255418689921498 1
+e5-w2-p0 j11-00001 done 7.039110093843192 1
+e5-w2-p0 j11-00002 done 7.0125955287367105 1
+e5-w2-p0 j11-00003 done 6.941336114890873 1
+e5-w2-p0 j11-00004 done 7.103543261997402 1
+e5-w2-p0 j11-00005 done 6.764931862708181 1
+e5-w2-p0 j11-00006 done 7.100603448227048 1
+e5-w2-p0 j11-00007 done 7.031098640989512 1
+e5-w2-p0 j11-00008 done 7.626943496055901 1
+e5-w2-p0 j11-00009 done 6.3720504231750965 1
+run: /runs/20261201-wpD3-e5-w2-p0-02
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+e5-w5-d j11-00000 done 15.415125429164618 4
+e5-w5-d j11-00001 done 15.857430426869541 4
+e5-w5-d j11-00002 done 15.966977890115231 4
+e5-w5-d j11-00003 done 15.806146168150008 4
+e5-w5-d j11-00004 done 15.98868687171489 4
+e5-w5-d j11-00005 done 16.539102629292756 4
+e5-w5-d j11-00006 done 16.006454693619162 4
+e5-w5-d j11-00007 done 16.59608282102272 4
+e5-w5-d j11-00008 done 16.669031807687134 4
+e5-w5-d j11-00009 done 17.379797790199518 4
+run: /runs/20261201-wpD3-e5-w5-d-02
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+e5-w5-dver j11-00000 done 17.19275363208726 4
+e5-w5-dver j11-00001 done 16.55502198310569 4
+e5-w5-dver j11-00002 done 17.0192203479819 4
+e5-w5-dver j11-00003 done 15.898687333799899 4
+e5-w5-dver j11-00004 done 16.500804745126516 4
+e5-w5-dver j11-00005 done 16.148817060980946 4
+e5-w5-dver j11-00006 done 16.5087759681046 4
+e5-w5-dver j11-00007 done 14.523088014218956 4
+e5-w5-dver j11-00008 done 16.19575836835429 4
+e5-w5-dver j11-00009 done 16.39139555208385 4
+run: /runs/20261201-wpD3-e5-w5-dver-02
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+e5-w2-d j11-00000 done 29.05515713756904 7
+e5-w2-d j11-00001 done 24.42083980003372 7
+e5-w2-d j11-00002 done 23.56638200301677 7
+e5-w2-d j11-00003 done 26.5756939467974 7
+e5-w2-d j11-00004 done 27.102417373098433 7
+e5-w2-d j11-00005 done 26.28021566895768 7
+e5-w2-d j11-00006 done 33.1041276040487 7
+e5-w2-d j11-00007 done 27.036261430941522 7
+e5-w2-d j11-00008 done 28.375729978084564 7
+e5-w2-d j11-00009 done 24.51876859506592 7
+run: /runs/20261201-wpD3-e5-w2-d-02
+{"runs": ["20261201-wpD3-e5-w5-p0-02", "20261201-wpD3-e5-w2-dver-02", "20261201-wpD3-e5-w2-p0-02", "20261201-wpD3-e5-w5-d-02", "20261201-wpD3-e5-w5-dver-02", "20261201-wpD3-e5-w2-d-02"]}

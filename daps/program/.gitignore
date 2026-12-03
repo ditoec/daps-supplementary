@@ -1,0 +1,13 @@
+.anchor
+.DS_Store
+target
+**/*.rs.bk
+node_modules
+test-ledger
+.yarn
+.surfpool
+# DAPS fork: every keypair stays local as well
+**/keypair*.json
+*-keypair.json
+*.key
+.env

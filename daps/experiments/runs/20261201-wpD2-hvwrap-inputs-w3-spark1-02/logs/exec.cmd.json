@@ -1,0 +1,20 @@
+[
+ "python",
+ "-m",
+ "daps.hv",
+ "inputs",
+ "--worker",
+ "http://127.0.0.1:47101",
+ "--handoff",
+ "127.0.0.1:47103",
+ "--workflow",
+ "W3",
+ "--prompts",
+ "/opt/esj/code/daps-ws/artifact/experiments/configs/prompts_cal.txt",
+ "--limit",
+ "50",
+ "--name",
+ "hv-inputs-w3-spark1",
+ "--device",
+ "spark1"
+]

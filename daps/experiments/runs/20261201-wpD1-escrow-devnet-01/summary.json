@@ -1,0 +1,46 @@
+{
+ "jobs": [
+  {
+   "job": "honest-00",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 22.7
+  },
+  {
+   "job": "honest-01",
+   "kind": "honest",
+   "status": "done",
+   "K": 2,
+   "s": 22.1
+  },
+  {
+   "job": "sampled-00",
+   "kind": "sampled",
+   "status": "done",
+   "K": 2,
+   "s": 27.6
+  },
+  {
+   "job": "fraud-00",
+   "kind": "fraud",
+   "settle": {
+    "s0": "slashed",
+    "s1": "released"
+   },
+   "second_compensation_refused": true,
+   "s": 38.3
+  }
+ ],
+ "errors": [],
+ "sweep_lamports": {
+  "orchestrator": 119408025,
+  "requester": 109304800,
+  "pa": 118680675,
+  "pb": 118680675,
+  "va": 119955000,
+  "vb": 119985000
+ },
+ "n_jobs": 4,
+ "n_errors": 0
+}

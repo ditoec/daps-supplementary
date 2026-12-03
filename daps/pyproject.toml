@@ -1,0 +1,38 @@
+[project]
+name = "daps"
+version = "0.1.0"
+description = "DAPS: verifiable partitioning and placement of diffusion workflows (supplementary code of the DAPS paper)"
+requires-python = ">=3.11"
+dependencies = [
+    "torch",
+    "numpy",
+    "safetensors>=0.4.2",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "sympy", "scipy"]
+
+# trajver and the ESJ orchestrator are installed editable from the pinned public artifact, not
+# from an index (runbook §2.1, rule 6: trajver at the artifact/ submodule commit):
+#
+#   pip install -e ../artifact/code -e '.[dev]'
+#
+# or `pip install -r requirements-dev.txt`, which does the same.
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["daps*", "comfyui_daps*"]
+
+[tool.setuptools.package-data]
+daps = ["data/*.json", "workflows/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "integration: needs the pinned ComfyUI checkout, a GPU and the SD1.5 checkpoint",
+    "gpu: needs CUDA",
+    "localnet: needs solana-test-validator with the DAPS program fork (daps/program)",
+]

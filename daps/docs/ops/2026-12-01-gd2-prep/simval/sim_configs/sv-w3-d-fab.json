@@ -1,0 +1,55 @@
+{
+ "schema": "daps.simconfig/v1",
+ "policy": "D",
+ "pool": "spark3-6",
+ "link_profile": "fabric",
+ "providers": [
+  {
+   "id": "spark3",
+   "owner": "o3",
+   "device": "spark",
+   "mem_cap_gb": 32,
+   "link": null
+  },
+  {
+   "id": "spark4",
+   "owner": "o4",
+   "device": "spark",
+   "mem_cap_gb": 32,
+   "link": null
+  },
+  {
+   "id": "spark5",
+   "owner": "o5",
+   "device": "spark",
+   "mem_cap_gb": 32,
+   "link": null
+  },
+  {
+   "id": "spark6",
+   "owner": "o6",
+   "device": "spark",
+   "mem_cap_gb": 32,
+   "link": null
+  },
+  {
+   "id": "vfy",
+   "owner": "ov",
+   "device": "spark",
+   "mem_cap_gb": 32,
+   "link": null,
+   "can_provide": false
+  }
+ ],
+ "profiles": "../profiles_spark.json",
+ "links": "../../../../../experiments/configs/links_measured.json",
+ "verification": "../verification_simval.json",
+ "mix": {
+  "W3": 1
+ },
+ "arrival_rate": 0.002,
+ "horizon_s": 20000,
+ "seed": 11,
+ "trace": null,
+ "settle_delay_s": 0.0
+}

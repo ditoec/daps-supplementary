@@ -1,0 +1,2687 @@
+{
+ "run_id": "20261201-wpD3-sim-e5-w2-dver-01",
+ "policy": "D-ver",
+ "pool": "e5-sparks12-rtx3",
+ "link_profile": "fabric",
+ "mix": {
+  "W2": 1
+ },
+ "seed": 11,
+ "evidence_level": "simulator",
+ "requests": [
+  {
+   "id": "j11-00000",
+   "arrival": 114.79621565872019,
+   "complete": 134.98376368266557,
+   "settled": 134.98376368266557,
+   "served": true,
+   "K": 7,
+   "workflow_id": "W2",
+   "latency": 20.187548023945382,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00001",
+   "arrival": 383.9497195798752,
+   "complete": 399.16398772580084,
+   "settled": 399.16398772580084,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 15.214268145925644,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00002",
+   "arrival": 945.1535601800497,
+   "complete": 951.8302933355964,
+   "settled": 951.8302933355964,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155546685,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00003",
+   "arrival": 968.0520801059644,
+   "complete": 974.728813261511,
+   "settled": 974.728813261511,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155546685,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00004",
+   "arrival": 1026.3442670739992,
+   "complete": 1033.0210002295457,
+   "settled": 1033.0210002295457,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155546572,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00005",
+   "arrival": 2921.774989402361,
+   "complete": 2928.4517225579084,
+   "settled": 2928.4517225579084,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155547481,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00006",
+   "arrival": 2957.4784195336883,
+   "complete": 2964.155152689236,
+   "settled": 2964.155152689236,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155547481,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00007",
+   "arrival": 3051.825496506068,
+   "complete": 3058.5022296616153,
+   "settled": 3058.5022296616153,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155547481,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00008",
+   "arrival": 3197.788871395626,
+   "complete": 3204.4656045511733,
+   "settled": 3204.4656045511733,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155547481,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00009",
+   "arrival": 3549.6796213954067,
+   "complete": 3556.356354550954,
+   "settled": 3556.356354550954,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155547481,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00010",
+   "arrival": 3722.7093475998886,
+   "complete": 3729.386080755436,
+   "settled": 3729.386080755436,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155547481,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00011",
+   "arrival": 4130.191454673783,
+   "complete": 4136.86818782933,
+   "settled": 4136.86818782933,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155547481,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00012",
+   "arrival": 4638.301555118509,
+   "complete": 4644.9782882740565,
+   "settled": 4644.9782882740565,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155547481,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00013",
+   "arrival": 4703.092901857438,
+   "complete": 4709.769635012985,
+   "settled": 4709.769635012985,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155547481,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00014",
+   "arrival": 5438.341537827231,
+   "complete": 5445.018270982779,
+   "settled": 5445.018270982779,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155547481,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00015",
+   "arrival": 6115.937101931478,
+   "complete": 6122.613835087025,
+   "settled": 6122.613835087025,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155547481,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00016",
+   "arrival": 7479.665816040821,
+   "complete": 7486.342549196368,
+   "settled": 7486.342549196368,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155547481,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00017",
+   "arrival": 8953.233460183385,
+   "complete": 8959.91019333893,
+   "settled": 8959.91019333893,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155545662,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00018",
+   "arrival": 9821.885184321995,
+   "complete": 9828.56191747754,
+   "settled": 9828.56191747754,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155545662,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00019",
+   "arrival": 10490.199500632121,
+   "complete": 10496.876233787667,
+   "settled": 10496.876233787667,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155545662,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00020",
+   "arrival": 10754.503828900813,
+   "complete": 10761.18056205636,
+   "settled": 10761.18056205636,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155545662,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00021",
+   "arrival": 11032.289733223166,
+   "complete": 11038.966466378712,
+   "settled": 11038.966466378712,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155545662,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00022",
+   "arrival": 11353.647796749086,
+   "complete": 11360.324529904632,
+   "settled": 11360.324529904632,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155545662,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00023",
+   "arrival": 11810.213828724907,
+   "complete": 11816.890561880453,
+   "settled": 11816.890561880453,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155545662,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00024",
+   "arrival": 12985.892970770703,
+   "complete": 12992.569703926249,
+   "settled": 12992.569703926249,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155545662,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00025",
+   "arrival": 13415.223070497874,
+   "complete": 13421.89980365342,
+   "settled": 13421.89980365342,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155545662,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00026",
+   "arrival": 14075.210235397395,
+   "complete": 14081.88696855294,
+   "settled": 14081.88696855294,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155545662,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00027",
+   "arrival": 16052.616705996461,
+   "complete": 16059.293439152007,
+   "settled": 16059.293439152007,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155545662,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00028",
+   "arrival": 16071.320848012236,
+   "complete": 16077.997581167781,
+   "settled": 16077.997581167781,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155545662,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00029",
+   "arrival": 16318.112755826254,
+   "complete": 16324.7894889818,
+   "settled": 16324.7894889818,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.676733155545662,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00030",
+   "arrival": 16861.74112332778,
+   "complete": 16868.41785648333,
+   "settled": 16868.41785648333,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.6767331555493,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00031",
+   "arrival": 17026.919785048885,
+   "complete": 17033.596518204435,
+   "settled": 17033.596518204435,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.6767331555493,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00032",
+   "arrival": 18559.319795366853,
+   "complete": 18565.996528522403,
+   "settled": 18565.996528522403,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.6767331555493,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00033",
+   "arrival": 18802.64365097378,
+   "complete": 18809.32038412933,
+   "settled": 18809.32038412933,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.6767331555493,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00034",
+   "arrival": 18980.788661618997,
+   "complete": 18987.465394774546,
+   "settled": 18987.465394774546,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.6767331555493,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00035",
+   "arrival": 19599.922443709926,
+   "complete": 19606.599176865475,
+   "settled": 19606.599176865475,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.6767331555493,
+   "within_bound": false
+  },
+  {
+   "id": "j11-00036",
+   "arrival": 19715.453741012287,
+   "complete": 19722.130474167836,
+   "settled": 19722.130474167836,
+   "served": true,
+   "K": 6,
+   "workflow_id": "W2",
+   "latency": 6.6767331555493,
+   "within_bound": false
+  }
+ ],
+ "providers": {
+  "spark1": {
+   "busy_s": 13.324500000006438,
+   "verify_s": 0.0
+  },
+  "spark2": {
+   "busy_s": 1.658500000006427,
+   "verify_s": 0.0
+  },
+  "rtx4090": {
+   "busy_s": 0.0,
+   "verify_s": 0.0
+  },
+  "rtx3090": {
+   "busy_s": 22.083499999998182,
+   "verify_s": 0.0
+  },
+  "rtx5090": {
+   "busy_s": 215.28353499038633,
+   "verify_s": 0.0
+  },
+  "vfy": {
+   "busy_s": 0.0,
+   "verify_s": 0.0
+  }
+ },
+ "subjobs": [
+  {
+   "request": "j11-00000",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 114.79621565872019,
+   "finish": 114.79721565872019,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 114.79721565872019
+  },
+  {
+   "request": "j11-00000",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 114.79621565872019,
+   "finish": 116.41871565872019,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 116.41871565872019
+  },
+  {
+   "request": "j11-00000",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 114.79621565872019,
+   "finish": 116.41871565872019,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 116.41871565872019
+  },
+  {
+   "request": "j11-00000",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 114.79621565872019,
+   "finish": 117.15371565872019,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 117.15371565872019
+  },
+  {
+   "request": "j11-00000",
+   "id": "s4",
+   "provider": "spark1",
+   "start": 116.41882056488159,
+   "finish": 128.0848205648816,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 128.0848205648816
+  },
+  {
+   "request": "j11-00000",
+   "id": "s5",
+   "provider": "rtx5090",
+   "start": 128.37058319845286,
+   "finish": 134.18158319845287,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 134.18158319845287
+  },
+  {
+   "request": "j11-00000",
+   "id": "s6",
+   "provider": "rtx3090",
+   "start": 134.21176368266558,
+   "finish": 134.98376368266557,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 134.98376368266557
+  },
+  {
+   "request": "j11-00001",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 383.9497195798752,
+   "finish": 383.95071957987517,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 383.95071957987517
+  },
+  {
+   "request": "j11-00001",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 383.9497195798752,
+   "finish": 383.95071957987517,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 383.95071957987517
+  },
+  {
+   "request": "j11-00001",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 383.9497195798752,
+   "finish": 383.95071957987517,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 383.95071957987517
+  },
+  {
+   "request": "j11-00001",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 383.9497195798752,
+   "finish": 383.95321957987517,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 383.95321957987517
+  },
+  {
+   "request": "j11-00001",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 384.4927722512092,
+   "finish": 398.6108072415881,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 398.6108072415881
+  },
+  {
+   "request": "j11-00001",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 398.6409877258008,
+   "finish": 399.16398772580084,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 399.16398772580084
+  },
+  {
+   "request": "j11-00002",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 945.1535601800497,
+   "finish": 945.1545601800497,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 945.1545601800497
+  },
+  {
+   "request": "j11-00002",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 945.1535601800497,
+   "finish": 945.1545601800497,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 945.1545601800497
+  },
+  {
+   "request": "j11-00002",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 945.1535601800497,
+   "finish": 945.1545601800497,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 945.1545601800497
+  },
+  {
+   "request": "j11-00002",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 945.1535601800497,
+   "finish": 945.1570601800497,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 945.1570601800497
+  },
+  {
+   "request": "j11-00002",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 945.6966128513836,
+   "finish": 951.2771128513837,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 951.2771128513837
+  },
+  {
+   "request": "j11-00002",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 951.3072933355963,
+   "finish": 951.8302933355964,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 951.8302933355964
+  },
+  {
+   "request": "j11-00003",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 968.0520801059644,
+   "finish": 968.0530801059643,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 968.0530801059643
+  },
+  {
+   "request": "j11-00003",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 968.0520801059644,
+   "finish": 968.0530801059643,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 968.0530801059643
+  },
+  {
+   "request": "j11-00003",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 968.0520801059644,
+   "finish": 968.0530801059643,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 968.0530801059643
+  },
+  {
+   "request": "j11-00003",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 968.0520801059644,
+   "finish": 968.0555801059644,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 968.0555801059644
+  },
+  {
+   "request": "j11-00003",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 968.5951327772983,
+   "finish": 974.1756327772983,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 974.1756327772983
+  },
+  {
+   "request": "j11-00003",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 974.205813261511,
+   "finish": 974.728813261511,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 974.728813261511
+  },
+  {
+   "request": "j11-00004",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 1026.3442670739992,
+   "finish": 1026.3452670739991,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 1026.3452670739991
+  },
+  {
+   "request": "j11-00004",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 1026.3442670739992,
+   "finish": 1026.3452670739991,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 1026.3452670739991
+  },
+  {
+   "request": "j11-00004",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 1026.3442670739992,
+   "finish": 1026.3452670739991,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 1026.3452670739991
+  },
+  {
+   "request": "j11-00004",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 1026.3442670739992,
+   "finish": 1026.3477670739992,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 1026.3477670739992
+  },
+  {
+   "request": "j11-00004",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 1026.8873197453331,
+   "finish": 1032.4678197453331,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 1032.4678197453331
+  },
+  {
+   "request": "j11-00004",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 1032.4980002295458,
+   "finish": 1033.0210002295457,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 1033.0210002295457
+  },
+  {
+   "request": "j11-00005",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 2921.774989402361,
+   "finish": 2921.775989402361,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2921.775989402361
+  },
+  {
+   "request": "j11-00005",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 2921.774989402361,
+   "finish": 2921.775989402361,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2921.775989402361
+  },
+  {
+   "request": "j11-00005",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 2921.774989402361,
+   "finish": 2921.775989402361,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2921.775989402361
+  },
+  {
+   "request": "j11-00005",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 2921.774989402361,
+   "finish": 2921.7784894023607,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2921.7784894023607
+  },
+  {
+   "request": "j11-00005",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 2922.3180420736953,
+   "finish": 2927.8985420736954,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2927.8985420736954
+  },
+  {
+   "request": "j11-00005",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 2927.9287225579083,
+   "finish": 2928.4517225579084,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2928.4517225579084
+  },
+  {
+   "request": "j11-00006",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 2957.4784195336883,
+   "finish": 2957.4794195336885,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2957.4794195336885
+  },
+  {
+   "request": "j11-00006",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 2957.4784195336883,
+   "finish": 2957.4794195336885,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2957.4794195336885
+  },
+  {
+   "request": "j11-00006",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 2957.4784195336883,
+   "finish": 2957.4794195336885,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2957.4794195336885
+  },
+  {
+   "request": "j11-00006",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 2957.4784195336883,
+   "finish": 2957.481919533688,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2957.481919533688
+  },
+  {
+   "request": "j11-00006",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 2958.0214722050227,
+   "finish": 2963.601972205023,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2963.601972205023
+  },
+  {
+   "request": "j11-00006",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 2963.6321526892357,
+   "finish": 2964.155152689236,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 2964.155152689236
+  },
+  {
+   "request": "j11-00007",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 3051.825496506068,
+   "finish": 3051.826496506068,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3051.826496506068
+  },
+  {
+   "request": "j11-00007",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 3051.825496506068,
+   "finish": 3051.826496506068,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3051.826496506068
+  },
+  {
+   "request": "j11-00007",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 3051.825496506068,
+   "finish": 3051.826496506068,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3051.826496506068
+  },
+  {
+   "request": "j11-00007",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 3051.825496506068,
+   "finish": 3051.8289965060676,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3051.8289965060676
+  },
+  {
+   "request": "j11-00007",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 3052.368549177402,
+   "finish": 3057.9490491774022,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3057.9490491774022
+  },
+  {
+   "request": "j11-00007",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 3057.979229661615,
+   "finish": 3058.5022296616153,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3058.5022296616153
+  },
+  {
+   "request": "j11-00008",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 3197.788871395626,
+   "finish": 3197.789871395626,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3197.789871395626
+  },
+  {
+   "request": "j11-00008",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 3197.788871395626,
+   "finish": 3197.789871395626,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3197.789871395626
+  },
+  {
+   "request": "j11-00008",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 3197.788871395626,
+   "finish": 3197.789871395626,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3197.789871395626
+  },
+  {
+   "request": "j11-00008",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 3197.788871395626,
+   "finish": 3197.7923713956257,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3197.7923713956257
+  },
+  {
+   "request": "j11-00008",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 3198.3319240669603,
+   "finish": 3203.9124240669603,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3203.9124240669603
+  },
+  {
+   "request": "j11-00008",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 3203.942604551173,
+   "finish": 3204.4656045511733,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3204.4656045511733
+  },
+  {
+   "request": "j11-00009",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 3549.6796213954067,
+   "finish": 3549.680621395407,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3549.680621395407
+  },
+  {
+   "request": "j11-00009",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 3549.6796213954067,
+   "finish": 3549.680621395407,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3549.680621395407
+  },
+  {
+   "request": "j11-00009",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 3549.6796213954067,
+   "finish": 3549.680621395407,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3549.680621395407
+  },
+  {
+   "request": "j11-00009",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 3549.6796213954067,
+   "finish": 3549.6831213954065,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3549.6831213954065
+  },
+  {
+   "request": "j11-00009",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 3550.222674066741,
+   "finish": 3555.803174066741,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3555.803174066741
+  },
+  {
+   "request": "j11-00009",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 3555.833354550954,
+   "finish": 3556.356354550954,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3556.356354550954
+  },
+  {
+   "request": "j11-00010",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 3722.7093475998886,
+   "finish": 3722.710347599889,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3722.710347599889
+  },
+  {
+   "request": "j11-00010",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 3722.7093475998886,
+   "finish": 3722.710347599889,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3722.710347599889
+  },
+  {
+   "request": "j11-00010",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 3722.7093475998886,
+   "finish": 3722.710347599889,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3722.710347599889
+  },
+  {
+   "request": "j11-00010",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 3722.7093475998886,
+   "finish": 3722.7128475998884,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3722.7128475998884
+  },
+  {
+   "request": "j11-00010",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 3723.252400271223,
+   "finish": 3728.832900271223,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3728.832900271223
+  },
+  {
+   "request": "j11-00010",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 3728.863080755436,
+   "finish": 3729.386080755436,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 3729.386080755436
+  },
+  {
+   "request": "j11-00011",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 4130.191454673783,
+   "finish": 4130.192454673783,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4130.192454673783
+  },
+  {
+   "request": "j11-00011",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 4130.191454673783,
+   "finish": 4130.192454673783,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4130.192454673783
+  },
+  {
+   "request": "j11-00011",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 4130.191454673783,
+   "finish": 4130.192454673783,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4130.192454673783
+  },
+  {
+   "request": "j11-00011",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 4130.191454673783,
+   "finish": 4130.194954673782,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4130.194954673782
+  },
+  {
+   "request": "j11-00011",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 4130.734507345117,
+   "finish": 4136.315007345117,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4136.315007345117
+  },
+  {
+   "request": "j11-00011",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 4136.34518782933,
+   "finish": 4136.86818782933,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4136.86818782933
+  },
+  {
+   "request": "j11-00012",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 4638.301555118509,
+   "finish": 4638.302555118509,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4638.302555118509
+  },
+  {
+   "request": "j11-00012",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 4638.301555118509,
+   "finish": 4638.302555118509,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4638.302555118509
+  },
+  {
+   "request": "j11-00012",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 4638.301555118509,
+   "finish": 4638.302555118509,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4638.302555118509
+  },
+  {
+   "request": "j11-00012",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 4638.301555118509,
+   "finish": 4638.305055118509,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4638.305055118509
+  },
+  {
+   "request": "j11-00012",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 4638.844607789843,
+   "finish": 4644.425107789843,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4644.425107789843
+  },
+  {
+   "request": "j11-00012",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 4644.455288274056,
+   "finish": 4644.9782882740565,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4644.9782882740565
+  },
+  {
+   "request": "j11-00013",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 4703.092901857438,
+   "finish": 4703.093901857438,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4703.093901857438
+  },
+  {
+   "request": "j11-00013",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 4703.092901857438,
+   "finish": 4703.093901857438,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4703.093901857438
+  },
+  {
+   "request": "j11-00013",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 4703.092901857438,
+   "finish": 4703.093901857438,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4703.093901857438
+  },
+  {
+   "request": "j11-00013",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 4703.092901857438,
+   "finish": 4703.096401857438,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4703.096401857438
+  },
+  {
+   "request": "j11-00013",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 4703.635954528772,
+   "finish": 4709.216454528772,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4709.216454528772
+  },
+  {
+   "request": "j11-00013",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 4709.246635012985,
+   "finish": 4709.769635012985,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 4709.769635012985
+  },
+  {
+   "request": "j11-00014",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 5438.341537827231,
+   "finish": 5438.342537827231,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 5438.342537827231
+  },
+  {
+   "request": "j11-00014",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 5438.341537827231,
+   "finish": 5438.342537827231,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 5438.342537827231
+  },
+  {
+   "request": "j11-00014",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 5438.341537827231,
+   "finish": 5438.342537827231,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 5438.342537827231
+  },
+  {
+   "request": "j11-00014",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 5438.341537827231,
+   "finish": 5438.345037827231,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 5438.345037827231
+  },
+  {
+   "request": "j11-00014",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 5438.884590498566,
+   "finish": 5444.465090498566,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 5444.465090498566
+  },
+  {
+   "request": "j11-00014",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 5444.4952709827785,
+   "finish": 5445.018270982779,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 5445.018270982779
+  },
+  {
+   "request": "j11-00015",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 6115.937101931478,
+   "finish": 6115.938101931478,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 6115.938101931478
+  },
+  {
+   "request": "j11-00015",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 6115.937101931478,
+   "finish": 6115.938101931478,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 6115.938101931478
+  },
+  {
+   "request": "j11-00015",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 6115.937101931478,
+   "finish": 6115.938101931478,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 6115.938101931478
+  },
+  {
+   "request": "j11-00015",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 6115.937101931478,
+   "finish": 6115.940601931477,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 6115.940601931477
+  },
+  {
+   "request": "j11-00015",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 6116.480154602812,
+   "finish": 6122.060654602812,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 6122.060654602812
+  },
+  {
+   "request": "j11-00015",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 6122.090835087025,
+   "finish": 6122.613835087025,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 6122.613835087025
+  },
+  {
+   "request": "j11-00016",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 7479.665816040821,
+   "finish": 7479.666816040821,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 7479.666816040821
+  },
+  {
+   "request": "j11-00016",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 7479.665816040821,
+   "finish": 7479.666816040821,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 7479.666816040821
+  },
+  {
+   "request": "j11-00016",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 7479.665816040821,
+   "finish": 7479.666816040821,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 7479.666816040821
+  },
+  {
+   "request": "j11-00016",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 7479.665816040821,
+   "finish": 7479.66931604082,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 7479.66931604082
+  },
+  {
+   "request": "j11-00016",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 7480.208868712155,
+   "finish": 7485.789368712155,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 7485.789368712155
+  },
+  {
+   "request": "j11-00016",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 7485.819549196368,
+   "finish": 7486.342549196368,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 7486.342549196368
+  },
+  {
+   "request": "j11-00017",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 8953.233460183385,
+   "finish": 8953.234460183385,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 8953.234460183385
+  },
+  {
+   "request": "j11-00017",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 8953.233460183385,
+   "finish": 8953.234460183385,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 8953.234460183385
+  },
+  {
+   "request": "j11-00017",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 8953.233460183385,
+   "finish": 8953.234460183385,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 8953.234460183385
+  },
+  {
+   "request": "j11-00017",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 8953.233460183385,
+   "finish": 8953.236960183385,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 8953.236960183385
+  },
+  {
+   "request": "j11-00017",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 8953.776512854718,
+   "finish": 8959.357012854718,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 8959.357012854718
+  },
+  {
+   "request": "j11-00017",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 8959.387193338931,
+   "finish": 8959.91019333893,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 8959.91019333893
+  },
+  {
+   "request": "j11-00018",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 9821.885184321995,
+   "finish": 9821.886184321995,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 9821.886184321995
+  },
+  {
+   "request": "j11-00018",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 9821.885184321995,
+   "finish": 9821.886184321995,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 9821.886184321995
+  },
+  {
+   "request": "j11-00018",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 9821.885184321995,
+   "finish": 9821.886184321995,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 9821.886184321995
+  },
+  {
+   "request": "j11-00018",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 9821.885184321995,
+   "finish": 9821.888684321995,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 9821.888684321995
+  },
+  {
+   "request": "j11-00018",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 9822.428236993328,
+   "finish": 9828.008736993328,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 9828.008736993328
+  },
+  {
+   "request": "j11-00018",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 9828.038917477541,
+   "finish": 9828.56191747754,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 9828.56191747754
+  },
+  {
+   "request": "j11-00019",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 10490.199500632121,
+   "finish": 10490.200500632121,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10490.200500632121
+  },
+  {
+   "request": "j11-00019",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 10490.199500632121,
+   "finish": 10490.200500632121,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10490.200500632121
+  },
+  {
+   "request": "j11-00019",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 10490.199500632121,
+   "finish": 10490.200500632121,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10490.200500632121
+  },
+  {
+   "request": "j11-00019",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 10490.199500632121,
+   "finish": 10490.203000632122,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10490.203000632122
+  },
+  {
+   "request": "j11-00019",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 10490.742553303455,
+   "finish": 10496.323053303455,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10496.323053303455
+  },
+  {
+   "request": "j11-00019",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 10496.353233787668,
+   "finish": 10496.876233787667,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10496.876233787667
+  },
+  {
+   "request": "j11-00020",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 10754.503828900813,
+   "finish": 10754.504828900814,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10754.504828900814
+  },
+  {
+   "request": "j11-00020",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 10754.503828900813,
+   "finish": 10754.504828900814,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10754.504828900814
+  },
+  {
+   "request": "j11-00020",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 10754.503828900813,
+   "finish": 10754.504828900814,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10754.504828900814
+  },
+  {
+   "request": "j11-00020",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 10754.503828900813,
+   "finish": 10754.507328900814,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10754.507328900814
+  },
+  {
+   "request": "j11-00020",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 10755.046881572147,
+   "finish": 10760.627381572147,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10760.627381572147
+  },
+  {
+   "request": "j11-00020",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 10760.65756205636,
+   "finish": 10761.18056205636,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 10761.18056205636
+  },
+  {
+   "request": "j11-00021",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 11032.289733223166,
+   "finish": 11032.290733223166,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11032.290733223166
+  },
+  {
+   "request": "j11-00021",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 11032.289733223166,
+   "finish": 11032.290733223166,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11032.290733223166
+  },
+  {
+   "request": "j11-00021",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 11032.289733223166,
+   "finish": 11032.290733223166,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11032.290733223166
+  },
+  {
+   "request": "j11-00021",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 11032.289733223166,
+   "finish": 11032.293233223167,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11032.293233223167
+  },
+  {
+   "request": "j11-00021",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 11032.8327858945,
+   "finish": 11038.4132858945,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11038.4132858945
+  },
+  {
+   "request": "j11-00021",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 11038.443466378712,
+   "finish": 11038.966466378712,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11038.966466378712
+  },
+  {
+   "request": "j11-00022",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 11353.647796749086,
+   "finish": 11353.648796749087,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11353.648796749087
+  },
+  {
+   "request": "j11-00022",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 11353.647796749086,
+   "finish": 11353.648796749087,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11353.648796749087
+  },
+  {
+   "request": "j11-00022",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 11353.647796749086,
+   "finish": 11353.648796749087,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11353.648796749087
+  },
+  {
+   "request": "j11-00022",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 11353.647796749086,
+   "finish": 11353.651296749087,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11353.651296749087
+  },
+  {
+   "request": "j11-00022",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 11354.19084942042,
+   "finish": 11359.77134942042,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11359.77134942042
+  },
+  {
+   "request": "j11-00022",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 11359.801529904633,
+   "finish": 11360.324529904632,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11360.324529904632
+  },
+  {
+   "request": "j11-00023",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 11810.213828724907,
+   "finish": 11810.214828724907,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11810.214828724907
+  },
+  {
+   "request": "j11-00023",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 11810.213828724907,
+   "finish": 11810.214828724907,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11810.214828724907
+  },
+  {
+   "request": "j11-00023",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 11810.213828724907,
+   "finish": 11810.214828724907,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11810.214828724907
+  },
+  {
+   "request": "j11-00023",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 11810.213828724907,
+   "finish": 11810.217328724908,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11810.217328724908
+  },
+  {
+   "request": "j11-00023",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 11810.75688139624,
+   "finish": 11816.33738139624,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11816.33738139624
+  },
+  {
+   "request": "j11-00023",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 11816.367561880454,
+   "finish": 11816.890561880453,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 11816.890561880453
+  },
+  {
+   "request": "j11-00024",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 12985.892970770703,
+   "finish": 12985.893970770703,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 12985.893970770703
+  },
+  {
+   "request": "j11-00024",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 12985.892970770703,
+   "finish": 12985.893970770703,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 12985.893970770703
+  },
+  {
+   "request": "j11-00024",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 12985.892970770703,
+   "finish": 12985.893970770703,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 12985.893970770703
+  },
+  {
+   "request": "j11-00024",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 12985.892970770703,
+   "finish": 12985.896470770704,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 12985.896470770704
+  },
+  {
+   "request": "j11-00024",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 12986.436023442036,
+   "finish": 12992.016523442036,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 12992.016523442036
+  },
+  {
+   "request": "j11-00024",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 12992.04670392625,
+   "finish": 12992.569703926249,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 12992.569703926249
+  },
+  {
+   "request": "j11-00025",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 13415.223070497874,
+   "finish": 13415.224070497874,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 13415.224070497874
+  },
+  {
+   "request": "j11-00025",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 13415.223070497874,
+   "finish": 13415.224070497874,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 13415.224070497874
+  },
+  {
+   "request": "j11-00025",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 13415.223070497874,
+   "finish": 13415.224070497874,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 13415.224070497874
+  },
+  {
+   "request": "j11-00025",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 13415.223070497874,
+   "finish": 13415.226570497874,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 13415.226570497874
+  },
+  {
+   "request": "j11-00025",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 13415.766123169207,
+   "finish": 13421.346623169207,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 13421.346623169207
+  },
+  {
+   "request": "j11-00025",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 13421.37680365342,
+   "finish": 13421.89980365342,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 13421.89980365342
+  },
+  {
+   "request": "j11-00026",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 14075.210235397395,
+   "finish": 14075.211235397395,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 14075.211235397395
+  },
+  {
+   "request": "j11-00026",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 14075.210235397395,
+   "finish": 14075.211235397395,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 14075.211235397395
+  },
+  {
+   "request": "j11-00026",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 14075.210235397395,
+   "finish": 14075.211235397395,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 14075.211235397395
+  },
+  {
+   "request": "j11-00026",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 14075.210235397395,
+   "finish": 14075.213735397396,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 14075.213735397396
+  },
+  {
+   "request": "j11-00026",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 14075.753288068729,
+   "finish": 14081.333788068729,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 14081.333788068729
+  },
+  {
+   "request": "j11-00026",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 14081.363968552942,
+   "finish": 14081.88696855294,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 14081.88696855294
+  },
+  {
+   "request": "j11-00027",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 16052.616705996461,
+   "finish": 16052.617705996461,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16052.617705996461
+  },
+  {
+   "request": "j11-00027",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 16052.616705996461,
+   "finish": 16052.617705996461,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16052.617705996461
+  },
+  {
+   "request": "j11-00027",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 16052.616705996461,
+   "finish": 16052.617705996461,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16052.617705996461
+  },
+  {
+   "request": "j11-00027",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 16052.616705996461,
+   "finish": 16052.620205996462,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16052.620205996462
+  },
+  {
+   "request": "j11-00027",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 16053.159758667794,
+   "finish": 16058.740258667794,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16058.740258667794
+  },
+  {
+   "request": "j11-00027",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 16058.770439152007,
+   "finish": 16059.293439152007,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16059.293439152007
+  },
+  {
+   "request": "j11-00028",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 16071.320848012236,
+   "finish": 16071.321848012236,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16071.321848012236
+  },
+  {
+   "request": "j11-00028",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 16071.320848012236,
+   "finish": 16071.321848012236,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16071.321848012236
+  },
+  {
+   "request": "j11-00028",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 16071.320848012236,
+   "finish": 16071.321848012236,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16071.321848012236
+  },
+  {
+   "request": "j11-00028",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 16071.320848012236,
+   "finish": 16071.324348012236,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16071.324348012236
+  },
+  {
+   "request": "j11-00028",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 16071.86390068357,
+   "finish": 16077.44440068357,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16077.44440068357
+  },
+  {
+   "request": "j11-00028",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 16077.474581167782,
+   "finish": 16077.997581167781,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16077.997581167781
+  },
+  {
+   "request": "j11-00029",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 16318.112755826254,
+   "finish": 16318.113755826254,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16318.113755826254
+  },
+  {
+   "request": "j11-00029",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 16318.112755826254,
+   "finish": 16318.113755826254,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16318.113755826254
+  },
+  {
+   "request": "j11-00029",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 16318.112755826254,
+   "finish": 16318.113755826254,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16318.113755826254
+  },
+  {
+   "request": "j11-00029",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 16318.112755826254,
+   "finish": 16318.116255826255,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16318.116255826255
+  },
+  {
+   "request": "j11-00029",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 16318.655808497588,
+   "finish": 16324.236308497588,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16324.236308497588
+  },
+  {
+   "request": "j11-00029",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 16324.2664889818,
+   "finish": 16324.7894889818,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16324.7894889818
+  },
+  {
+   "request": "j11-00030",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 16861.74112332778,
+   "finish": 16861.742123327782,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16861.742123327782
+  },
+  {
+   "request": "j11-00030",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 16861.74112332778,
+   "finish": 16861.742123327782,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16861.742123327782
+  },
+  {
+   "request": "j11-00030",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 16861.74112332778,
+   "finish": 16861.742123327782,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16861.742123327782
+  },
+  {
+   "request": "j11-00030",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 16861.74112332778,
+   "finish": 16861.74462332778,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16861.74462332778
+  },
+  {
+   "request": "j11-00030",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 16862.284175999117,
+   "finish": 16867.864675999117,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16867.864675999117
+  },
+  {
+   "request": "j11-00030",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 16867.89485648333,
+   "finish": 16868.41785648333,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 16868.41785648333
+  },
+  {
+   "request": "j11-00031",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 17026.919785048885,
+   "finish": 17026.920785048886,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 17026.920785048886
+  },
+  {
+   "request": "j11-00031",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 17026.919785048885,
+   "finish": 17026.920785048886,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 17026.920785048886
+  },
+  {
+   "request": "j11-00031",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 17026.919785048885,
+   "finish": 17026.920785048886,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 17026.920785048886
+  },
+  {
+   "request": "j11-00031",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 17026.919785048885,
+   "finish": 17026.923285048884,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 17026.923285048884
+  },
+  {
+   "request": "j11-00031",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 17027.46283772022,
+   "finish": 17033.04333772022,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 17033.04333772022
+  },
+  {
+   "request": "j11-00031",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 17033.073518204434,
+   "finish": 17033.596518204435,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 17033.596518204435
+  },
+  {
+   "request": "j11-00032",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 18559.319795366853,
+   "finish": 18559.320795366853,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18559.320795366853
+  },
+  {
+   "request": "j11-00032",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 18559.319795366853,
+   "finish": 18559.320795366853,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18559.320795366853
+  },
+  {
+   "request": "j11-00032",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 18559.319795366853,
+   "finish": 18559.320795366853,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18559.320795366853
+  },
+  {
+   "request": "j11-00032",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 18559.319795366853,
+   "finish": 18559.323295366852,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18559.323295366852
+  },
+  {
+   "request": "j11-00032",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 18559.86284803819,
+   "finish": 18565.44334803819,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18565.44334803819
+  },
+  {
+   "request": "j11-00032",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 18565.4735285224,
+   "finish": 18565.996528522403,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18565.996528522403
+  },
+  {
+   "request": "j11-00033",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 18802.64365097378,
+   "finish": 18802.64465097378,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18802.64465097378
+  },
+  {
+   "request": "j11-00033",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 18802.64365097378,
+   "finish": 18802.64465097378,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18802.64465097378
+  },
+  {
+   "request": "j11-00033",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 18802.64365097378,
+   "finish": 18802.64465097378,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18802.64465097378
+  },
+  {
+   "request": "j11-00033",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 18802.64365097378,
+   "finish": 18802.64715097378,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18802.64715097378
+  },
+  {
+   "request": "j11-00033",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 18803.186703645115,
+   "finish": 18808.767203645115,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18808.767203645115
+  },
+  {
+   "request": "j11-00033",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 18808.797384129328,
+   "finish": 18809.32038412933,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18809.32038412933
+  },
+  {
+   "request": "j11-00034",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 18980.788661618997,
+   "finish": 18980.789661618997,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18980.789661618997
+  },
+  {
+   "request": "j11-00034",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 18980.788661618997,
+   "finish": 18980.789661618997,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18980.789661618997
+  },
+  {
+   "request": "j11-00034",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 18980.788661618997,
+   "finish": 18980.789661618997,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18980.789661618997
+  },
+  {
+   "request": "j11-00034",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 18980.788661618997,
+   "finish": 18980.792161618996,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18980.792161618996
+  },
+  {
+   "request": "j11-00034",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 18981.331714290332,
+   "finish": 18986.912214290332,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18986.912214290332
+  },
+  {
+   "request": "j11-00034",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 18986.942394774545,
+   "finish": 18987.465394774546,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 18987.465394774546
+  },
+  {
+   "request": "j11-00035",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 19599.922443709926,
+   "finish": 19599.923443709926,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19599.923443709926
+  },
+  {
+   "request": "j11-00035",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 19599.922443709926,
+   "finish": 19599.923443709926,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19599.923443709926
+  },
+  {
+   "request": "j11-00035",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 19599.922443709926,
+   "finish": 19599.923443709926,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19599.923443709926
+  },
+  {
+   "request": "j11-00035",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 19599.922443709926,
+   "finish": 19599.925943709924,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19599.925943709924
+  },
+  {
+   "request": "j11-00035",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 19600.46549638126,
+   "finish": 19606.04599638126,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19606.04599638126
+  },
+  {
+   "request": "j11-00035",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 19606.076176865474,
+   "finish": 19606.599176865475,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19606.599176865475
+  },
+  {
+   "request": "j11-00036",
+   "id": "s0",
+   "provider": "rtx5090",
+   "start": 19715.453741012287,
+   "finish": 19715.454741012287,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19715.454741012287
+  },
+  {
+   "request": "j11-00036",
+   "id": "s1",
+   "provider": "spark1",
+   "start": 19715.453741012287,
+   "finish": 19715.454741012287,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19715.454741012287
+  },
+  {
+   "request": "j11-00036",
+   "id": "s2",
+   "provider": "spark2",
+   "start": 19715.453741012287,
+   "finish": 19715.454741012287,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19715.454741012287
+  },
+  {
+   "request": "j11-00036",
+   "id": "s3",
+   "provider": "rtx3090",
+   "start": 19715.453741012287,
+   "finish": 19715.457241012286,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19715.457241012286
+  },
+  {
+   "request": "j11-00036",
+   "id": "s4",
+   "provider": "rtx5090",
+   "start": 19715.996793683622,
+   "finish": 19721.577293683622,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19721.577293683622
+  },
+  {
+   "request": "j11-00036",
+   "id": "s5",
+   "provider": "rtx3090",
+   "start": 19721.607474167835,
+   "finish": 19722.130474167836,
+   "attempts": 1,
+   "lost_s": 0.0,
+   "settled": 19722.130474167836
+  }
+ ],
+ "loads": 6,
+ "evictions": 0,
+ "bytes": 96359160,
+ "work_lost_s": 0.0,
+ "replacements": 0,
+ "verifications": 0,
+ "unserved": 0,
+ "reclaims": 0,
+ "load_s": 17.293034990378878
+}

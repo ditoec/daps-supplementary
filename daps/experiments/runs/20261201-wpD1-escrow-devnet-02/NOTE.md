@@ -1,0 +1,1 @@
+Main Devnet run: 30 honest, 10 sampled and 4 of 10 fraud workflows settled as designed. The other 6 fraud workflows failed at create_job because the requester ran out of SOL for rent (0.12 SOL per node was too little for 50 workflows; each sub-job's escrow accounts keep their rent). Setup, not protocol. The 6 are run again in 20261201-wpD1-escrow-devnet-03.

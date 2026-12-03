@@ -1,0 +1,23 @@
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+inputs ad-W2-c000-u10
+inputs ad-W2-c001-u10
+inputs ad-W2-c002-u10
+inputs ad-W2-c003-u10
+inputs ad-W2-c004-u10
+inputs ad-W2-c005-u10
+inputs ad-W2-c006-u10
+inputs ad-W2-c007-u10
+inputs ad-W2-c008-u10
+inputs ad-W2-c009-u10
+inputs ad-W2-c010-u10
+inputs ad-W2-c011-u10
+inputs ad-W2-c012-u10
+inputs ad-W2-c013-u10
+inputs ad-W2-c014-u10
+inputs ad-W2-c015-u10
+inputs ad-W2-c016-u10
+inputs ad-W2-c017-u10
+inputs ad-W2-c018-u10
+inputs ad-W2-c019-u10
+run: /runs/20261201-wpD4-cf-inputs-w2-spark1-01

@@ -1,0 +1,23 @@
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+verify ad-W1-p000-whole pass
+verify ad-W1-p001-whole pass
+verify ad-W1-p002-whole pass
+verify ad-W1-p003-whole pass
+verify ad-W1-p004-whole pass
+verify ad-W1-p005-whole pass
+verify ad-W1-p006-whole pass
+verify ad-W1-p007-whole pass
+verify ad-W1-p008-whole pass
+verify ad-W1-p009-whole pass
+verify ad-W1-p010-whole pass
+verify ad-W1-p011-whole pass
+verify ad-W1-p012-whole pass
+verify ad-W1-p013-whole pass
+verify ad-W1-p014-whole pass
+verify ad-W1-p015-whole pass
+verify ad-W1-p016-whole pass
+verify ad-W1-p017-whole pass
+verify ad-W1-p018-whole pass
+verify ad-W1-p019-whole pass
+run: /runs/20261201-wpD4-atk-ver-honest-w1whole-spark2-01

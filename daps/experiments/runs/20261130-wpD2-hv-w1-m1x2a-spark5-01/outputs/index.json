@@ -1,0 +1,3005 @@
+{
+ "workflow_id": "W1",
+ "items": [
+  {
+   "job_id": "hv-W1-0-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-0-u5/out.5.0.safetensors",
+     "sha256": "a80c7de27d8e8f56db2d16fe825558bd1fe2d9aeba3a7ca24b37177ed3c15768"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-0-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-0-u6/out.6.0.safetensors",
+     "sha256": "1723732a1fcdaa5832237f5d3ee08282e85704b6127dc5d4de381718fcbf520c"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-0-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-0-u7/out.7.0.safetensors",
+     "sha256": "d56cdf3ca79f26d7b58f6d37811fe404524bb9fe71be07979c427792a7bfdf16"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-0-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-0-u8/out.8.0.safetensors",
+     "sha256": "8230b777e9b81d80396fb2864ed26eedc9b1c1884bbde8b5a7607406e068f93f"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-1-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-1-u5/out.5.0.safetensors",
+     "sha256": "8f7607f668ae0735a92eb12bb613d270530cad5f81edc5dcbda89850e264e293"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-1-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-1-u6/out.6.0.safetensors",
+     "sha256": "415d65f9e47157aaf0814bcf4b169983ccd4b1e8eb15d44a2add4b050dad380b"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-1-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-1-u7/out.7.0.safetensors",
+     "sha256": "5217880984b1847a6a4b9fca8dce06b02b9e6dc9289b87cf7645f6453fc47813"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-1-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-1-u8/out.8.0.safetensors",
+     "sha256": "dd8374556aff9a3ec37c530a76d7aea6f8376180f1c1d01d7d04658934a919dc"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-2-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-2-u5/out.5.0.safetensors",
+     "sha256": "bc8235500e70b6273146fd14a80d5ba8513ae85f049e07177f3880a884146f8b"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-2-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-2-u6/out.6.0.safetensors",
+     "sha256": "ebd09d1a311c5b0ccb4a66df1e3a93d9b4fd1354ed2afe82227b2377bf61df00"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-2-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-2-u7/out.7.0.safetensors",
+     "sha256": "1ec9bd2f8221ffab86279dc6d3306ef87bbd63877a9e82ef717491282652a6cd"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-2-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-2-u8/out.8.0.safetensors",
+     "sha256": "64b05cacdca03bca94f4e08acdcf926f7f6fb8689f7bb47b3efca6ca5fcff823"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-3-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-3-u5/out.5.0.safetensors",
+     "sha256": "3733035e378bf73c7ee213e6df9918531daabd3541ce29df09dbe8017e47e0b3"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-3-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-3-u6/out.6.0.safetensors",
+     "sha256": "37dbdffb6e36676c0b4596d5cc274be3782bbd85e16bc71481b5714707f241bc"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-3-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-3-u7/out.7.0.safetensors",
+     "sha256": "714f86a72bd963ce8d894adee62d63033bb4dedd0d674381ce4eb59aa9da3315"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-3-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-3-u8/out.8.0.safetensors",
+     "sha256": "4f720e442128bf9b65e7af7fde6ca40dc1379af7c52b169d8d7699909a8530de"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-4-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-4-u5/out.5.0.safetensors",
+     "sha256": "9ebff7e18f06e632b4ffa57d02f11737fc5f3da2219264523f46d7b10845ab9b"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-4-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-4-u6/out.6.0.safetensors",
+     "sha256": "0f6bd04244461120f830a39b1c1b9c10387ded69e2eb44c91b1a79ab049d82fc"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-4-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-4-u7/out.7.0.safetensors",
+     "sha256": "290ab86080b77ff2511cc10ad39311128f61b5d740d0b314e4cedb7bf856063d"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-4-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-4-u8/out.8.0.safetensors",
+     "sha256": "4797a970a2212f3ca102fcab04586bf065a693462aeb0840f95d56e3c7b4ff5e"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-5-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-5-u5/out.5.0.safetensors",
+     "sha256": "2094d61e9a8d3c72b6ef9e2fd019bdde930c4f9b22cc5e46d67079816606a72d"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-5-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-5-u6/out.6.0.safetensors",
+     "sha256": "bc67aecdb92158213724ca8535e9eaf142ad97c6f925c0839c73a748fe059c38"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-5-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-5-u7/out.7.0.safetensors",
+     "sha256": "4fbab996582bf8ddcf6e9f9d8eb3974868b132387a6b38cf4dfe6c55ef2d6ab7"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-5-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-5-u8/out.8.0.safetensors",
+     "sha256": "c5914efd45af3331ee04a75e785602338ff566387e83959dee551f74d044d3ee"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-6-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-6-u5/out.5.0.safetensors",
+     "sha256": "baacd81d55ff497ec74f98264cf4553108a3973db1582379bb69c2fdc8bd56a6"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-6-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-6-u6/out.6.0.safetensors",
+     "sha256": "a9b89f245eefd06f7115e604b965b1a64f42215301e0fa34be136aee7f352da1"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-6-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-6-u7/out.7.0.safetensors",
+     "sha256": "517f583e4fff0c88798c74af1e7df6ed3f98abe07c9cb2597c250de5e21890cb"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-6-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-6-u8/out.8.0.safetensors",
+     "sha256": "d6f0676d0c4ce89d5ff4ef320e37cf196fbd01fef5d83203a7268835a0c84e1c"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-7-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-7-u5/out.5.0.safetensors",
+     "sha256": "42bd1eee167755eac199f1d04f4b954175f30ac307ac775cea691bd61c818ddc"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-7-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-7-u6/out.6.0.safetensors",
+     "sha256": "bad1b950b86bac586abf66ea63cb89739a4bed70327501a3d7741ac627f721e6"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-7-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-7-u7/out.7.0.safetensors",
+     "sha256": "2cbf8f931aee95a082b0fc7d3ed5a9d76f889bd676ff43fce5313965c4fe5c0b"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-7-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-7-u8/out.8.0.safetensors",
+     "sha256": "3f98eee60a40be634c2bbceef5ad943cddc6220313337a687dfe0ae7167fdc70"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-8-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-8-u5/out.5.0.safetensors",
+     "sha256": "19bf63349901cca8f9103c985eb6e92f85b1ae1b914e29be2f0dadd8001a85a4"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-8-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-8-u6/out.6.0.safetensors",
+     "sha256": "fa8e6c60d9bb09e79cca19803e37f2abe6f6e866eb6f54e59cc3aa0c60dff3b7"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-8-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-8-u7/out.7.0.safetensors",
+     "sha256": "938a0dce824af615c238e7698111ad17f007b4120684c5ff922f1529b5242315"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-8-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-8-u8/out.8.0.safetensors",
+     "sha256": "d390fb86ba61f625ee4d51f9592190d4b0f5d87a2b579db7a16d31958982808b"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-9-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-9-u5/out.5.0.safetensors",
+     "sha256": "b0554af83c3c22e157f19f9c276f43bc02d17d10ac4b485f079dd81a5b1321af"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-9-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-9-u6/out.6.0.safetensors",
+     "sha256": "75c4425476b099b9c947a36054677fad0a13275c6e4bd5a8183b9375163f11cd"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-9-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-9-u7/out.7.0.safetensors",
+     "sha256": "87f403fdcec28f47fc7c42bc4af647c1fdde90cb52513076be67047b12ec3bdd"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-9-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-9-u8/out.8.0.safetensors",
+     "sha256": "4536a4aa0049ee19bcb6a83cdcfa2af3024f792b19a26bb78fd712a4e51a162d"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-10-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-10-u5/out.5.0.safetensors",
+     "sha256": "8a2aacf79bce6ecc0e712e987b293576ad71270c64a52aa175d6eb16b1f91888"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-10-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-10-u6/out.6.0.safetensors",
+     "sha256": "b82a07c85ea5c39781a8572d3b02f09926b0f933239d8dfd231b22e8ea2bca83"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-10-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-10-u7/out.7.0.safetensors",
+     "sha256": "a48b26591aa97ae9a80b57e7a2ac4ed388e158e87b4c86a6ad45a5c94037f537"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-10-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-10-u8/out.8.0.safetensors",
+     "sha256": "ac71e4e35a5c042a72d379f2da029e67e71e87849f00a66161815c9f993bbc36"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-11-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-11-u5/out.5.0.safetensors",
+     "sha256": "b09a669d24c4ffd7ab32c7eb53b0abf8aea28b5fa896c7a52384af8e341613bd"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-11-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-11-u6/out.6.0.safetensors",
+     "sha256": "b34f15359dcfdb7771a5354c008ee47bcf432a0532e0b391b8957ec5bb394e03"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-11-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-11-u7/out.7.0.safetensors",
+     "sha256": "7082824d73b0564809556a916d2315f17cb48110b18e77355b3acd4ccf7870fa"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-11-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-11-u8/out.8.0.safetensors",
+     "sha256": "13c865feba3d7e46779afcb9cb00caf0f2cce8d015c16038b8b41bd32811e499"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-12-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-12-u5/out.5.0.safetensors",
+     "sha256": "3f20f2ee1abde5013e67cfaa2a8f8106fc6376c804d8aef987872f8c3570ecaa"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-12-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-12-u6/out.6.0.safetensors",
+     "sha256": "30aa9b264549dabddc5c2c3d462ef1019b650361eaaa3a90cf0e99444a3029f8"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-12-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-12-u7/out.7.0.safetensors",
+     "sha256": "4b2164e7120ee72d18fcc85130ed331ac04c996bf67cf8ef199a5544828b72ab"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-12-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-12-u8/out.8.0.safetensors",
+     "sha256": "ea32430d03cb3a9c2d5f4efe94310d0e93d80fa9e22bc1eb04ed8120d9149ed8"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-13-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-13-u5/out.5.0.safetensors",
+     "sha256": "e0b7ad1e55828a864a200fc6d7abc198f6a2a0621140e47d6300e6ec710f0986"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-13-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-13-u6/out.6.0.safetensors",
+     "sha256": "af88d2024ee79edd7ec8d8a5d4669fd94a80262b2fb61be8b0db859743151187"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-13-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-13-u7/out.7.0.safetensors",
+     "sha256": "6f6d3aab982cb3b69a90380adb153de0c0117117a6967f2fe035028782048d0f"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-13-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-13-u8/out.8.0.safetensors",
+     "sha256": "5578619d9fdb5e6e44c867ad3c4d56987b7546d22af77edd2aaf7c0acdb89845"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-14-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-14-u5/out.5.0.safetensors",
+     "sha256": "75ca94664661e6a17c9f5bb65bd838c37570693db02f4d5fd7e2e0091b772f39"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-14-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-14-u6/out.6.0.safetensors",
+     "sha256": "088529c8fd045212d1dd915449b7e31d158a774b706e0abd6d68696a31230c24"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-14-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-14-u7/out.7.0.safetensors",
+     "sha256": "30c77d2146f7546bf1b14733f64ee413aa534eba63b652742fa6112dc4709666"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-14-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-14-u8/out.8.0.safetensors",
+     "sha256": "1ac415be6a43797093f4582e7027b98d1e7ee420bd965727fd369efa564b4df3"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-15-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-15-u5/out.5.0.safetensors",
+     "sha256": "3032785eafa427ed8c8bb7ba42940401a446ce6e7b552dd1c8fe68f3b9c9a4d1"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-15-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-15-u6/out.6.0.safetensors",
+     "sha256": "be2de7949fef07904eb1be1a53837c74682a4c5296ab27b890ec6f754da91297"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-15-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-15-u7/out.7.0.safetensors",
+     "sha256": "726d18afe908b58015403070a9fd5410ae9128e36d3911166305f82c7be87b73"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-15-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-15-u8/out.8.0.safetensors",
+     "sha256": "8181d949199a5e22ebaf370e61c676b435e4561de2dfe95a188d9e6421048e57"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-16-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-16-u5/out.5.0.safetensors",
+     "sha256": "1c6357c1095c31f95ac52c99bcd832473d3427b296ba1647ba83688973785224"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-16-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-16-u6/out.6.0.safetensors",
+     "sha256": "87e12976cceae76c8fbf31db486d82c309e8b53077b0b8c055c928f651b03d96"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-16-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-16-u7/out.7.0.safetensors",
+     "sha256": "af00d4c11bafc1cced4cbd13e15cc89a8db043b36d37aa81af4edf47e744e442"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-16-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-16-u8/out.8.0.safetensors",
+     "sha256": "636a2f46d62a6212550f98f2c47e8203f693ab9523f6aa651dd48c2fbba5bd40"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-17-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-17-u5/out.5.0.safetensors",
+     "sha256": "cb6cc6f47fc528ac7fa541a16625b2dd988febcf7e3ed552e55e6a80b3a1382c"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-17-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-17-u6/out.6.0.safetensors",
+     "sha256": "704eccb2e0675e293a295daa0e0e3e7bf66c2698029da58954949acd323ec690"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-17-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-17-u7/out.7.0.safetensors",
+     "sha256": "b352221ce0938d6aee83123267b3d27981be2a3ef9a830498f1605be8ace093e"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-17-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-17-u8/out.8.0.safetensors",
+     "sha256": "1ac6b3fce98ce29a5cd97c228fc6929f3dac8720561e76a49e5626a33b42c4ab"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-18-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-18-u5/out.5.0.safetensors",
+     "sha256": "1e0e25c909c28308371b370d2b3850d2d002f50d13d3c37a7ecbcd800b0c02b1"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-18-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-18-u6/out.6.0.safetensors",
+     "sha256": "a7dfb4a3b4dfb7998e18ebe52c84b5a2017a0307be3a107abd2b015e106bc62a"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-18-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-18-u7/out.7.0.safetensors",
+     "sha256": "9087d89b49d05e486770862adcc3c1496f66291a49fcc617df4ad44014dcbb0d"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-18-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-18-u8/out.8.0.safetensors",
+     "sha256": "0c1419800bbf964a3e6ad42688c3c5972dd39e33aa6a842ec3042ecc0aac79d1"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-19-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-19-u5/out.5.0.safetensors",
+     "sha256": "6b123625a1f6ba366e1e9057d6d2b31b49233dfbb9dd490e86c755cf7cb725d9"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-19-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-19-u6/out.6.0.safetensors",
+     "sha256": "c0143896b08edd864166963043b303000b8fc162e8c65e9725e4f734b73b5e0d"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-19-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-19-u7/out.7.0.safetensors",
+     "sha256": "7c81a4a7f441d2aec7e1ce6df9077170baa273b4064f89308e556277f66fddcf"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-19-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-19-u8/out.8.0.safetensors",
+     "sha256": "f66a707da15885abbc28c1b1b0a0366273bb68e4f6e810e6c8bb8deb74b0b2be"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-20-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-20-u5/out.5.0.safetensors",
+     "sha256": "17b82933904beaa50ccac07e98cc9d329958e5d0c4de8ba42ec4d3792569e10a"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-20-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-20-u6/out.6.0.safetensors",
+     "sha256": "84faa2de17629fbd0c7a30d411978ebadd558f61b8d4c6026c2c6673f37eca94"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-20-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-20-u7/out.7.0.safetensors",
+     "sha256": "09deac2527148308b006644005fd9ab82739b7085d377ce4d0b5c5ed2ef33bab"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-20-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-20-u8/out.8.0.safetensors",
+     "sha256": "fa1067b95ec39c4708af64644354f65d455793ac290f4875e13416345f85888e"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-21-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-21-u5/out.5.0.safetensors",
+     "sha256": "df969255a09c0d4ab82a3fbeea297a024d82b26d7af37ac17722b0bb4a81cc56"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-21-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-21-u6/out.6.0.safetensors",
+     "sha256": "008fb2328d156b11385aee3bf3218d3c6406832b7eb18ea6ef8a8239d21dd938"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-21-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-21-u7/out.7.0.safetensors",
+     "sha256": "254ce7610ba4789c9bc067ec0dde719f12c1a51a30581f88e3977e990e5994dc"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-21-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-21-u8/out.8.0.safetensors",
+     "sha256": "aed16d665bc75c2d205ddb11f9ab61fe1392f93d472bfb008a05744cbee2531b"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-22-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-22-u5/out.5.0.safetensors",
+     "sha256": "67ba1c6b6f33d27cef6c5e00b6075e2dea357f96b592de3ff355d930a074633f"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-22-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-22-u6/out.6.0.safetensors",
+     "sha256": "cd429f2c4cf2ad6ba64877af588f9e273a2bff54cd1a284daff4e64d8e3c5931"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-22-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-22-u7/out.7.0.safetensors",
+     "sha256": "b7b2b31e840507086b2a87a232bb4c1d7da4c2861e772b79f1ea3fb4c49f5cbb"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-22-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-22-u8/out.8.0.safetensors",
+     "sha256": "24ab3ce38f9cf8a4b8a0115fc2d9462f6b5f1d9d24e815b4e2bca53b799065ab"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-23-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-23-u5/out.5.0.safetensors",
+     "sha256": "f7d627b98bfc16c6344f7365ea12d8f5b296f957ea096624ec253e63a730e3a9"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-23-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-23-u6/out.6.0.safetensors",
+     "sha256": "9de167935b34dfe61287e213921e5b767a36b4b4b8afd65a27516c5e2a8214c8"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-23-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-23-u7/out.7.0.safetensors",
+     "sha256": "ba187e5c783e20cadbe875339e01772980bf9d028c52c97dceb4014b422fd2c9"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-23-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-23-u8/out.8.0.safetensors",
+     "sha256": "ef8270790203354788853b880df6bdae97d51f8a8c9b98ac82f4148a6c69e18d"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-24-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-24-u5/out.5.0.safetensors",
+     "sha256": "7fc6f740ad358c8db0e3e3fc7327c261e3b5b2c49960971c26fcf675055f8023"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-24-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-24-u6/out.6.0.safetensors",
+     "sha256": "14b00ced948c03049955492898a61b1373b4609ea5fd74cbd93d8baf0f203f63"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-24-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-24-u7/out.7.0.safetensors",
+     "sha256": "669b0eba8674aa1d72ddeeb7833a0429bdb904fcaea61da7597049981ebca69a"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-24-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-24-u8/out.8.0.safetensors",
+     "sha256": "4769c6d66600df61998934e911d2dbc8bd6d2a255f6c5f5e0420a1087c5703a3"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-25-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-25-u5/out.5.0.safetensors",
+     "sha256": "54ad400d9ec7d3ea2d5e7fa15854e5614387a0a6125d353ee46e23360fbdb672"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-25-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-25-u6/out.6.0.safetensors",
+     "sha256": "4a05910d33bb1e996b60b1f2d7e95d5b7979a69d43fed50dc1602e726b335681"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-25-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-25-u7/out.7.0.safetensors",
+     "sha256": "65d2a9873a9abc3415701c58f3ff580d7089035420a5816300a1836176b979d2"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-25-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-25-u8/out.8.0.safetensors",
+     "sha256": "dcc1487da753ba43c5fc2b1d5e425b8836fe8e7caf978602e65104f4a0fbad60"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-26-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-26-u5/out.5.0.safetensors",
+     "sha256": "2f54ffbce01198b73e3c54702d2b2cde7a56d0dc7ac25b888e20e4030954069a"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-26-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-26-u6/out.6.0.safetensors",
+     "sha256": "17466451dfce947f0113b6988b076c57c65c827d53c314d30d47c2f09a00e91e"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-26-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-26-u7/out.7.0.safetensors",
+     "sha256": "c7eb15d9b9bb7990d4162c8d1daf4b14e0293ba50ecc35d69b9f4801791cc90a"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-26-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-26-u8/out.8.0.safetensors",
+     "sha256": "b17f390639bfe0ca387606be9de13a06e0f14293ade10e0eb52a4b5029c9b5f3"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-27-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-27-u5/out.5.0.safetensors",
+     "sha256": "7966105b596d286e511a44ddab9c6d42178fe8e048a20a68985ccb17e23f7ea0"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-27-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-27-u6/out.6.0.safetensors",
+     "sha256": "a88d4658265a5ef832143cb0fd0d8e2d2745e6ec8d6a65ca7d665874588d5008"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-27-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-27-u7/out.7.0.safetensors",
+     "sha256": "6fb08ef63c878965b15c30247761b048270707123505ca7e27e97f83d41f4d65"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-27-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-27-u8/out.8.0.safetensors",
+     "sha256": "67ebaa006b2d1164ac9feb601d7090790cd796b75ec648bd1656554290d9fa4b"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-28-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-28-u5/out.5.0.safetensors",
+     "sha256": "e93c6f63b3a36f2c931b6969e38bb426a4d0a5c6341bf2085f8f0ba3da64e119"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-28-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-28-u6/out.6.0.safetensors",
+     "sha256": "4ecb308b49f7534776ff7a86602d38d52e73816b2b3fe5b299e3d1a287cb9c29"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-28-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-28-u7/out.7.0.safetensors",
+     "sha256": "062920107e8b74d131d259dd8bf347bf6546ae5736ba5dddde0b65233cfb4633"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-28-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-28-u8/out.8.0.safetensors",
+     "sha256": "bbbf8a77106155d1aa4562e3a5ef36e93d059cb37ed60dbff844b5764b255131"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-29-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-29-u5/out.5.0.safetensors",
+     "sha256": "87bff13ceb9150e6c0c979a6c584c37512be7c4bdd582300c37aa1f56b748335"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-29-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-29-u6/out.6.0.safetensors",
+     "sha256": "8d3a561826c27e7cef84b11a701dc8826ebf717809e103cdca3ceb21af9ecfce"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-29-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-29-u7/out.7.0.safetensors",
+     "sha256": "71a8c78a943c31beb7e47a2e2d90122f32682807666a5814eb8aad8e39ebe914"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-29-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-29-u8/out.8.0.safetensors",
+     "sha256": "e1e4b25bbf19a9831f7f4bf2397ec2cf1d440b1bcb4673542f0178b483bb9a65"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-30-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-30-u5/out.5.0.safetensors",
+     "sha256": "cb7dccd304d201546210ea7c342e45b2732d843e9fed60083af170593169963f"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-30-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-30-u6/out.6.0.safetensors",
+     "sha256": "21ca4f58622d27ea09d92a7425198023650cc0d81a6b04e6513e32711ee66b10"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-30-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-30-u7/out.7.0.safetensors",
+     "sha256": "b691d8157c2cb5fcd6d0c6881465df7305cb8390c96b8015469ba0329cf5ddce"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-30-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-30-u8/out.8.0.safetensors",
+     "sha256": "202da9ebc9dbfb2b94e1c34eb9836770133257ab065cc170fbf23c478a6344ab"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-31-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-31-u5/out.5.0.safetensors",
+     "sha256": "0737d02871d78f77f167520a7c16aa61d168977b17ae514360f16d7992956378"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-31-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-31-u6/out.6.0.safetensors",
+     "sha256": "e1965c96f39480461b51305ee6d6fe08d2e85ca69b1ba6ab60f5c624a4cbcf3a"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-31-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-31-u7/out.7.0.safetensors",
+     "sha256": "8defb03721ee52df7da60a5793bc3c1cbb6d311faca0d8fc60317cd61798165b"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-31-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-31-u8/out.8.0.safetensors",
+     "sha256": "b61ee6c1fb6a9cefb21f964a2caba92299492e50cd114c36a8a91c54c35bfb31"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-32-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-32-u5/out.5.0.safetensors",
+     "sha256": "00e083d05aad0435b5e7984405d473aca0c3df4cad406d82c80f873a74e94d1c"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-32-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-32-u6/out.6.0.safetensors",
+     "sha256": "b7c8fd6545b898ec0cf2dc4c77d41d0ff0f54a23f6e7f0ab1ad4761c44edf8be"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-32-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-32-u7/out.7.0.safetensors",
+     "sha256": "c2c0a41ed509281ef9b1eefb2f9246bd82521381e53d74c467bb2fb48e7af7ef"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-32-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-32-u8/out.8.0.safetensors",
+     "sha256": "8849ef773b68928b726c5e2e0769afc2e9cd6657ba019c49dc31c178b8b33179"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-33-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-33-u5/out.5.0.safetensors",
+     "sha256": "ce4a4ceaaba0624e597e4eefb8cdbaa5b421fa2437137f315cdf15dceb03a9a9"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-33-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-33-u6/out.6.0.safetensors",
+     "sha256": "31cf80f744b91feeaf8390353e01447da08bc0d41f5cab8590a75e20021b82ba"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-33-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-33-u7/out.7.0.safetensors",
+     "sha256": "8200e71ac7cde1b3356629e827de64ac61efe31ce6b18267f7df16a8e72fe1b6"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-33-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-33-u8/out.8.0.safetensors",
+     "sha256": "2e71245d900d350b4d9ca27d08eb21330efc0a16824b83db9fddb73a00ee9ce4"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-34-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-34-u5/out.5.0.safetensors",
+     "sha256": "a9f48c5c4c7c7f0081ccbdb5dd515dbbf1406295a65c6c6c69bf331e9823a703"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-34-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-34-u6/out.6.0.safetensors",
+     "sha256": "95c31eefe0576897ebf3079c7d1faa02733818ff9f36500c2f7253e5313ee0e6"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-34-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-34-u7/out.7.0.safetensors",
+     "sha256": "9e150e71e652c96c9d17dd122cbad9afa74fbe1ce299290d6abc793ab596935f"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-34-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-34-u8/out.8.0.safetensors",
+     "sha256": "19fb4f47598278cdaf5d9f46aab806908de41f9bbdda11bbd6b70e9db76eddab"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-35-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-35-u5/out.5.0.safetensors",
+     "sha256": "cfa4492cc90d416392d4bc1ebd2f6aa3bbcd1aaa30db80adb68d37b31a89e5f7"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-35-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-35-u6/out.6.0.safetensors",
+     "sha256": "7e4a5686e53ce69fb8b319a0cdc8451abbbf4b3c381897585c05edf6394ad5b0"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-35-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-35-u7/out.7.0.safetensors",
+     "sha256": "e3121cee89a96728ae5a50a13b326c71e261725d7844363b998abe510ba43d52"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-35-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-35-u8/out.8.0.safetensors",
+     "sha256": "25b0efaa53bf99972f868701849d42693f6a9e7cdb542f85a6101ce9ecddd300"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-36-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-36-u5/out.5.0.safetensors",
+     "sha256": "f25a64719c7190e2756b30b76d5caabacfed5b7ba7ac6265e890abf33c3b38c3"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-36-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-36-u6/out.6.0.safetensors",
+     "sha256": "f3ef3cd9a73cc3e9a2bbe2fe80f2b7ab1a20b601db3542816945d84b76611df1"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-36-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-36-u7/out.7.0.safetensors",
+     "sha256": "6bf8a0b0aae1dd5313497a94186d984bd9e2669b5d03e92e2e4011292b521021"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-36-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-36-u8/out.8.0.safetensors",
+     "sha256": "f94eb4da60fff01761b136f32e221672aef3616023fcc1b4d659fcd80aebe818"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-37-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-37-u5/out.5.0.safetensors",
+     "sha256": "f56e72796565aa4547d2d062f6d6d50dfe86bf7d8c39c93dee5ffd7cb89ce6d5"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-37-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-37-u6/out.6.0.safetensors",
+     "sha256": "f01621bfcff3e86c268ab967ac8c694536eb89bfae4d5ff18a385cf131fbbe68"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-37-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-37-u7/out.7.0.safetensors",
+     "sha256": "134efeeb47bccd90b91e2d7b523581b37d965df146286055549cb86412c8b733"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-37-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-37-u8/out.8.0.safetensors",
+     "sha256": "b2659169fdc2c453aebfd2f7e788d8dad725128d81ef2921d5589de9b486942e"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-38-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-38-u5/out.5.0.safetensors",
+     "sha256": "bfaade8053e5abe058f1e4739cc9d4fc198e193dae11d0b87654240e20d4c0e3"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-38-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-38-u6/out.6.0.safetensors",
+     "sha256": "4810892da9eb877e21764f3593c0a21c332d4938390d450c5f209d1d0d0935dd"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-38-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-38-u7/out.7.0.safetensors",
+     "sha256": "a063a44945999e1389f04479e4be1343aa4126b8a017206b518d9e488e21a861"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-38-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-38-u8/out.8.0.safetensors",
+     "sha256": "311ed25b73d23062e75c97de6cc87f34a6213731c8ff290d3633215e42e7616d"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-39-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-39-u5/out.5.0.safetensors",
+     "sha256": "0821036e8754d5fff50c2f0cdee24c2d7e693baa2c3d330df4de422dad3d30dc"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-39-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-39-u6/out.6.0.safetensors",
+     "sha256": "994063e210c88cb8e7e82f4dac9fc3f423eba84ce9f6d157d17a9b0b80f32c55"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-39-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-39-u7/out.7.0.safetensors",
+     "sha256": "5f0cbcf0b595c3b4c5ca54da6f3e09c3d00f58fb8e4c4ef506715c53225ef583"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-39-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-39-u8/out.8.0.safetensors",
+     "sha256": "4ba4477ca28d1472f9b969685509b902c5f88b93d50a66467a5d4c140212bebd"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-40-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-40-u5/out.5.0.safetensors",
+     "sha256": "77af831a871604bf6e733fd87eff25881ec9a967d2ce9794403e2c5e63db4871"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-40-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-40-u6/out.6.0.safetensors",
+     "sha256": "91cfa126eb3bb3cb02409b2c76761b1646a8a2b2cf94f097485f41f86878c462"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-40-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-40-u7/out.7.0.safetensors",
+     "sha256": "1adc0e225b2a42fceb4295172bda8a4c21c88741055fb04eab49425d17a1d4e8"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-40-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-40-u8/out.8.0.safetensors",
+     "sha256": "cca4da78e6920c31e7a561204fd945dab6ba85329310917902fa41d3b4499851"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-41-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-41-u5/out.5.0.safetensors",
+     "sha256": "6615f3a9594553f38f6ad434ca0aac8386dccf4659bdd600fbd0669dd25e3d60"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-41-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-41-u6/out.6.0.safetensors",
+     "sha256": "d9f17c28c4a030faf89cf73624daecf22bbf9f25a9533891e5df63db2052388b"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-41-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-41-u7/out.7.0.safetensors",
+     "sha256": "15c8a4d630bd854d704a4ce7ad9de4a68b4be91812e6794f94a4e6d7c4176b3d"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-41-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-41-u8/out.8.0.safetensors",
+     "sha256": "77ec1c361b5fd3bd0bbf18edd60109b6e2be5e1673e52ca5e3ff95dfe2b2da50"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-42-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-42-u5/out.5.0.safetensors",
+     "sha256": "e5ecd88ce4a184bed1a579303a2670a9764c398b93aec4dc957f2a903fb67f32"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-42-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-42-u6/out.6.0.safetensors",
+     "sha256": "9268be70b5469544f0fc1219ae494cee90718a87d7dd7f2ae4e2b133f23f5839"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-42-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-42-u7/out.7.0.safetensors",
+     "sha256": "f915bf9e885653602e8297d4c89b434b251631465c328b84c336a1baff67e686"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-42-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-42-u8/out.8.0.safetensors",
+     "sha256": "00681bb94302a88821bdd46cefce1835a7ed3e9e733cfe5a5d06cc1a1311e844"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-43-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-43-u5/out.5.0.safetensors",
+     "sha256": "0268961b508b68439a4f533702d6c7ca6827606196a5cb605c8c0846047f88ba"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-43-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-43-u6/out.6.0.safetensors",
+     "sha256": "4af57a6ee6ae189a9e3aafca92dd1140c005aa23beda9a9447da4293af4d4f7d"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-43-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-43-u7/out.7.0.safetensors",
+     "sha256": "0df040f81149d5d7fddbd506f1b757af72e1068c20b1e296ef7e582f80b08d9c"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-43-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-43-u8/out.8.0.safetensors",
+     "sha256": "1e40bfe8d8bb0b646b988504c1959903fa9a604ec5ccd3c3aeccab9a5a9c29d2"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-44-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-44-u5/out.5.0.safetensors",
+     "sha256": "c254d529d7130a7bfa264b1d4b558e582b0d18f5957d2b4b1a94bcfba4438437"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-44-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-44-u6/out.6.0.safetensors",
+     "sha256": "2922015331c85e932dbc1ffb42806cf07f761e6d9bad3ceaa9450d6e2c8ff4fd"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-44-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-44-u7/out.7.0.safetensors",
+     "sha256": "62762bd321f4fa00b2d9f579fefe4181eacddd812313216c28008d13fbc27292"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-44-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-44-u8/out.8.0.safetensors",
+     "sha256": "3aae02dcc52a182f87bb70ea86661976281241f7c65a154f332e4202c16eb145"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-45-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-45-u5/out.5.0.safetensors",
+     "sha256": "5786c6c437c4e58944bc3674b4399ebcf0d9ef9c495df28c06396d700f6c0f17"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-45-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-45-u6/out.6.0.safetensors",
+     "sha256": "c963be4ad2984e28ced66e52197fed2f251058875e8e482eb45054fc549376b6"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-45-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-45-u7/out.7.0.safetensors",
+     "sha256": "3a089e1a85d975e341e9539a53fd671ace7cc83815ef1c07250c45234d164a5f"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-45-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-45-u8/out.8.0.safetensors",
+     "sha256": "50df8f7880cd6bc24b6f1ad9699fe248e98832e74210edb9a32d2e2fe3b024a2"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-46-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-46-u5/out.5.0.safetensors",
+     "sha256": "a78dd9aaf6f8956310790272e636099424b77d02935961ad8bc253b893bc191f"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-46-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-46-u6/out.6.0.safetensors",
+     "sha256": "04e93af10280aaecd18a1460721e4e8da7f1829845f11fd421168d16e17d1bf2"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-46-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-46-u7/out.7.0.safetensors",
+     "sha256": "0e15fbb493e97e3417a75cfa202c14dc89b3276ae6eed2b65d96fd9b61345637"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-46-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-46-u8/out.8.0.safetensors",
+     "sha256": "af0f9135b40fc3a20465f969c9c87d6c7a9396ddb85bfa9716f2fe069b8f6ecb"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-47-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-47-u5/out.5.0.safetensors",
+     "sha256": "4c3f353944dcb3b937c5b99ffc4ae7dc36a16320212877cdd65d1a918879cebf"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-47-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-47-u6/out.6.0.safetensors",
+     "sha256": "25a1a79b5711bf9e0e654a0a9d04798b2f2c7c4d7a3d59f23895ca47df7b661b"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-47-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-47-u7/out.7.0.safetensors",
+     "sha256": "80ef77ac7fbcc71452c2c63fd24e935d1f98312452e3e543d69d1485e9b59dd8"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-47-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-47-u8/out.8.0.safetensors",
+     "sha256": "8202fdedc4ccab1ccdcae960497bb73b84b6791a1e7e247664a6313c65ffade7"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-48-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-48-u5/out.5.0.safetensors",
+     "sha256": "4ac58f6ca1ac4cade7b40496c3f1747a370b1e4477269f11b5b6291ca4395d65"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-48-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-48-u6/out.6.0.safetensors",
+     "sha256": "f3110a224a80f582efae7e36aaa10e42d38b3e917e95f9e966e55d74e665d058"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-48-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-48-u7/out.7.0.safetensors",
+     "sha256": "94263b9d757c0ea78ae8323865c300ea695b0cf147245a6c3b32f0b571b551bc"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-48-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-48-u8/out.8.0.safetensors",
+     "sha256": "6049cacc19f3018c7063ff385526246d5becee0377f3333611fcb0da0346125a"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-49-u5",
+   "unit": [
+    "5"
+   ],
+   "node_types": [
+    "EmptyLatentImage"
+   ],
+   "outputs": {
+    "out.5.0": {
+     "file": "outputs/hv-W1-49-u5/out.5.0.safetensors",
+     "sha256": "53a45297c7bc1420803006724c1962c69fe590f6ede281036c67c0b0ea30dd08"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-49-u6",
+   "unit": [
+    "6"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.6.0": {
+     "file": "outputs/hv-W1-49-u6/out.6.0.safetensors",
+     "sha256": "67a12883cd5e004530ecfc9634bc715b9aef8df29bffe8085791a55b18fa53e9"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-49-u7",
+   "unit": [
+    "7"
+   ],
+   "node_types": [
+    "CLIPTextEncode"
+   ],
+   "outputs": {
+    "out.7.0": {
+     "file": "outputs/hv-W1-49-u7/out.7.0.safetensors",
+     "sha256": "3c068240d3e7bd291a18708154ee2047a921d81c050eade5f2f136508fd14048"
+    }
+   }
+  },
+  {
+   "job_id": "hv-W1-49-u8",
+   "unit": [
+    "8"
+   ],
+   "node_types": [
+    "VAEDecode"
+   ],
+   "outputs": {
+    "out.8.0": {
+     "file": "outputs/hv-W1-49-u8/out.8.0.safetensors",
+     "sha256": "68d99ab148d714cc8809b48cd15cbb6ea4085d52a24a7553bffe5d7f1884c3b3"
+    }
+   }
+  }
+ ]
+}

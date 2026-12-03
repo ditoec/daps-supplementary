@@ -1,0 +1,82 @@
+order: ['d3-w2-c12-d-ver', 'd3-w4-c12-d', 'd3-w4-c12-d-res', 'd3-w2-c12-p0', 'd3-w4-c12-p0', 'd3-w4-c12-p4', 'd3-w2-c12-p4', 'd3-w4-c12-d-ver', 'd3-w2-c12-d-res', 'd3-w2-c12-d']
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-w2-c12-d-ver j11-00000 done 27.140841786284 6
+d3-w2-c12-d-ver j11-00001 done 23.790443446021527 6
+d3-w2-c12-d-ver j11-00002 done 23.853801474906504 6
+d3-w2-c12-d-ver j11-00003 done 23.76452468102798 6
+d3-w2-c12-d-ver j11-00004 done 23.707724462263286 6
+run: /runs/20261201-wpD3-d3-w2-c12-d-ver-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-w4-c12-d j11-00000 done 96.35706723993644 5
+d3-w4-c12-d j11-00001 done 91.1245588529855 5
+d3-w4-c12-d j11-00002 done 92.08666398376226 5
+d3-w4-c12-d j11-00003 done 91.4992521489039 5
+d3-w4-c12-d j11-00004 done 91.39172148285434 5
+run: /runs/20261201-wpD3-d3-w4-c12-d-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-w4-c12-d-res j11-00000 done 93.10491034807637 5
+d3-w4-c12-d-res j11-00001 done 92.0257717659697 5
+d3-w4-c12-d-res j11-00002 done 93.22803161665797 5
+d3-w4-c12-d-res j11-00003 done 91.85287663759664 5
+d3-w4-c12-d-res j11-00004 done 91.46703879721463 5
+run: /runs/20261201-wpD3-d3-w4-c12-d-res-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-w2-c12-p0 j11-00000 done 27.496809725649655 1
+d3-w2-c12-p0 j11-00001 done 25.20128481462598 1
+d3-w2-c12-p0 j11-00002 done 25.105752886272967 1
+d3-w2-c12-p0 j11-00003 done 25.37182422587648 1
+d3-w2-c12-p0 j11-00004 done 25.00959542300552 1
+run: /runs/20261201-wpD3-d3-w2-c12-p0-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-w4-c12-p0 j11-00000 done 92.68541435571387 1
+d3-w4-c12-p0 j11-00001 done 90.96091767214239 1
+d3-w4-c12-p0 j11-00002 done 91.3716678628698 1
+d3-w4-c12-p0 j11-00003 done 90.96375210676342 1
+d3-w4-c12-p0 j11-00004 done 90.70317708002403 1
+run: /runs/20261201-wpD3-d3-w4-c12-p0-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-w4-c12-p4 j11-00000 done 92.6031818781048 5
+d3-w4-c12-p4 j11-00001 done 92.6156728551723 5
+d3-w4-c12-p4 j11-00002 done 92.54742478020489 5
+d3-w4-c12-p4 j11-00003 done 93.20214965008199 5
+d3-w4-c12-p4 j11-00004 done 92.69190885312855 5
+run: /runs/20261201-wpD3-d3-w4-c12-p4-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-w2-c12-p4 j11-00000 done 26.546026288997382 5
+d3-w2-c12-p4 j11-00001 done 25.41946945898235 5
+d3-w2-c12-p4 j11-00002 done 25.33713748306036 5
+d3-w2-c12-p4 j11-00003 done 25.53695821808651 5
+d3-w2-c12-p4 j11-00004 done 25.498849062249064 5
+run: /runs/20261201-wpD3-d3-w2-c12-p4-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-w4-c12-d-ver j11-00000 done 91.74221776425838 5
+d3-w4-c12-d-ver j11-00001 done 91.04851943394169 5
+d3-w4-c12-d-ver j11-00002 done 91.8845458603464 5
+d3-w4-c12-d-ver j11-00003 done 91.78907600603998 5
+d3-w4-c12-d-ver j11-00004 done 91.43829873483628 5
+run: /runs/20261201-wpD3-d3-w4-c12-d-ver-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-w2-c12-d-res j11-00000 done 26.349227426107973 5
+d3-w2-c12-d-res j11-00001 done 25.038911062758416 5
+d3-w2-c12-d-res j11-00002 done 25.156118175014853 5
+d3-w2-c12-d-res j11-00003 done 25.271623946726322 5
+d3-w2-c12-d-res j11-00004 done 25.32607904775068 5
+run: /runs/20261201-wpD3-d3-w2-c12-d-res-01
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+d3-w2-c12-d j11-00000 done 26.528966109268367 6
+d3-w2-c12-d j11-00001 done 23.96718239877373 6
+d3-w2-c12-d j11-00002 done 23.98640885995701 6
+d3-w2-c12-d j11-00003 done 23.829406247939914 6
+d3-w2-c12-d j11-00004 done 23.684898670762777 6
+run: /runs/20261201-wpD3-d3-w2-c12-d-01
+{"runs": ["20261201-wpD3-d3-w2-c12-d-ver-01", "20261201-wpD3-d3-w4-c12-d-01", "20261201-wpD3-d3-w4-c12-d-res-01", "20261201-wpD3-d3-w2-c12-p0-01", "20261201-wpD3-d3-w4-c12-p0-01", "20261201-wpD3-d3-w4-c12-p4-01", "20261201-wpD3-d3-w2-c12-p4-01", "20261201-wpD3-d3-w4-c12-d-ver-01", "20261201-wpD3-d3-w2-c12-d-res-01", "20261201-wpD3-d3-w2-c12-d-01"]}

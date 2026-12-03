@@ -1,0 +1,205 @@
+{
+ "purpose": "wpD3 compressed testbed grid (freeze_wpD.json grids.wpD3_testbed), block: worker cap 24 GB; test split; order randomized within the block, seed 20261201",
+ "cells": [
+  {
+   "name": "d3-w1-c24-p0",
+   "workflow": "W1",
+   "policy": "P0",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w1-c24-p4",
+   "workflow": "W1",
+   "policy": "P4",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w1-c24-d",
+   "workflow": "W1",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w1-c24-d-res",
+   "workflow": "W1",
+   "policy": "D-res",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w1-c24-d-ver",
+   "workflow": "W1",
+   "policy": "D-ver",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w2-c24-p0",
+   "workflow": "W2",
+   "policy": "P0",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w2-c24-p4",
+   "workflow": "W2",
+   "policy": "P4",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w2-c24-d",
+   "workflow": "W2",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w2-c24-d-res",
+   "workflow": "W2",
+   "policy": "D-res",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w2-c24-d-ver",
+   "workflow": "W2",
+   "policy": "D-ver",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w3-c24-p0",
+   "workflow": "W3",
+   "policy": "P0",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w3-c24-p4",
+   "workflow": "W3",
+   "policy": "P4",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w3-c24-d",
+   "workflow": "W3",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w3-c24-d-res",
+   "workflow": "W3",
+   "policy": "D-res",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w3-c24-d-ver",
+   "workflow": "W3",
+   "policy": "D-ver",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w4-c24-p0",
+   "workflow": "W4",
+   "policy": "P0",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w4-c24-p4",
+   "workflow": "W4",
+   "policy": "P4",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w4-c24-d",
+   "workflow": "W4",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w4-c24-d-res",
+   "workflow": "W4",
+   "policy": "D-res",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w4-c24-d-ver",
+   "workflow": "W4",
+   "policy": "D-ver",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w5-c24-p0",
+   "workflow": "W5",
+   "policy": "P0",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w5-c24-p4",
+   "workflow": "W5",
+   "policy": "P4",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w5-c24-d",
+   "workflow": "W5",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w5-c24-d-res",
+   "workflow": "W5",
+   "policy": "D-res",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  },
+  {
+   "name": "d3-w5-c24-d-ver",
+   "workflow": "W5",
+   "policy": "D-ver",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 24,
+   "reps": 5
+  }
+ ]
+}

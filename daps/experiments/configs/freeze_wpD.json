@@ -1,0 +1,94 @@
+{
+ "schema": "daps.freeze/v1",
+ "frozen": true,
+ "frozen_utc": "2026-12-01T04:13:20Z",
+ "frozen_by": "Claude (DAPS assistant) on the explicit approval of the operator (Ekki Rinaldi), in place of the paper author (Anjas Maradita), under a 10-hour compressed schedule; to be reviewed by the paper author. Stated in the paper.",
+ "basis": "Pre-freeze runs only (calibration prompts): honest variation unit to unit on six DGX Sparks (W1-W5) and across GPU generations (RTX 3090/4090/5090 vs GB10, RunPod passes 1-2), profiles, memory-cap check, L1-S sharing, Devnet settlement. docs/ops/LOG.md 2026-11-30 to 2026-12-01; docs/ops/2026-12-01-gd2-prep/.",
+ "splits": {
+  "calibration": {"file": "artifact/experiments/configs/prompts_cal.txt", "sha256": "1ced383d74d80225262279dff15db5982dd9241829e598d58efb66915b068b34", "n": 400},
+  "dev": {"file": "artifact/experiments/configs/prompts_dev.txt", "sha256": "01548d99259781bb0cae4ef02802f55afa2eb7e5c456cce80190da7b6ac8c646", "n": 200},
+  "test": {"file": "artifact/experiments/configs/prompts_test.txt", "sha256": "01bfcdb85c8ae32a4f926ab882addd6f502feb5bb2667a0c510e9e6c4915d51a", "n": 400},
+  "confirmatory": {"file": "artifact/experiments/configs/prompts_confirm200.txt", "sha256": "e8c1c4e649ba114f67eb9ed5d98c9b07d43150ca740e6f89b9d15b1cea41ec83", "n": 200},
+  "rule": "The test split is used only after this file is hashed; the confirmatory split only for the confirmatory run. Calibration and dev results stay exploratory."
+ },
+ "checks": {
+  "EmptyLatentImage": {"mode": "exact"},
+  "EmptySD3LatentImage": {"mode": "exact"},
+  "EmptyImage": {"mode": "exact"},
+  "ImageCompositeMasked": {"mode": "exact"},
+  "Canny": {"mode": "exact"},
+  "LatentUpscaleBy": {"mode": "exact"},
+  "LoadImage": {"mode": "exact"},
+  "CLIPTextEncode": {"mode": "tolerance", "metric": "rel_l2", "threshold": 0.0005},
+  "CLIPTextEncodeSDXLRefiner": {"mode": "tolerance", "metric": "rel_l2", "threshold": 0.0005},
+  "VAEDecode": {"mode": "tolerance", "metric": "psnr", "threshold": 40.0},
+  "ImageUpscaleWithModel": {"mode": "tolerance", "metric": "psnr", "threshold": 45.0},
+  "KSampler": {"mode": "exact"},
+  "ControlNetApplyAdvanced": {"mode": "inherit"},
+  "SaveImage": {"mode": "inherit"}
+ },
+ "checks_rationale": {
+  "exact": "Bitwise equal in every honest comparison, unit to unit (six Sparks) and across generations (21 device pairs): EmptyLatentImage 500/500, EmptySD3LatentImage 120/120, EmptyImage 40/40, ImageCompositeMasked 160/160, Canny 40/40, LatentUpscaleBy 40/40, LoadImage 80/80.",
+  "CLIPTextEncode": "Never bitwise equal across generations (0/1120); worst honest relative L2 8.2e-5 (cosine >= 0.9999999969). Threshold 5e-4, about 6x the worst honest value.",
+  "CLIPTextEncodeSDXLRefiner": "0/300 bitwise across generations; worst honest relative L2 3.3e-6. Same threshold as the text encoders (5e-4).",
+  "VAEDecode": "0/620 bitwise across generations; worst honest PSNR 48.0 dB (Ampere/Ada vs GB10; 73-77 dB between the two Blackwell devices). Threshold 40 dB (8 dB below the worst honest).",
+  "ImageUpscaleWithModel": "8/40 bitwise (GB10 vs RTX 5090); worst honest PSNR 54.7 dB. Threshold 45 dB.",
+  "KSampler": "Plain KSampler (W2 refiner stage, W4 hires pass, W5 FLUX) has no trajectory, so the ESJ check does not apply; its honest cross-generation variation was not measured. It is checked exact, and only by a verifier of the same device class (calibrated_pairs below), where re-execution is bitwise (L1/L1-S results). Sub-jobs whose provider class has no same-class verifier are not verified at this node (reported).",
+  "KSamplerTrajectory": "Sampler sub-jobs with trajectories are verified with the ESJ check at the ESJ frozen thresholds (sampler_checks).",
+  "ControlNetApplyAdvanced": "Co-located with its sampler (one placement unit); covered by the sampler check.",
+  "SaveImage": "Output node; covered by the upstream decode check."
+ },
+ "sampler_checks": {"esj_thresholds": "artifact/experiments/configs/thresholds_v2_sdxl_euler.json", "sha256": "d62ea967f940000dd861159d6b75dc1919599a1a3e9f917c1d8eef7a8a99f0c0"},
+ "verification": {
+  "calibrated_pairs": [["spark", "spark"], ["rtx3090", "spark"], ["rtx4090", "spark"], ["rtx5090", "spark"], ["spark", "rtx4090"], ["rtx3090", "rtx4090"], ["rtx5090", "rtx4090"]],
+  "same_class_only_for": ["KSampler"],
+  "sampling_rate": {"sampler": 0.1, "default": 0.1},
+  "attack_study_sampling_rate": 1.0
+ },
+ "hypotheses": {
+  "H1": {"test": "W1: best single provider vs best split plan, makespan", "support_if": "split makespan not lower than single-provider makespan by more than 5 %"},
+  "H2": {"test": "W2/W4 at 12-16 GB caps, W5 at 24 GB: share of demand served and makespan, D vs P0 (whole workflow with ComfyUI offloading)", "support_if": "D serves at least 10 percentage points more requests within the latency bound, or cuts median makespan by at least 10 %"},
+  "H3": {"test": "W1/W3 under load: throughput P0/P1 vs D", "support_if": "whole-job dispatch throughput >= 95 % of D's"},
+  "H4": {"test": "D vs D-res: total model-load time", "support_if": "D reduces total model-load time by at least 10 %"},
+  "H5": {"test": "honest cross-generation variation of non-sampler nodes", "support_if": "at least one non-sampler node type is not bitwise equal across generations in the test-split honest controls"},
+  "H6": {"test": "attack study at the frozen checks", "support_if": "sensitivity >= 0.9 (Wilson lower bound reported) for AD1-AD5, AD6, AD7, AD9; honest false rejection, split, <= unsplit + 0.02; AD8 reported separately"},
+  "H7": {"test": "D vs D-ver and D-set: makespan cost of verification and settlement terms", "support_if": "the makespan cost is <= 5 % of median makespan while the H2 gain exceeds it"},
+  "H8": {"test": "simulator, availability traces: D vs D-avail", "support_if": "D reduces work lost by at least 10 %; every finished honest sub-job is paid in full (testbed reclaim runs)"},
+  "H9": {"test": "owner reclaim on the Sparks", "support_if": "time-to-yield p95 <= 10 s from the owner's return"},
+  "H10": {"test": "sharing M1/M3 vs M0", "support_if": "g_m > 1 for M1 and M3; E_m > 1 with the measured L1-S variation (M1 bitwise equal; M3 PSNR median 36-38 dB)"}
+ },
+ "simulator_acceptance": {"median_makespan_error": 0.10, "p90_makespan_error": 0.20, "best_policy_agreement_min": 18, "of_configs": 20, "below": "simulator-only results reported as indicative", "above": "simulator-only results shown only as sensitivity"},
+ "grids": {
+  "wpD3_testbed": {
+   "pool": "Sparks 3-6 over the 200 Gb fabric (Sparks 1-2 through SSH tunnels when used); one worker per Spark",
+   "workflows": ["W1", "W2", "W3", "W4", "W5"],
+   "policies": ["P0", "P4", "D", "D-res", "D-ver"],
+   "caps_gb": {"W1": [24], "W3": [24], "W2": [12, 24], "W4": [12, 24], "W5": [24, 32]},
+   "link_profiles": ["home100m40ms"],
+   "load": "one request at a time (low)",
+   "repetitions": 5,
+   "prompts": "test",
+   "order": "randomized within blocks, seed 20261201",
+   "reclaim": {"workflow": "W4", "points": ["mid-sampler", "mid-VAE", "mid-upscale"], "repetitions": 5},
+   "sharing": {"workflow": "W1", "modes": ["M0", "M1x2", "M1x3", "M3x2"], "repetitions": 5}
+  },
+  "wpD4_attacks": {
+   "attacks": ["AD1", "AD2", "AD3", "AD4", "AD5", "AD6", "AD7", "AD8", "AD9"],
+   "jobs_per_attack": 20,
+   "honest_controls": {"split": 20, "unsplit": 20},
+   "prompts": "test",
+   "verifier": "a different Spark from the provider (same device class), checks at this file's thresholds; labels never reach the verifier",
+   "escrow_end_to_end": {"workflows": ["W2", "W4"], "honest_jobs": 5, "attacked_jobs": 5, "cluster": "devnet"}
+  },
+  "wpD5_simulator": {
+   "pools": [6, 12, 32],
+   "device_mix": "RTX 3090 / 4090 / 5090 / GB10 in equal shares, profiles from the RunPod passes and the Sparks",
+   "policies": ["P0", "P1", "P2", "P3", "P4", "P5", "D", "D-res", "D-link", "D-ver", "D-set", "D-avail", "D-part"],
+   "availability": ["none", "trace"],
+   "repetitions": 50
+  }
+ },
+ "attack_list_final": ["AD1", "AD2", "AD3", "AD4", "AD5", "AD6", "AD7", "AD8", "AD9"],
+ "confirmatory": {"hypotheses": ["H2", "H6", "H7"], "prompts": "confirmatory", "request_trace_seed": 20261202, "repetitions": 5},
+ "compression_note": "Repetitions compressed by operator decision (2026-12-01 04:35 UTC): testbed 5 per cell (plan 30), attacks 20 jobs (plan 100), simulator 50 (plan 200). Effect-size thresholds were set without a pilot (pilot runs in parallel and is used only for sizing)."
+}

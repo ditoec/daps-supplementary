@@ -1,0 +1,1 @@
+Not a result. The W4 replay on the rtx5090 pod failed (rc 1) when the 80 GB container disk filled (8192² W4 outputs beside 50 GB of models), so no outputs index was written and no W4 cross-generation pair exists for this card. See docs/ops/LOG.md, 2026-12-01 00:10 UTC.

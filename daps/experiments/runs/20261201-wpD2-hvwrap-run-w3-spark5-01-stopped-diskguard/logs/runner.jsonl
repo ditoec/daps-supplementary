@@ -1,0 +1,2 @@
+{"event": "started", "container": "9334621b0f92", "attempt": 1, "mem_available_gb": 48.7, "time": "2026-12-01T01:52:16+0700"}
+{"event": "stopped_by_guard", "stops": 1, "mem_available_gb": 44.6, "disk_free_gb": 199.3, "time": "2026-12-01T01:55:27+0700"}

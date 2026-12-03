@@ -1,0 +1,100 @@
+{
+ "source": "experiments/analysis/attacks_nodes.json",
+ "rows": [
+  {
+   "attack": "AD9",
+   "workflow": "W1",
+   "n": 20,
+   "detected": 20,
+   "sensitivity": 1.0,
+   "ci_lo": 0.8388748419471806,
+   "ci_hi": 1.0
+  },
+  {
+   "attack": "AD8",
+   "workflow": "W1",
+   "n": 20,
+   "detected": 0,
+   "sensitivity": 0.0,
+   "ci_lo": 0.0,
+   "ci_hi": 0.16112515805281938
+  },
+  {
+   "attack": "AD7",
+   "workflow": "W1",
+   "n": 20,
+   "detected": 20,
+   "sensitivity": 1.0,
+   "ci_lo": 0.8388748419471806,
+   "ci_hi": 1.0
+  },
+  {
+   "attack": "AD6",
+   "workflow": "W1",
+   "n": 20,
+   "detected": 20,
+   "sensitivity": 1.0,
+   "ci_lo": 0.8388748419471806,
+   "ci_hi": 1.0
+  },
+  {
+   "attack": "AD5",
+   "workflow": "W2",
+   "n": 20,
+   "detected": 20,
+   "sensitivity": 1.0,
+   "ci_lo": 0.8388748419471806,
+   "ci_hi": 1.0
+  },
+  {
+   "attack": "AD4",
+   "workflow": "W4",
+   "n": 20,
+   "detected": 20,
+   "sensitivity": 1.0,
+   "ci_lo": 0.8388748419471806,
+   "ci_hi": 1.0
+  },
+  {
+   "attack": "AD3",
+   "workflow": "W4",
+   "n": 20,
+   "detected": 20,
+   "sensitivity": 1.0,
+   "ci_lo": 0.8388748419471806,
+   "ci_hi": 1.0
+  },
+  {
+   "attack": "AD2",
+   "workflow": "W4",
+   "n": 20,
+   "detected": 20,
+   "sensitivity": 1.0,
+   "ci_lo": 0.8388748419471806,
+   "ci_hi": 1.0
+  },
+  {
+   "attack": "AD1",
+   "workflow": "W1",
+   "n": 20,
+   "detected": 20,
+   "sensitivity": 1.0,
+   "ci_lo": 0.8388748419471806,
+   "ci_hi": 1.0
+  }
+ ],
+ "fpr": {
+  "split": 0.0,
+  "split_ci": [
+   0.0,
+   0.02344619517150519
+  ],
+  "split_n": 160,
+  "unsplit": 0.0,
+  "unsplit_ci": [
+   0.0,
+   0.16112515805281938
+  ],
+  "unsplit_n": 20
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "note": "H2 extension (exploratory, DEV split, after the freeze; not part of the pre-registered grid). Block c12: planner cap 12 GB; the pods' workers run with the same emulated cap (c24: the natural 24 GB card). Closed loop, every cell starts cold. Frozen D and D-ver unchanged; D-cal is the post-freeze variant with measured overheads (dcal_params.json).",
+ "cells": [
+  {
+   "name": "h2x-w2-c12-p0",
+   "workflow": "W2",
+   "policy": "P0",
+   "link_profile": "fabric",
+   "reps": 10,
+   "mem_cap_gb": 12
+  },
+  {
+   "name": "h2x-w2-c12-d",
+   "workflow": "W2",
+   "policy": "D",
+   "link_profile": "fabric",
+   "reps": 10,
+   "mem_cap_gb": 12
+  },
+  {
+   "name": "h2x-w2-c12-dver",
+   "workflow": "W2",
+   "policy": "D-ver",
+   "link_profile": "fabric",
+   "reps": 10,
+   "mem_cap_gb": 12
+  },
+  {
+   "name": "h2x-w2-c12-dcal",
+   "workflow": "W2",
+   "policy": "D-cal",
+   "link_profile": "fabric",
+   "reps": 10,
+   "mem_cap_gb": 12
+  },
+  {
+   "name": "h2x-w4-c12-p0",
+   "workflow": "W4",
+   "policy": "P0",
+   "link_profile": "fabric",
+   "reps": 10,
+   "mem_cap_gb": 12
+  },
+  {
+   "name": "h2x-w4-c12-d",
+   "workflow": "W4",
+   "policy": "D",
+   "link_profile": "fabric",
+   "reps": 10,
+   "mem_cap_gb": 12
+  },
+  {
+   "name": "h2x-w4-c12-dver",
+   "workflow": "W4",
+   "policy": "D-ver",
+   "link_profile": "fabric",
+   "reps": 10,
+   "mem_cap_gb": 12
+  },
+  {
+   "name": "h2x-w4-c12-dcal",
+   "workflow": "W4",
+   "policy": "D-cal",
+   "link_profile": "fabric",
+   "reps": 10,
+   "mem_cap_gb": 12
+  }
+ ]
+}

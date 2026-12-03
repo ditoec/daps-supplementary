@@ -1,0 +1,12 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.13, pytest-9.2.0, pluggy-1.7.0 -- /opt/esj/venv-main/bin/python
+rootdir: /opt/esj/code/daps-ws/daps
+configfile: pyproject.toml
+plugins: anyio-4.16.0
+collecting ... collected 4 items / 2 deselected / 2 selected
+
+tests/integration/test_cut_bit_identical.py::test_no_cut_rewrite_gives_identical_image PASSED [ 50%]
+tests/integration/test_cut_bit_identical.py::test_w1_cut_sampler_vae_two_workers_identical_image PASSED [100%]
+
+------ generated xml file: /runs/20261130-wpD1-gpuit-spark4-01/junit.xml -------
+======================= 2 passed, 2 deselected in 11.19s =======================

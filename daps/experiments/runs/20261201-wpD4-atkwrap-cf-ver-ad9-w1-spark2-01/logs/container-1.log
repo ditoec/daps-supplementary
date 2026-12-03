@@ -1,0 +1,23 @@
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+verify ad-W1-c000-u6 fail
+verify ad-W1-c001-u6 fail
+verify ad-W1-c002-u6 fail
+verify ad-W1-c003-u6 fail
+verify ad-W1-c004-u6 fail
+verify ad-W1-c005-u6 fail
+verify ad-W1-c006-u6 fail
+verify ad-W1-c007-u6 fail
+verify ad-W1-c008-u6 fail
+verify ad-W1-c009-u6 fail
+verify ad-W1-c010-u6 fail
+verify ad-W1-c011-u6 fail
+verify ad-W1-c012-u6 fail
+verify ad-W1-c013-u6 fail
+verify ad-W1-c014-u6 fail
+verify ad-W1-c015-u6 fail
+verify ad-W1-c016-u6 fail
+verify ad-W1-c017-u6 fail
+verify ad-W1-c018-u6 fail
+verify ad-W1-c019-u6 fail
+run: /runs/20261201-wpD4-cf-ver-ad9-w1-spark2-01

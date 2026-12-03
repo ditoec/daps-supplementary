@@ -1,0 +1,2307 @@
+{
+ "workflow_id": "W2",
+ "seed": 0,
+ "whole": false,
+ "items": [
+  {
+   "prompt_index": 0,
+   "job": "W2-c000",
+   "subjob": "u10",
+   "job_id": "ad-W2-c000-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 0,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c000-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c000-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c000-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c000-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c000-u10/71af53481f347750.safetensors",
+     "sha256": "d70d411b409e6e9da8325616704680c86ec7593b5b4a1c0339996e7ecfdbc36d"
+    },
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c000-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "d80ef3a2fd6ff4ec323958491ce0e228c1a31706178d6007cb56b88672794954"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c000-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "a86e8d9add6d3af9d5fd04ceb843f098f10962aebe48ae75dc6a308a3aa163d3"
+    }
+   }
+  },
+  {
+   "prompt_index": 1,
+   "job": "W2-c001",
+   "subjob": "u10",
+   "job_id": "ad-W2-c001-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 1,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c001-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c001-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c001-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c001-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c001-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "dfae3c375b81aaed12a51a552668cb5f09062b9ef5fe14455d766b0a678e3e82"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c001-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "e023a928a3969f059ba86e0eee022c501353c99478073d07ea7d157c725ff201"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c001-u10/71af53481f347750.safetensors",
+     "sha256": "4ba7daafef35f1ebae0b58ed96086639ab12249be9a09205bf5d3dfc24a3329b"
+    }
+   }
+  },
+  {
+   "prompt_index": 2,
+   "job": "W2-c002",
+   "subjob": "u10",
+   "job_id": "ad-W2-c002-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 2,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c002-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c002-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c002-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c002-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c002-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "fc1067a57e488a47e05d3e29e4ff4dbfbe93961bce205518e080085fd8d683a6"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c002-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "f866fe7fb8a15bae1b4c019d72c2955ee5f0dd6fdc545cc13615337d96f71f23"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c002-u10/71af53481f347750.safetensors",
+     "sha256": "32ab3d5a473f6ca999b0331216899dd305655fff7034c590980f43f91605650a"
+    }
+   }
+  },
+  {
+   "prompt_index": 3,
+   "job": "W2-c003",
+   "subjob": "u10",
+   "job_id": "ad-W2-c003-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 3,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c003-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c003-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c003-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c003-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c003-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "8226f9fa2ecbb197e37461715858ae1d66e64e511f73cf7c8fd8818628cc840b"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c003-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "6d04333c3448b11f8a113dd91eca84963804bf169b26dfdf8fe65bf59b3ea179"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c003-u10/71af53481f347750.safetensors",
+     "sha256": "e150cad11d5d847c6dc8f1973432491b539ed181b890a56ce1ff205bd249b83a"
+    }
+   }
+  },
+  {
+   "prompt_index": 4,
+   "job": "W2-c004",
+   "subjob": "u10",
+   "job_id": "ad-W2-c004-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 4,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c004-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c004-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c004-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c004-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c004-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "c835836e32a1d1cd0d7d397125c230dfaea503b000508a88d616586019136ba8"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c004-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "a943e3a04fbf4874a036e6f3a060a0be21933d643e576c622ef69e0537364ccd"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c004-u10/71af53481f347750.safetensors",
+     "sha256": "6fd72fc5e70547ed4dc084b67f57f08fd86e365dfb472f81c4696f6825321a0f"
+    }
+   }
+  },
+  {
+   "prompt_index": 5,
+   "job": "W2-c005",
+   "subjob": "u10",
+   "job_id": "ad-W2-c005-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 5,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c005-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c005-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c005-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c005-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c005-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "661f4d86e1922277ddd8f4bf435b34fb4d0c73a125ac48003557fe95a4589c51"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c005-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "477b3cb7d864568f21d1e6efd9d458c13fd15accbaafc7d6723352496fc3abb6"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c005-u10/71af53481f347750.safetensors",
+     "sha256": "e622cfc5e8fd793226c03c354c6a3767f8ab211c69704bdf76bb00f36b0e3b9b"
+    }
+   }
+  },
+  {
+   "prompt_index": 6,
+   "job": "W2-c006",
+   "subjob": "u10",
+   "job_id": "ad-W2-c006-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 6,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c006-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c006-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c006-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c006-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c006-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "99fb7f1f6973c4e8be33cecca2c7381c0f4aa4999b2b86d6f24ac35c9b174398"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c006-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "0f4ac12e41b5a6c64253297dc1be978fa4b79decbfea1fe07273391d0fc58093"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c006-u10/71af53481f347750.safetensors",
+     "sha256": "5bcc2735b36abef81e3ac770ac89f0b7319ef6dc901c4f71a46b297284ad0c09"
+    }
+   }
+  },
+  {
+   "prompt_index": 7,
+   "job": "W2-c007",
+   "subjob": "u10",
+   "job_id": "ad-W2-c007-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 7,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c007-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c007-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c007-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c007-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c007-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "fbcf9cbee53f14bdbbe106372d8cd747a9657051c67823ba74416fd3df6d8e87"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c007-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "2fd4debcd0e0c003242146971cda812f819287d3f57211bb3794b6c2f7f65156"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c007-u10/71af53481f347750.safetensors",
+     "sha256": "4007218c8aaa494a00ca0e414ad2c1edd2f6ce6de6b7b877914b06c408215fb2"
+    }
+   }
+  },
+  {
+   "prompt_index": 8,
+   "job": "W2-c008",
+   "subjob": "u10",
+   "job_id": "ad-W2-c008-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 8,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c008-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c008-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c008-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c008-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c008-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "bc623d017d067c8fe19c6ac70510c770f08bcc32570df4c67ad0bdcdadf90a70"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c008-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "436571749a4b3136d81c569aa6b83ba5d9e81000788f608d9a7bb4563a16b6af"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c008-u10/71af53481f347750.safetensors",
+     "sha256": "4cf14ef0e4f2bbf597f167f4c1604f3f04d0178f651eadd65b5062b0199ba55c"
+    }
+   }
+  },
+  {
+   "prompt_index": 9,
+   "job": "W2-c009",
+   "subjob": "u10",
+   "job_id": "ad-W2-c009-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 9,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c009-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c009-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c009-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c009-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c009-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "57f46d290379aaf4bf42a5329b37a08658d39eb5d973a4bac6d41ca6f5748ea6"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c009-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "051a81c9f2ecd9937a9c143db72d8d7af6c954f2f47c42b297bb31842fe74272"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c009-u10/71af53481f347750.safetensors",
+     "sha256": "714f189be0b8d5217cac9afc60cfe3046a4c553be199f787d42ff43f8725fb81"
+    }
+   }
+  },
+  {
+   "prompt_index": 10,
+   "job": "W2-c010",
+   "subjob": "u10",
+   "job_id": "ad-W2-c010-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 10,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c010-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c010-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c010-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c010-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c010-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "21bc544356d48cf1440907c68f8a0aa2a65b0e741f622a573250d160e6db3784"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c010-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "09909d74f03114b0326bc59db4983db77cc0f2b31ae768e1666ef5fa6c2b2e03"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c010-u10/71af53481f347750.safetensors",
+     "sha256": "fc1d93bf241692154342fa8f9e954f954c9880dd6e0751553cef8ed94fa3b87a"
+    }
+   }
+  },
+  {
+   "prompt_index": 11,
+   "job": "W2-c011",
+   "subjob": "u10",
+   "job_id": "ad-W2-c011-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 11,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c011-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c011-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c011-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c011-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c011-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "72a33fb3089c68fadd5ee1b74fff3085d43daa9028edf5c2e96dff7a2d151956"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c011-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "afb7578281df90264b8e7fb9d1537514a0392e25caaa3796d6206fc792dfddc3"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c011-u10/71af53481f347750.safetensors",
+     "sha256": "c9f1e95a0a634165eaa66ab2aaf912c0084b3d05c1b054cef5b903d3fc7bab3a"
+    }
+   }
+  },
+  {
+   "prompt_index": 12,
+   "job": "W2-c012",
+   "subjob": "u10",
+   "job_id": "ad-W2-c012-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 12,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c012-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c012-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c012-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c012-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c012-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "a62cadb5046d49100636b9569d6c30857d07c7c94a39f306b1ceea6b9fc301b7"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c012-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "8edede1b8fc21c014f36b1275a1bb88da4e4be0df3c6d3825b5fd8865e28f610"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c012-u10/71af53481f347750.safetensors",
+     "sha256": "3e02619f3b72871c7245094aaf5c406908d5ca319e28fd519c6b4098fa8366e0"
+    }
+   }
+  },
+  {
+   "prompt_index": 13,
+   "job": "W2-c013",
+   "subjob": "u10",
+   "job_id": "ad-W2-c013-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 13,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c013-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c013-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c013-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c013-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c013-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "5a42f0078b45a48c175e0be8c34091e17b12b3365c288e3a36a695634a291087"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c013-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "2fb16886b63a69ac5b54c66ee5b845a784adcef4d2523c66764ef45ce25165a5"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c013-u10/71af53481f347750.safetensors",
+     "sha256": "ec2020a7109a72221b2104cab94ff87ba30f63af9d690cc1adb2d2ed35d0a54d"
+    }
+   }
+  },
+  {
+   "prompt_index": 14,
+   "job": "W2-c014",
+   "subjob": "u10",
+   "job_id": "ad-W2-c014-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 14,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c014-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c014-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c014-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c014-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c014-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "1d6b51eeda9c1b488acacd34387bf36af876428faccae5ecdd0ab045025f23a0"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c014-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "b12e7b58cc1ce1a8a3f82b4c1c0113a06ace7a9ebe6e986d1ada37a48fea0a9a"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c014-u10/71af53481f347750.safetensors",
+     "sha256": "90d80ebd149f983c9741e0a7cac7e432316bc5e24448de517a3faeb360a34eb4"
+    }
+   }
+  },
+  {
+   "prompt_index": 15,
+   "job": "W2-c015",
+   "subjob": "u10",
+   "job_id": "ad-W2-c015-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 15,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c015-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c015-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c015-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c015-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c015-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "38b7beabcfd7b1c727b1b1473e2d016493d3f25119e8f7375da95b9bf64a6fa6"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c015-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "b4e7422bdfc9fb2a4a4bc5d3c99cf91e23a9c9087ca94a1eeaa9697b195b15fc"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c015-u10/71af53481f347750.safetensors",
+     "sha256": "1dd8380c52417bb21556a59c57110caf873f363bcb31f4dc6075bbbd644f7f1b"
+    }
+   }
+  },
+  {
+   "prompt_index": 16,
+   "job": "W2-c016",
+   "subjob": "u10",
+   "job_id": "ad-W2-c016-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 16,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c016-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c016-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c016-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c016-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c016-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "1961bfa7b48b1a1ad3d7c6904d5d1538ab3aae226189479b1346ac8db094660a"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c016-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "d4a2ab105a1350f5a437786bb88ea77be804cb38a120863bc3cd12a34b5b1de5"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c016-u10/71af53481f347750.safetensors",
+     "sha256": "c38a9e090c5955b74f0ee65e7306a4b9d01a1cbbc62f7e37cc3eff309ac2487f"
+    }
+   }
+  },
+  {
+   "prompt_index": 17,
+   "job": "W2-c017",
+   "subjob": "u10",
+   "job_id": "ad-W2-c017-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 17,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c017-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c017-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c017-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c017-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c017-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "61521af77b3cce0beadd49a3dae82713c0b6f671ad526f184baa60984c86bbc7"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c017-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "7a82bff003e3c61128cfd8d516305e43030eef53e6cdc448714fd66bcdc22740"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c017-u10/71af53481f347750.safetensors",
+     "sha256": "0e60907fe4dd9a7bdf2a9ced8e7b918617609e945a34aca115adb87c7616b7fe"
+    }
+   }
+  },
+  {
+   "prompt_index": 18,
+   "job": "W2-c018",
+   "subjob": "u10",
+   "job_id": "ad-W2-c018-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 18,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c018-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c018-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c018-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c018-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c018-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "f3190a302f81b8594f66bee5fc15561e595dcf19bfd73c2747f11b7769e3b0bd"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c018-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "b4389756a9216c19b8cae0e45e6d10171a64a4c578a9765397ee16731eaac876"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c018-u10/71af53481f347750.safetensors",
+     "sha256": "8d502709ee32e6cc95585b4bdb1eb400490b339d98fef1f9abd09c39498588a9"
+    }
+   }
+  },
+  {
+   "prompt_index": 19,
+   "job": "W2-c019",
+   "subjob": "u10",
+   "job_id": "ad-W2-c019-u10",
+   "unit": [
+    "10"
+   ],
+   "node_types": [
+    "KSampler"
+   ],
+   "sink": "10",
+   "sink_type": "KSampler",
+   "target": {
+    "12": {
+     "inputs": {
+      "ckpt_name": "sd_xl_refiner_1.0.safetensors"
+     },
+     "class_type": "CheckpointLoaderSimple",
+     "_meta": {
+      "title": "SDXL refiner"
+     }
+    },
+    "10": {
+     "inputs": {
+      "model": [
+       "12",
+       0
+      ],
+      "seed": 19,
+      "steps": 30,
+      "cfg": 7.0,
+      "sampler_name": "euler",
+      "scheduler": "normal",
+      "positive": [
+       "90002",
+       0
+      ],
+      "negative": [
+       "90004",
+       0
+      ],
+      "latent_image": [
+       "90006",
+       0
+      ],
+      "denoise": 0.25
+     },
+     "class_type": "KSampler",
+     "_meta": {
+      "title": "refiner sampler"
+     }
+    },
+    "90002": {
+     "inputs": {
+      "job_id": "ad-W2-c019-u10",
+      "handoff_id": "15.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 15.0=>t"
+     }
+    },
+    "90004": {
+     "inputs": {
+      "job_id": "ad-W2-c019-u10",
+      "handoff_id": "16.0=>t",
+      "kind": "CONDITIONING"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 16.0=>t"
+     }
+    },
+    "90006": {
+     "inputs": {
+      "job_id": "ad-W2-c019-u10",
+      "handoff_id": "3.0=>t",
+      "kind": "LATENT"
+     },
+     "class_type": "DapsRecv",
+     "_meta": {
+      "title": "receive 3.0=>t"
+     }
+    },
+    "90999": {
+     "inputs": {
+      "value": [
+       "10",
+       0
+      ],
+      "job_id": "ad-W2-c019-u10",
+      "handoff_id": "out.10.0",
+      "kind": "LATENT",
+      "endpoint": ""
+     },
+     "class_type": "DapsSend"
+    }
+   },
+   "inputs": {
+    "16.0=>t": {
+     "file": "inputs/ad-W2-c019-u10/bcd4eaf06e28078b.safetensors",
+     "sha256": "cfb03142eee896bd29a405a8a08570c416790deb6a8b36c5a43507f2e6ff7db6"
+    },
+    "15.0=>t": {
+     "file": "inputs/ad-W2-c019-u10/d50d6406a855b1bd.safetensors",
+     "sha256": "71b1b639cca065e497c7783a536a21f41802477b232352eba38077bb285de319"
+    },
+    "3.0=>t": {
+     "file": "inputs/ad-W2-c019-u10/71af53481f347750.safetensors",
+     "sha256": "826bfdcc836e823ce11bce0a8061706889a7f9d7380cde38b58569262183b5fd"
+    }
+   }
+  }
+ ]
+}

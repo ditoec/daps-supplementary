@@ -1,0 +1,120 @@
+{
+ "reference": "spark4",
+ "pairs": {
+  "spark1": {
+   "EmptySD3LatentImage": {
+    "n": 20,
+    "equal": 20,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncode": {
+    "n": 40,
+    "equal": 40,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "VAEDecode": {
+    "n": 20,
+    "equal": 20,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  },
+  "spark2": {
+   "EmptySD3LatentImage": {
+    "n": 20,
+    "equal": 20,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncode": {
+    "n": 40,
+    "equal": 40,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "VAEDecode": {
+    "n": 20,
+    "equal": 20,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  },
+  "spark3": {
+   "EmptySD3LatentImage": {
+    "n": 20,
+    "equal": 20,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncode": {
+    "n": 40,
+    "equal": 40,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "VAEDecode": {
+    "n": 20,
+    "equal": 20,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  },
+  "spark5": {
+   "EmptySD3LatentImage": {
+    "n": 20,
+    "equal": 20,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncode": {
+    "n": 40,
+    "equal": 40,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "VAEDecode": {
+    "n": 20,
+    "equal": 20,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  },
+  "spark6": {
+   "EmptySD3LatentImage": {
+    "n": 20,
+    "equal": 20,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncode": {
+    "n": 40,
+    "equal": 40,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "VAEDecode": {
+    "n": 20,
+    "equal": 20,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  }
+ }
+}

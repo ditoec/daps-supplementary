@@ -1,0 +1,154 @@
+{
+ "schema": "daps.grid/v1",
+ "purpose": "H2b main grid",
+ "cells": [
+  {
+   "name": "h2b-w2-p0-a",
+   "workflow": "W2",
+   "policy": "P0",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 12,
+   "warmup": 2,
+   "latency_bound_s": 23.44
+  },
+  {
+   "name": "h2b-w2-p1-a",
+   "workflow": "W2",
+   "policy": "P1",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 12,
+   "warmup": 2,
+   "latency_bound_s": 23.44
+  },
+  {
+   "name": "h2b-w2-d-a",
+   "workflow": "W2",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 12,
+   "warmup": 2,
+   "latency_bound_s": 23.44
+  },
+  {
+   "name": "h2b-w2-p1-b",
+   "workflow": "W2",
+   "policy": "P1",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 33,
+   "warmup": 3,
+   "latency_bound_s": 23.44,
+   "arrival_rate": 0.19925
+  },
+  {
+   "name": "h2b-w2-d-b",
+   "workflow": "W2",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 33,
+   "warmup": 3,
+   "latency_bound_s": 23.44,
+   "arrival_rate": 0.19925
+  },
+  {
+   "name": "h2b-w2-p1-c",
+   "workflow": "W2",
+   "policy": "P1",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 33,
+   "warmup": 3,
+   "latency_bound_s": 23.44,
+   "arrival_rate": 0.28465
+  },
+  {
+   "name": "h2b-w2-d-c",
+   "workflow": "W2",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 33,
+   "warmup": 3,
+   "latency_bound_s": 23.44,
+   "arrival_rate": 0.28465
+  },
+  {
+   "name": "h2b-w4-p0-a",
+   "workflow": "W4",
+   "policy": "P0",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 12,
+   "warmup": 2,
+   "latency_bound_s": 90.09
+  },
+  {
+   "name": "h2b-w4-p1-a",
+   "workflow": "W4",
+   "policy": "P1",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 12,
+   "warmup": 2,
+   "latency_bound_s": 90.09
+  },
+  {
+   "name": "h2b-w4-d-a",
+   "workflow": "W4",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 12,
+   "warmup": 2,
+   "latency_bound_s": 90.09
+  },
+  {
+   "name": "h2b-w4-p1-b",
+   "workflow": "W4",
+   "policy": "P1",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 33,
+   "warmup": 3,
+   "latency_bound_s": 90.09,
+   "arrival_rate": 0.03948
+  },
+  {
+   "name": "h2b-w4-d-b",
+   "workflow": "W4",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 33,
+   "warmup": 3,
+   "latency_bound_s": 90.09,
+   "arrival_rate": 0.03948
+  },
+  {
+   "name": "h2b-w4-p1-c",
+   "workflow": "W4",
+   "policy": "P1",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 33,
+   "warmup": 3,
+   "latency_bound_s": 90.09,
+   "arrival_rate": 0.0564
+  },
+  {
+   "name": "h2b-w4-d-c",
+   "workflow": "W4",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 33,
+   "warmup": 3,
+   "latency_bound_s": 90.09,
+   "arrival_rate": 0.0564
+  }
+ ]
+}

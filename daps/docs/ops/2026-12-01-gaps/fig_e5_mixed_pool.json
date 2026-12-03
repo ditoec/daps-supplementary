@@ -1,0 +1,53 @@
+{
+ "source": "e5_results.json",
+ "configs": [
+  {
+   "cell": "e5-w2-p0",
+   "workflow": "W2",
+   "policy": "P0",
+   "testbed_median_s": 7.035104367416352,
+   "sim_median_s": 5.947500000000218,
+   "error": 0.15459676368888858
+  },
+  {
+   "cell": "e5-w2-d",
+   "workflow": "W2",
+   "policy": "D",
+   "testbed_median_s": 26.80597768886946,
+   "sim_median_s": 6.676733155547481,
+   "error": 0.7509237218264255
+  },
+  {
+   "cell": "e5-w2-dver",
+   "workflow": "W2",
+   "policy": "D-ver",
+   "testbed_median_s": 27.19167889142409,
+   "sim_median_s": 6.676733155547481,
+   "error": 0.754456751927398
+  },
+  {
+   "cell": "e5-w5-p0",
+   "workflow": "W5",
+   "policy": "P0",
+   "testbed_median_s": 3.3312946362420917,
+   "sim_median_s": 15.816976834035444,
+   "error": 3.7479969684933008
+  },
+  {
+   "cell": "e5-w5-d",
+   "workflow": "W5",
+   "policy": "D",
+   "testbed_median_s": 15.997570782667026,
+   "sim_median_s": 13.864865570792062,
+   "error": 0.13331431633268329
+  },
+  {
+   "cell": "e5-w5-dver",
+   "workflow": "W5",
+   "policy": "D-ver",
+   "testbed_median_s": 16.446100148605183,
+   "sim_median_s": 13.864865570792062,
+   "error": 0.1569511649867971
+  }
+ ]
+}

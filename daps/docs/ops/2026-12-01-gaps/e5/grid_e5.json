@@ -1,0 +1,47 @@
+{
+ "note": "Gap E5 (exploratory, DEV split, after the freeze; not part of the pre-registered grid). Mixed pool of pool_e5.json; link_profile 'fabric' means the MEASURED links of links_e5.json (Spark pairs from links_measured.json, Spark-pod and pod-pod pairs probed at launch). Closed loop, 10 requests per cell (coordinator decision 2026-12-01: n = 5 too thin), each cell starts cold.",
+ "cells": [
+  {
+   "name": "e5-w2-p0",
+   "workflow": "W2",
+   "policy": "P0",
+   "link_profile": "fabric",
+   "reps": 10
+  },
+  {
+   "name": "e5-w2-d",
+   "workflow": "W2",
+   "policy": "D",
+   "link_profile": "fabric",
+   "reps": 10
+  },
+  {
+   "name": "e5-w2-dver",
+   "workflow": "W2",
+   "policy": "D-ver",
+   "link_profile": "fabric",
+   "reps": 10
+  },
+  {
+   "name": "e5-w5-p0",
+   "workflow": "W5",
+   "policy": "P0",
+   "link_profile": "fabric",
+   "reps": 10
+  },
+  {
+   "name": "e5-w5-d",
+   "workflow": "W5",
+   "policy": "D",
+   "link_profile": "fabric",
+   "reps": 10
+  },
+  {
+   "name": "e5-w5-dver",
+   "workflow": "W5",
+   "policy": "D-ver",
+   "link_profile": "fabric",
+   "reps": 10
+  }
+ ]
+}

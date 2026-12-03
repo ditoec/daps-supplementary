@@ -1,0 +1,8 @@
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+sv-w1-d-home j11-00000 done 19.112491306848824 4
+sv-w1-d-home j11-00001 done 12.481807705946267 4
+sv-w1-d-home j11-00002 done 12.461898709647357 4
+sv-w1-d-home j11-00003 done 12.548874008934945 4
+run: /runs/20261201-wpD2-sv-w1-d-home-01
+{"runs": ["20261201-wpD2-sv-w1-d-home-01"]}

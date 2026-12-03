@@ -1,0 +1,40 @@
+{
+ "schema": "daps.analysis/v0-draft",
+ "run_ids": [
+  "20261201-wpD1-escrow-devnet-02",
+  "20261201-wpD1-escrow-devnet-03",
+  "20261201-wpD4-escrow-e2e-devnet-01"
+ ],
+ "generated_by": {
+  "script": "daps/analysis/settlement.py",
+  "commit": "c261bc053f5a0840ddc189d10bce639235a3793d"
+ },
+ "freeze_sha256": "7014c5d1bff7227453c954c9cc562cbacf77c21a64bb8f24269470507de384b8",
+ "evidence_level": "testbed",
+ "rows": [
+  {
+   "path": "release",
+   "cluster": "devnet",
+   "fee_per_subjob": 25000.0,
+   "compute_units": 85336.0,
+   "confirm_latency_s": 1.034,
+   "n": 60
+  },
+  {
+   "path": "release (verified)",
+   "cluster": "devnet",
+   "fee_per_subjob": 35000.0,
+   "compute_units": 99195.0,
+   "confirm_latency_s": 1.037,
+   "n": 60
+  },
+  {
+   "path": "slash+compensate",
+   "cluster": "devnet",
+   "fee_per_subjob": 55000.0,
+   "compute_units": 145278.5,
+   "confirm_latency_s": 1.0715,
+   "n": 20
+  }
+ ]
+}

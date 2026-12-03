@@ -1,0 +1,174 @@
+{
+ "schema": "daps.analysis/v0-draft",
+ "run_ids": [
+  "20261130-wpD2-prof-w4-c32-spark4-01",
+  "20261130-wpD2-prof-w4-rtx4090-01",
+  "20261201-wpD1-escrow-devnet-02",
+  "20261201-wpD1-escrow-devnet-03"
+ ],
+ "generated_by": {
+  "script": "daps/analysis/theory_checks.py",
+  "commit": "f1e03bb0f195dcbc2b4efe5318a530c73dff8d68"
+ },
+ "freeze_sha256": "7014c5d1bff7227453c954c9cc562cbacf77c21a64bb8f24269470507de384b8",
+ "evidence_level": "analytical",
+ "rows": [
+  {
+   "result": "D1",
+   "check": "gain, sub-job s3 (W4/3, sampler) x illustrative-separable",
+   "closed_form": -0.0001044463850000001,
+   "estimate": -9.952421538888889e-05,
+   "ci_lo": -0.00010768361650600997,
+   "ci_hi": -9.13648142717678e-05,
+   "inside": true
+  },
+  {
+   "result": "D1",
+   "check": "gain, sub-job s3 (W4/3, sampler) x illustrative-weak",
+   "closed_form": -1.6280786666666677e-05,
+   "estimate": -1.659231638888895e-05,
+   "ci_lo": -2.2478319029416946e-05,
+   "ci_hi": -1.0706313748360956e-05,
+   "inside": true
+  },
+  {
+   "result": "D1",
+   "check": "gain, sub-job s23 (W4/23, exact) x illustrative-separable",
+   "closed_form": 0.0004908419444444444,
+   "estimate": 0.00048675294247222214,
+   "ci_lo": 0.0004800506465781642,
+   "ci_hi": 0.00049345523836628,
+   "inside": true
+  },
+  {
+   "result": "D1",
+   "check": "gain, sub-job s23 (W4/23, exact) x illustrative-weak",
+   "closed_form": 4.6934166666666574e-05,
+   "estimate": 4.3607090527777783e-05,
+   "ci_lo": 3.690922448478279e-05,
+   "ci_hi": 5.030495657077278e-05,
+   "inside": true
+  },
+  {
+   "result": "D1",
+   "check": "gain, sub-job s8 (W4/8, tolerance) x illustrative-separable",
+   "closed_form": -0.00015046700000000005,
+   "estimate": -0.00014872242033333338,
+   "ci_lo": -0.0001522984888121584,
+   "ci_hi": -0.00014514635185450836,
+   "inside": true
+  },
+  {
+   "result": "D1",
+   "check": "gain, sub-job s8 (W4/8, tolerance) x illustrative-weak",
+   "closed_form": 2.2062222222222103e-06,
+   "estimate": 3.7220045555555844e-06,
+   "ci_lo": 1.99016135458321e-06,
+   "ci_hi": 5.453847756527958e-06,
+   "inside": true
+  },
+  {
+   "result": "D1",
+   "check": "gain, sub-job s26 (W4/26, tolerance) x illustrative-separable",
+   "closed_form": 0.0009440440000000001,
+   "estimate": 0.0009438866593333333,
+   "ci_lo": 0.0009405966565593563,
+   "ci_hi": 0.0009471766621073103,
+   "inside": true
+  },
+  {
+   "result": "D1",
+   "check": "gain, sub-job s26 (W4/26, tolerance) x illustrative-weak",
+   "closed_form": 0.0006031392222222223,
+   "estimate": 0.0006026934236666668,
+   "ci_lo": 0.0006010777552708138,
+   "ci_hi": 0.0006043090920625199,
+   "inside": true
+  },
+  {
+   "result": "D2",
+   "check": "coalition 0 of 2",
+   "closed_form": 0.0007935770000000001,
+   "estimate": 0.0007928324755555559,
+   "ci_lo": 0.0007879540308027705,
+   "ci_hi": 0.0007977109203083413,
+   "inside": true
+  },
+  {
+   "result": "D2",
+   "check": "coalition 1 of 3",
+   "closed_form": 0.0012844189444444444,
+   "estimate": 0.0012846070026944446,
+   "ci_lo": 0.0012763357272773757,
+   "ci_hi": 0.0012928782781115135,
+   "inside": true
+  },
+  {
+   "result": "D3",
+   "check": "square-root rule vs grid search",
+   "closed_form": 0.001039727918656276,
+   "estimate": 0.0010397405635434068,
+   "ci_lo": null,
+   "ci_hi": null,
+   "inside": true
+  },
+  {
+   "result": "D4",
+   "check": "fraud at every position",
+   "closed_form": null,
+   "estimate": null,
+   "ci_lo": null,
+   "ci_hi": null,
+   "inside": true
+  },
+  {
+   "result": "D9",
+   "check": "P(complete)",
+   "closed_form": 0.9532375817736034,
+   "estimate": 0.953225,
+   "ci_lo": 0.9522908453964068,
+   "ci_hi": 0.9541417444862542,
+   "inside": true
+  },
+  {
+   "result": "D10",
+   "check": "work lost | departure",
+   "closed_form": 43.88813642068635,
+   "estimate": 43.5322619964408,
+   "ci_lo": 43.015165780774765,
+   "ci_hi": 44.04935821210684,
+   "inside": true
+  },
+  {
+   "result": "D11",
+   "check": "departure cost",
+   "closed_form": 2.0523153904812856,
+   "estimate": 2.036221554883518,
+   "ci_lo": 1.9892333562323843,
+   "ci_hi": 2.083209753534652,
+   "inside": true
+  },
+  {
+   "result": "D9",
+   "check": "P(complete), trace replay",
+   "closed_form": 0.9301737697509456,
+   "estimate": 0.929855,
+   "ci_lo": 0.9287274432691748,
+   "ci_hi": 0.9309660443451697,
+   "inside": true
+  },
+  {
+   "result": "D10",
+   "check": "work lost, trace replay",
+   "closed_form": 43.80594365557239,
+   "estimate": 43.68659353171222,
+   "ci_lo": 43.2665543656851,
+   "ci_hi": 44.106632697739336,
+   "inside": true
+  }
+ ],
+ "skipped": [],
+ "n_sim": 200000,
+ "seed": 20270201,
+ "evidence_note": "analytical: closed forms against Monte Carlo; attack parameters PROVISIONAL (illustrative, mc_params_provisional.json; wpD4 not yet reported), availability trace SYNTHETIC; costs from measured profiles x read prices"
+}

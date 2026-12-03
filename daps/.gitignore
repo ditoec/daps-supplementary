@@ -1,0 +1,19 @@
+# Real node details (hosts, addresses, users, ports): local only (runbook §0 rule 4)
+docs/local-nodes.md
+# Raw run data stays local, as in ESJ
+experiments/runs/*/raw/
+experiments/runs/**/*.safetensors
+experiments/runs/**/*.png
+.cache/
+*.egg-info/
+.pytest_cache/
+# wpD5 simulator: generated per-run configs (each run manifest keeps its config) and full summaries/request traces
+# (large, deterministic: reproduced from the config and seed; their sha256 are in docs/ops/2026-12-01-wpD5/runs_table.csv)
+experiments/configs/wpD5/cfg/
+experiments/runs/*-wpD5-sim-*/summary.json
+experiments/runs/*-wpD5-sim-*/request_trace.json
+# Gaps E4/E5 (rented pods as workers): worker tokens, launch-time addresses and workers files stay local
+*.token
+*.local.json
+workers_e5*.json
+docs/ops/2026-12-01-gaps/e5/links_e5.json.tmp

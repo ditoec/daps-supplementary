@@ -1,0 +1,21 @@
+[
+ "python",
+ "tools/attack_run.py",
+ "inputs",
+ "--split",
+ "confirm",
+ "--workflow",
+ "W1",
+ "--units",
+ "6,7,3,8",
+ "--limit",
+ "20",
+ "--name",
+ "cf-inputs-w1-spark1",
+ "--device",
+ "spark1",
+ "--worker",
+ "http://127.0.0.1:47101",
+ "--handoff",
+ "127.0.0.1:47103"
+]

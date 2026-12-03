@@ -1,0 +1,260 @@
+{
+ "reference": "spark4",
+ "pairs": {
+  "spark1": {
+   "LoadImage": {
+    "n": 16,
+    "equal": 16,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "EmptyLatentImage": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncode": {
+    "n": 16,
+    "equal": 16,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "Canny": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "LatentUpscaleBy": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "VAEDecode": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "ImageUpscaleWithModel": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  },
+  "spark2": {
+   "LoadImage": {
+    "n": 16,
+    "equal": 16,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "EmptyLatentImage": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncode": {
+    "n": 16,
+    "equal": 16,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "Canny": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "LatentUpscaleBy": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "VAEDecode": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "ImageUpscaleWithModel": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  },
+  "spark3": {
+   "LoadImage": {
+    "n": 16,
+    "equal": 16,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "EmptyLatentImage": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncode": {
+    "n": 16,
+    "equal": 16,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "Canny": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "LatentUpscaleBy": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "VAEDecode": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "ImageUpscaleWithModel": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  },
+  "spark5": {
+   "LoadImage": {
+    "n": 16,
+    "equal": 16,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "EmptyLatentImage": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncode": {
+    "n": 16,
+    "equal": 16,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "Canny": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "LatentUpscaleBy": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "VAEDecode": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "ImageUpscaleWithModel": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  },
+  "spark6": {
+   "LoadImage": {
+    "n": 16,
+    "equal": 16,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "EmptyLatentImage": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncode": {
+    "n": 16,
+    "equal": 16,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "Canny": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "LatentUpscaleBy": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "VAEDecode": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "ImageUpscaleWithModel": {
+    "n": 8,
+    "equal": 8,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  }
+ }
+}

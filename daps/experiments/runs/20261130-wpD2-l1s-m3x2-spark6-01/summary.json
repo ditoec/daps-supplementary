@@ -1,0 +1,7 @@
+{
+ "mode": "M3x2",
+ "n_jobs": 50,
+ "n_ok": 50,
+ "jobs": "jobs.jsonl",
+ "note": "times are not timing results (no quiet window)"
+}

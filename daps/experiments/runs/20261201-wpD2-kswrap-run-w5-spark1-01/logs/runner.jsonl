@@ -1,0 +1,4 @@
+{"event": "started", "container": "e93a9c1d177b", "attempt": 1, "mem_available_gb": 55.9, "time": "2026-12-01T22:06:47+0700"}
+{"event": "stopped_by_guard", "stops": 1, "mem_available_gb": 14.1, "disk_free_gb": 256.2, "time": "2026-12-01T22:08:13+0700"}
+{"event": "started", "container": "e064cff64012", "attempt": 2, "mem_available_gb": 73.4, "time": "2026-12-01T22:18:14+0700"}
+{"event": "finished", "ok": true, "exit_code": 0, "attempts": 2, "time": "2026-12-01T22:20:15+0700"}

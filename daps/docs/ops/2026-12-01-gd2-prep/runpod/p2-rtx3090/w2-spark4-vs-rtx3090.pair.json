@@ -1,0 +1,114 @@
+{
+ "a": "20261130-wpD2-hv-w2-spark4-01",
+ "b": "20261201-wpD2-hv-w2g-rtx3090-01",
+ "rows": [
+  {
+   "node_type": "CLIPTextEncode",
+   "device_a": "spark4",
+   "device_b": "rtx3090",
+   "n": 60,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs": {
+    "min": 0.001220703125,
+    "median": 0.001220703125,
+    "max": 0.001220703125,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 1.0487100437756625e-06,
+    "median": 1.0628851510260194e-06,
+    "max": 1.8812681913848649e-06,
+    "n_inf": 0
+   },
+   "psnr": null,
+   "ssim": null,
+   "cosine": {
+    "min": 0.9999999999982645,
+    "median": 0.9999999999996928,
+    "max": 0.99999999999971,
+    "n_inf": 0
+   }
+  },
+  {
+   "node_type": "CLIPTextEncodeSDXLRefiner",
+   "device_a": "spark4",
+   "device_b": "rtx3090",
+   "n": 60,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs": {
+    "min": 2.288818359375e-05,
+    "median": 2.288818359375e-05,
+    "max": 2.288818359375e-05,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 1.4039130569237086e-06,
+    "median": 1.6731446449672719e-06,
+    "max": 1.8812681913848649e-06,
+    "n_inf": 0
+   },
+   "psnr": null,
+   "ssim": null,
+   "cosine": {
+    "min": 0.9999999999982645,
+    "median": 0.9999999999985777,
+    "max": 0.9999999999989915,
+    "n_inf": 0
+   }
+  },
+  {
+   "node_type": "EmptyLatentImage",
+   "device_a": "spark4",
+   "device_b": "rtx3090",
+   "n": 30,
+   "bitwise_equal_fraction": 1.0,
+   "max_abs": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 0.0,
+    "median": 0.0,
+    "max": 0.0,
+    "n_inf": 0
+   },
+   "psnr": null,
+   "ssim": null,
+   "cosine": null
+  },
+  {
+   "node_type": "VAEDecode",
+   "device_a": "spark4",
+   "device_b": "rtx3090",
+   "n": 30,
+   "bitwise_equal_fraction": 0.0,
+   "max_abs": {
+    "min": 0.02001953125,
+    "median": 0.064453125,
+    "max": 0.181396484375,
+    "n_inf": 0
+   },
+   "rel_l2": {
+    "min": 0.001168880901808646,
+    "median": 0.0024827593475898802,
+    "max": 0.004823031170800966,
+    "n_inf": 0
+   },
+   "psnr": {
+    "min": 51.39949170350981,
+    "median": 57.161317179748785,
+    "max": 62.93729804664451,
+    "n_inf": 0
+   },
+   "ssim": {
+    "min": 0.9995345418621446,
+    "median": 0.999695171267459,
+    "max": 0.9999824900613506,
+    "n_inf": 0
+   },
+   "cosine": null
+  }
+ ]
+}

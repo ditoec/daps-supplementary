@@ -1,0 +1,1513 @@
+{
+ "references": {
+  "W1": [
+   "spark4"
+  ],
+  "W2": [
+   "spark4"
+  ],
+  "W3": [
+   "rtx4090",
+   "spark4"
+  ],
+  "W4": [
+   "spark4"
+  ],
+  "W5": [
+   "rtx4090",
+   "spark4"
+  ]
+ },
+ "cells": [
+  {
+   "workflow": "W1",
+   "node_type": "CLIPTextEncode",
+   "device": "rtx3090",
+   "equal": 0,
+   "n": 100,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 1.0628851510260194e-06
+  },
+  {
+   "workflow": "W1",
+   "node_type": "CLIPTextEncode",
+   "device": "rtx4090",
+   "equal": 0,
+   "n": 100,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 1.0155590141937624e-06
+  },
+  {
+   "workflow": "W1",
+   "node_type": "CLIPTextEncode",
+   "device": "rtx5090",
+   "equal": 0,
+   "n": 100,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 1.0493700472085193e-06
+  },
+  {
+   "workflow": "W1",
+   "node_type": "CLIPTextEncode",
+   "device": "spark1",
+   "equal": 100,
+   "n": 100,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W1",
+   "node_type": "CLIPTextEncode",
+   "device": "spark2",
+   "equal": 100,
+   "n": 100,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W1",
+   "node_type": "CLIPTextEncode",
+   "device": "spark3",
+   "equal": 100,
+   "n": 100,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W1",
+   "node_type": "CLIPTextEncode",
+   "device": "spark5",
+   "equal": 100,
+   "n": 100,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W1",
+   "node_type": "CLIPTextEncode",
+   "device": "spark6",
+   "equal": 100,
+   "n": 100,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W1",
+   "node_type": "EmptyLatentImage",
+   "device": "rtx3090",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W1",
+   "node_type": "EmptyLatentImage",
+   "device": "rtx4090",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W1",
+   "node_type": "EmptyLatentImage",
+   "device": "rtx5090",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W1",
+   "node_type": "EmptyLatentImage",
+   "device": "spark1",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W1",
+   "node_type": "EmptyLatentImage",
+   "device": "spark2",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W1",
+   "node_type": "EmptyLatentImage",
+   "device": "spark3",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W1",
+   "node_type": "EmptyLatentImage",
+   "device": "spark5",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W1",
+   "node_type": "EmptyLatentImage",
+   "device": "spark6",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W1",
+   "node_type": "VAEDecode",
+   "device": "rtx3090",
+   "equal": 0,
+   "n": 50,
+   "ref": "spark4",
+   "psnr_median": 55.12464816823552,
+   "rel_l2_median": 0.003079001313700533
+  },
+  {
+   "workflow": "W1",
+   "node_type": "VAEDecode",
+   "device": "rtx4090",
+   "equal": 0,
+   "n": 50,
+   "ref": "spark4",
+   "psnr_median": 55.18869246969766,
+   "rel_l2_median": 0.003063751485452801
+  },
+  {
+   "workflow": "W1",
+   "node_type": "VAEDecode",
+   "device": "rtx5090",
+   "equal": 0,
+   "n": 50,
+   "ref": "spark4",
+   "psnr_median": 73.54261633355176,
+   "rel_l2_median": 0.00034874973077341875
+  },
+  {
+   "workflow": "W1",
+   "node_type": "VAEDecode",
+   "device": "spark1",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W1",
+   "node_type": "VAEDecode",
+   "device": "spark2",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W1",
+   "node_type": "VAEDecode",
+   "device": "spark3",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W1",
+   "node_type": "VAEDecode",
+   "device": "spark5",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W1",
+   "node_type": "VAEDecode",
+   "device": "spark6",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "CLIPTextEncode",
+   "device": "rtx3090",
+   "equal": 0,
+   "n": 60,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 1.0628851510260194e-06
+  },
+  {
+   "workflow": "W2",
+   "node_type": "CLIPTextEncode",
+   "device": "rtx4090",
+   "equal": 0,
+   "n": 60,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 1.0155590141937624e-06
+  },
+  {
+   "workflow": "W2",
+   "node_type": "CLIPTextEncode",
+   "device": "rtx5090",
+   "equal": 0,
+   "n": 60,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 1.0493700472085193e-06
+  },
+  {
+   "workflow": "W2",
+   "node_type": "CLIPTextEncode",
+   "device": "spark1",
+   "equal": 60,
+   "n": 60,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "CLIPTextEncode",
+   "device": "spark2",
+   "equal": 60,
+   "n": 60,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "CLIPTextEncode",
+   "device": "spark3",
+   "equal": 60,
+   "n": 60,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "CLIPTextEncode",
+   "device": "spark5",
+   "equal": 60,
+   "n": 60,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "CLIPTextEncode",
+   "device": "spark6",
+   "equal": 60,
+   "n": 60,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "CLIPTextEncodeSDXLRefiner",
+   "device": "rtx3090",
+   "equal": 0,
+   "n": 60,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 1.6731446449672719e-06
+  },
+  {
+   "workflow": "W2",
+   "node_type": "CLIPTextEncodeSDXLRefiner",
+   "device": "rtx4090",
+   "equal": 0,
+   "n": 60,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 1.592525908792931e-06
+  },
+  {
+   "workflow": "W2",
+   "node_type": "CLIPTextEncodeSDXLRefiner",
+   "device": "rtx5090",
+   "equal": 0,
+   "n": 60,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 3.188669961234757e-06
+  },
+  {
+   "workflow": "W2",
+   "node_type": "CLIPTextEncodeSDXLRefiner",
+   "device": "spark1",
+   "equal": 60,
+   "n": 60,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "CLIPTextEncodeSDXLRefiner",
+   "device": "spark2",
+   "equal": 60,
+   "n": 60,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "CLIPTextEncodeSDXLRefiner",
+   "device": "spark3",
+   "equal": 60,
+   "n": 60,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "CLIPTextEncodeSDXLRefiner",
+   "device": "spark5",
+   "equal": 60,
+   "n": 60,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "CLIPTextEncodeSDXLRefiner",
+   "device": "spark6",
+   "equal": 60,
+   "n": 60,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "EmptyLatentImage",
+   "device": "rtx3090",
+   "equal": 30,
+   "n": 30,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W2",
+   "node_type": "EmptyLatentImage",
+   "device": "rtx4090",
+   "equal": 30,
+   "n": 30,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W2",
+   "node_type": "EmptyLatentImage",
+   "device": "rtx5090",
+   "equal": 30,
+   "n": 30,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W2",
+   "node_type": "EmptyLatentImage",
+   "device": "spark1",
+   "equal": 30,
+   "n": 30,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "EmptyLatentImage",
+   "device": "spark2",
+   "equal": 30,
+   "n": 30,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "EmptyLatentImage",
+   "device": "spark3",
+   "equal": 30,
+   "n": 30,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "EmptyLatentImage",
+   "device": "spark5",
+   "equal": 30,
+   "n": 30,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "EmptyLatentImage",
+   "device": "spark6",
+   "equal": 30,
+   "n": 30,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "VAEDecode",
+   "device": "rtx3090",
+   "equal": 0,
+   "n": 30,
+   "ref": "spark4",
+   "psnr_median": 57.161317179748785,
+   "rel_l2_median": 0.0024827593475898802
+  },
+  {
+   "workflow": "W2",
+   "node_type": "VAEDecode",
+   "device": "rtx4090",
+   "equal": 0,
+   "n": 30,
+   "ref": "spark4",
+   "psnr_median": 57.21932390248844,
+   "rel_l2_median": 0.0024776330619040937
+  },
+  {
+   "workflow": "W2",
+   "node_type": "VAEDecode",
+   "device": "rtx5090",
+   "equal": 0,
+   "n": 30,
+   "ref": "spark4",
+   "psnr_median": 73.1817987572121,
+   "rel_l2_median": 0.0003691961816075135
+  },
+  {
+   "workflow": "W2",
+   "node_type": "VAEDecode",
+   "device": "spark1",
+   "equal": 30,
+   "n": 30,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "VAEDecode",
+   "device": "spark2",
+   "equal": 30,
+   "n": 30,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "VAEDecode",
+   "device": "spark3",
+   "equal": 30,
+   "n": 30,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "VAEDecode",
+   "device": "spark5",
+   "equal": 30,
+   "n": 30,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W2",
+   "node_type": "VAEDecode",
+   "device": "spark6",
+   "equal": 30,
+   "n": 30,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "CLIPTextEncode",
+   "device": "rtx3090",
+   "equal": 0,
+   "n": 100,
+   "ref": "rtx4090",
+   "psnr_median": null,
+   "rel_l2_median": 4.5495463713425765e-07
+  },
+  {
+   "workflow": "W3",
+   "node_type": "CLIPTextEncode",
+   "device": "rtx5090",
+   "equal": 0,
+   "n": 100,
+   "ref": "rtx4090",
+   "psnr_median": null,
+   "rel_l2_median": 1.007494825640052e-06
+  },
+  {
+   "workflow": "W3",
+   "node_type": "CLIPTextEncode",
+   "device": "spark1",
+   "equal": 250,
+   "n": 250,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "CLIPTextEncode",
+   "device": "spark2",
+   "equal": 250,
+   "n": 250,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "CLIPTextEncode",
+   "device": "spark3",
+   "equal": 250,
+   "n": 250,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "CLIPTextEncode",
+   "device": "spark5",
+   "equal": 250,
+   "n": 250,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "CLIPTextEncode",
+   "device": "spark6",
+   "equal": 250,
+   "n": 250,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "EmptyImage",
+   "device": "rtx3090",
+   "equal": 20,
+   "n": 20,
+   "ref": "rtx4090",
+   "psnr_median": Infinity,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W3",
+   "node_type": "EmptyImage",
+   "device": "rtx5090",
+   "equal": 20,
+   "n": 20,
+   "ref": "rtx4090",
+   "psnr_median": Infinity,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W3",
+   "node_type": "EmptyImage",
+   "device": "spark1",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "EmptyImage",
+   "device": "spark2",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "EmptyImage",
+   "device": "spark3",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "EmptyImage",
+   "device": "spark5",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "EmptyImage",
+   "device": "spark6",
+   "equal": 50,
+   "n": 50,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "EmptyLatentImage",
+   "device": "rtx3090",
+   "equal": 80,
+   "n": 80,
+   "ref": "rtx4090",
+   "psnr_median": null,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W3",
+   "node_type": "EmptyLatentImage",
+   "device": "rtx5090",
+   "equal": 80,
+   "n": 80,
+   "ref": "rtx4090",
+   "psnr_median": null,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W3",
+   "node_type": "EmptyLatentImage",
+   "device": "spark1",
+   "equal": 200,
+   "n": 200,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "EmptyLatentImage",
+   "device": "spark2",
+   "equal": 200,
+   "n": 200,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "EmptyLatentImage",
+   "device": "spark3",
+   "equal": 200,
+   "n": 200,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "EmptyLatentImage",
+   "device": "spark5",
+   "equal": 200,
+   "n": 200,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "EmptyLatentImage",
+   "device": "spark6",
+   "equal": 200,
+   "n": 200,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "ImageCompositeMasked",
+   "device": "rtx3090",
+   "equal": 80,
+   "n": 80,
+   "ref": "rtx4090",
+   "psnr_median": Infinity,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W3",
+   "node_type": "ImageCompositeMasked",
+   "device": "rtx5090",
+   "equal": 80,
+   "n": 80,
+   "ref": "rtx4090",
+   "psnr_median": Infinity,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W3",
+   "node_type": "ImageCompositeMasked",
+   "device": "spark1",
+   "equal": 200,
+   "n": 200,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "ImageCompositeMasked",
+   "device": "spark2",
+   "equal": 200,
+   "n": 200,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "ImageCompositeMasked",
+   "device": "spark3",
+   "equal": 200,
+   "n": 200,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "ImageCompositeMasked",
+   "device": "spark5",
+   "equal": 200,
+   "n": 200,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "ImageCompositeMasked",
+   "device": "spark6",
+   "equal": 200,
+   "n": 200,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "VAEDecode",
+   "device": "rtx3090",
+   "equal": 0,
+   "n": 80,
+   "ref": "rtx4090",
+   "psnr_median": 55.82866800967729,
+   "rel_l2_median": 0.0029112423954757473
+  },
+  {
+   "workflow": "W3",
+   "node_type": "VAEDecode",
+   "device": "rtx5090",
+   "equal": 0,
+   "n": 80,
+   "ref": "rtx4090",
+   "psnr_median": 55.7605954221594,
+   "rel_l2_median": 0.002958432277253186
+  },
+  {
+   "workflow": "W3",
+   "node_type": "VAEDecode",
+   "device": "spark1",
+   "equal": 200,
+   "n": 200,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "VAEDecode",
+   "device": "spark2",
+   "equal": 200,
+   "n": 200,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "VAEDecode",
+   "device": "spark3",
+   "equal": 200,
+   "n": 200,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "VAEDecode",
+   "device": "spark5",
+   "equal": 200,
+   "n": 200,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W3",
+   "node_type": "VAEDecode",
+   "device": "spark6",
+   "equal": 200,
+   "n": 200,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "CLIPTextEncode",
+   "device": "rtx3090",
+   "equal": 0,
+   "n": 16,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 1.0628851510260194e-06
+  },
+  {
+   "workflow": "W4",
+   "node_type": "CLIPTextEncode",
+   "device": "rtx4090",
+   "equal": 0,
+   "n": 16,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 1.0155590141937624e-06
+  },
+  {
+   "workflow": "W4",
+   "node_type": "CLIPTextEncode",
+   "device": "rtx5090",
+   "equal": 0,
+   "n": 16,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 1.0493700472085193e-06
+  },
+  {
+   "workflow": "W4",
+   "node_type": "CLIPTextEncode",
+   "device": "spark1",
+   "equal": 16,
+   "n": 16,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "CLIPTextEncode",
+   "device": "spark2",
+   "equal": 16,
+   "n": 16,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "CLIPTextEncode",
+   "device": "spark3",
+   "equal": 16,
+   "n": 16,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "CLIPTextEncode",
+   "device": "spark5",
+   "equal": 16,
+   "n": 16,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "CLIPTextEncode",
+   "device": "spark6",
+   "equal": 16,
+   "n": 16,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "Canny",
+   "device": "rtx3090",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4",
+   "psnr_median": Infinity,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W4",
+   "node_type": "Canny",
+   "device": "rtx4090",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4",
+   "psnr_median": Infinity,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W4",
+   "node_type": "Canny",
+   "device": "rtx5090",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4",
+   "psnr_median": Infinity,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W4",
+   "node_type": "Canny",
+   "device": "spark1",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "Canny",
+   "device": "spark2",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "Canny",
+   "device": "spark3",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "Canny",
+   "device": "spark5",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "Canny",
+   "device": "spark6",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "EmptyLatentImage",
+   "device": "rtx3090",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W4",
+   "node_type": "EmptyLatentImage",
+   "device": "rtx4090",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W4",
+   "node_type": "EmptyLatentImage",
+   "device": "rtx5090",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W4",
+   "node_type": "EmptyLatentImage",
+   "device": "spark1",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "EmptyLatentImage",
+   "device": "spark2",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "EmptyLatentImage",
+   "device": "spark3",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "EmptyLatentImage",
+   "device": "spark5",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "EmptyLatentImage",
+   "device": "spark6",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "ImageUpscaleWithModel",
+   "device": "rtx3090",
+   "equal": 0,
+   "n": 8,
+   "ref": "spark4",
+   "psnr_median": 70.27505948656155,
+   "rel_l2_median": 0.000588083037591315
+  },
+  {
+   "workflow": "W4",
+   "node_type": "ImageUpscaleWithModel",
+   "device": "rtx4090",
+   "equal": 0,
+   "n": 8,
+   "ref": "spark4",
+   "psnr_median": 71.9196345076767,
+   "rel_l2_median": 0.00046021353421974684
+  },
+  {
+   "workflow": "W4",
+   "node_type": "ImageUpscaleWithModel",
+   "device": "rtx5090",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4",
+   "psnr_median": Infinity,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W4",
+   "node_type": "ImageUpscaleWithModel",
+   "device": "spark1",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "ImageUpscaleWithModel",
+   "device": "spark2",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "ImageUpscaleWithModel",
+   "device": "spark3",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "ImageUpscaleWithModel",
+   "device": "spark5",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "ImageUpscaleWithModel",
+   "device": "spark6",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "LatentUpscaleBy",
+   "device": "rtx3090",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W4",
+   "node_type": "LatentUpscaleBy",
+   "device": "rtx4090",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W4",
+   "node_type": "LatentUpscaleBy",
+   "device": "rtx5090",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W4",
+   "node_type": "LatentUpscaleBy",
+   "device": "spark1",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "LatentUpscaleBy",
+   "device": "spark2",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "LatentUpscaleBy",
+   "device": "spark3",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "LatentUpscaleBy",
+   "device": "spark5",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "LatentUpscaleBy",
+   "device": "spark6",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "LoadImage",
+   "device": "rtx3090",
+   "equal": 16,
+   "n": 16,
+   "ref": "spark4",
+   "psnr_median": Infinity,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W4",
+   "node_type": "LoadImage",
+   "device": "rtx4090",
+   "equal": 16,
+   "n": 16,
+   "ref": "spark4",
+   "psnr_median": Infinity,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W4",
+   "node_type": "LoadImage",
+   "device": "rtx5090",
+   "equal": 16,
+   "n": 16,
+   "ref": "spark4",
+   "psnr_median": Infinity,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W4",
+   "node_type": "LoadImage",
+   "device": "spark1",
+   "equal": 16,
+   "n": 16,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "LoadImage",
+   "device": "spark2",
+   "equal": 16,
+   "n": 16,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "LoadImage",
+   "device": "spark3",
+   "equal": 16,
+   "n": 16,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "LoadImage",
+   "device": "spark5",
+   "equal": 16,
+   "n": 16,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "LoadImage",
+   "device": "spark6",
+   "equal": 16,
+   "n": 16,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "VAEDecode",
+   "device": "rtx3090",
+   "equal": 0,
+   "n": 8,
+   "ref": "spark4",
+   "psnr_median": 62.54695456754118,
+   "rel_l2_median": 0.001371494101615944
+  },
+  {
+   "workflow": "W4",
+   "node_type": "VAEDecode",
+   "device": "rtx4090",
+   "equal": 0,
+   "n": 8,
+   "ref": "spark4",
+   "psnr_median": 62.55155983544295,
+   "rel_l2_median": 0.0013688810078374691
+  },
+  {
+   "workflow": "W4",
+   "node_type": "VAEDecode",
+   "device": "rtx5090",
+   "equal": 0,
+   "n": 8,
+   "ref": "spark4",
+   "psnr_median": 77.36688535542004,
+   "rel_l2_median": 0.00025343554261930055
+  },
+  {
+   "workflow": "W4",
+   "node_type": "VAEDecode",
+   "device": "spark1",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "VAEDecode",
+   "device": "spark2",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "VAEDecode",
+   "device": "spark3",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "VAEDecode",
+   "device": "spark5",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W4",
+   "node_type": "VAEDecode",
+   "device": "spark6",
+   "equal": 8,
+   "n": 8,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W5",
+   "node_type": "CLIPTextEncode",
+   "device": "rtx3090",
+   "equal": 0,
+   "n": 40,
+   "ref": "rtx4090",
+   "psnr_median": null,
+   "rel_l2_median": 8.457799893204775e-06
+  },
+  {
+   "workflow": "W5",
+   "node_type": "CLIPTextEncode",
+   "device": "rtx4090",
+   "equal": 0,
+   "n": 40,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 4.8407108692417115e-06
+  },
+  {
+   "workflow": "W5",
+   "node_type": "CLIPTextEncode",
+   "device": "rtx5090",
+   "equal": 0,
+   "n": 40,
+   "ref": "rtx4090",
+   "psnr_median": null,
+   "rel_l2_median": 6.627275488405323e-06
+  },
+  {
+   "workflow": "W5",
+   "node_type": "CLIPTextEncode",
+   "device": "spark1",
+   "equal": 40,
+   "n": 40,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W5",
+   "node_type": "CLIPTextEncode",
+   "device": "spark2",
+   "equal": 40,
+   "n": 40,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W5",
+   "node_type": "CLIPTextEncode",
+   "device": "spark3",
+   "equal": 40,
+   "n": 40,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W5",
+   "node_type": "CLIPTextEncode",
+   "device": "spark5",
+   "equal": 40,
+   "n": 40,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W5",
+   "node_type": "CLIPTextEncode",
+   "device": "spark6",
+   "equal": 40,
+   "n": 40,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W5",
+   "node_type": "EmptySD3LatentImage",
+   "device": "rtx3090",
+   "equal": 20,
+   "n": 20,
+   "ref": "rtx4090",
+   "psnr_median": null,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W5",
+   "node_type": "EmptySD3LatentImage",
+   "device": "rtx4090",
+   "equal": 20,
+   "n": 20,
+   "ref": "spark4",
+   "psnr_median": null,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W5",
+   "node_type": "EmptySD3LatentImage",
+   "device": "rtx5090",
+   "equal": 20,
+   "n": 20,
+   "ref": "rtx4090",
+   "psnr_median": null,
+   "rel_l2_median": 0.0
+  },
+  {
+   "workflow": "W5",
+   "node_type": "EmptySD3LatentImage",
+   "device": "spark1",
+   "equal": 20,
+   "n": 20,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W5",
+   "node_type": "EmptySD3LatentImage",
+   "device": "spark2",
+   "equal": 20,
+   "n": 20,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W5",
+   "node_type": "EmptySD3LatentImage",
+   "device": "spark3",
+   "equal": 20,
+   "n": 20,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W5",
+   "node_type": "EmptySD3LatentImage",
+   "device": "spark5",
+   "equal": 20,
+   "n": 20,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W5",
+   "node_type": "EmptySD3LatentImage",
+   "device": "spark6",
+   "equal": 20,
+   "n": 20,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W5",
+   "node_type": "VAEDecode",
+   "device": "rtx3090",
+   "equal": 0,
+   "n": 20,
+   "ref": "rtx4090",
+   "psnr_median": 61.93921531166137,
+   "rel_l2_median": 0.0014761440559317401
+  },
+  {
+   "workflow": "W5",
+   "node_type": "VAEDecode",
+   "device": "rtx4090",
+   "equal": 0,
+   "n": 20,
+   "ref": "spark4",
+   "psnr_median": 61.4284696552263,
+   "rel_l2_median": 0.0015869855770020368
+  },
+  {
+   "workflow": "W5",
+   "node_type": "VAEDecode",
+   "device": "rtx5090",
+   "equal": 0,
+   "n": 20,
+   "ref": "rtx4090",
+   "psnr_median": 61.4276106931883,
+   "rel_l2_median": 0.0015870285504320427
+  },
+  {
+   "workflow": "W5",
+   "node_type": "VAEDecode",
+   "device": "spark1",
+   "equal": 20,
+   "n": 20,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W5",
+   "node_type": "VAEDecode",
+   "device": "spark2",
+   "equal": 20,
+   "n": 20,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W5",
+   "node_type": "VAEDecode",
+   "device": "spark3",
+   "equal": 20,
+   "n": 20,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W5",
+   "node_type": "VAEDecode",
+   "device": "spark5",
+   "equal": 20,
+   "n": 20,
+   "ref": "spark4"
+  },
+  {
+   "workflow": "W5",
+   "node_type": "VAEDecode",
+   "device": "spark6",
+   "equal": 20,
+   "n": 20,
+   "ref": "spark4"
+  }
+ ]
+}

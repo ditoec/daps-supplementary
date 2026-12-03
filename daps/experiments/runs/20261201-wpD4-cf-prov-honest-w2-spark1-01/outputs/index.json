@@ -1,0 +1,265 @@
+{
+ "workflow_id": "W2",
+ "items": [
+  {
+   "job": "W2-c000",
+   "subjob": "u10",
+   "job_id": "ad-W2-c000-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c000-u10/out.10.0.safetensors",
+     "sha256": "bf67045bebba5476be12a235087a361a07187faf33c6ec4cada37ac6b4bc3594"
+    }
+   }
+  },
+  {
+   "job": "W2-c001",
+   "subjob": "u10",
+   "job_id": "ad-W2-c001-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c001-u10/out.10.0.safetensors",
+     "sha256": "d58336c78e7611de750552b19d510eca69bc6faba2b02965f9a3720acc29581c"
+    }
+   }
+  },
+  {
+   "job": "W2-c002",
+   "subjob": "u10",
+   "job_id": "ad-W2-c002-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c002-u10/out.10.0.safetensors",
+     "sha256": "fc0f86ceb298bc60a93c8b0cc0275a8c43c5036edf4efa221e843eaf599e78d3"
+    }
+   }
+  },
+  {
+   "job": "W2-c003",
+   "subjob": "u10",
+   "job_id": "ad-W2-c003-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c003-u10/out.10.0.safetensors",
+     "sha256": "eb2056aeeb873e4d6eb181ba14c762a229e1073797690a1dedf5f08809d6e3f2"
+    }
+   }
+  },
+  {
+   "job": "W2-c004",
+   "subjob": "u10",
+   "job_id": "ad-W2-c004-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c004-u10/out.10.0.safetensors",
+     "sha256": "8e48bb391850727bfdcb43a41b2d07f6d69a9395abaa42d9584374b994ee5e31"
+    }
+   }
+  },
+  {
+   "job": "W2-c005",
+   "subjob": "u10",
+   "job_id": "ad-W2-c005-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c005-u10/out.10.0.safetensors",
+     "sha256": "95e24961ef891ec34e2c2488334b56df61eb7df637aa1280b79fc41837e8a763"
+    }
+   }
+  },
+  {
+   "job": "W2-c006",
+   "subjob": "u10",
+   "job_id": "ad-W2-c006-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c006-u10/out.10.0.safetensors",
+     "sha256": "b75c57611c68bdeaab612da1e23e3b4f23358165394db0b464926d9228185ca1"
+    }
+   }
+  },
+  {
+   "job": "W2-c007",
+   "subjob": "u10",
+   "job_id": "ad-W2-c007-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c007-u10/out.10.0.safetensors",
+     "sha256": "f9385824feccb4f6d2026b9560b21ba5482edc02bb31822f76a435dcbfae4da6"
+    }
+   }
+  },
+  {
+   "job": "W2-c008",
+   "subjob": "u10",
+   "job_id": "ad-W2-c008-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c008-u10/out.10.0.safetensors",
+     "sha256": "4a9b5ff0a3049c3dd9149b61c07cb114457eacc3522de5676fe488df4f1bc4db"
+    }
+   }
+  },
+  {
+   "job": "W2-c009",
+   "subjob": "u10",
+   "job_id": "ad-W2-c009-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c009-u10/out.10.0.safetensors",
+     "sha256": "c640b5704e779166d6247df54cc0b3baab896d30632bfbe1a83341a19c83792f"
+    }
+   }
+  },
+  {
+   "job": "W2-c010",
+   "subjob": "u10",
+   "job_id": "ad-W2-c010-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c010-u10/out.10.0.safetensors",
+     "sha256": "0beadfe0b04b716005b95eb81766fb1d9a0f636fe8f168e2facef7dd2e3d8c09"
+    }
+   }
+  },
+  {
+   "job": "W2-c011",
+   "subjob": "u10",
+   "job_id": "ad-W2-c011-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c011-u10/out.10.0.safetensors",
+     "sha256": "bdcb7cd6554f0a7e5ab9e5969ea7ea42da16e28ae6a425ced8b1dbbc8fbc2d35"
+    }
+   }
+  },
+  {
+   "job": "W2-c012",
+   "subjob": "u10",
+   "job_id": "ad-W2-c012-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c012-u10/out.10.0.safetensors",
+     "sha256": "5f8ea7e2a7bd0979b11ea63bb26b73bbcaad9183a8b880cbb60e10a06abaadcd"
+    }
+   }
+  },
+  {
+   "job": "W2-c013",
+   "subjob": "u10",
+   "job_id": "ad-W2-c013-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c013-u10/out.10.0.safetensors",
+     "sha256": "d125cdb456bd288489f92817c6604d743db688f2b2cf120b51af4a88e7b5d974"
+    }
+   }
+  },
+  {
+   "job": "W2-c014",
+   "subjob": "u10",
+   "job_id": "ad-W2-c014-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c014-u10/out.10.0.safetensors",
+     "sha256": "02a91702258479c9ca3f01edb4bebe6c79de3bef6c169ff35c68cd8fb4ee43d3"
+    }
+   }
+  },
+  {
+   "job": "W2-c015",
+   "subjob": "u10",
+   "job_id": "ad-W2-c015-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c015-u10/out.10.0.safetensors",
+     "sha256": "640e6ab347a444f97507a654215e6198f659ddfdf2e7ca384525ff41733ad053"
+    }
+   }
+  },
+  {
+   "job": "W2-c016",
+   "subjob": "u10",
+   "job_id": "ad-W2-c016-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c016-u10/out.10.0.safetensors",
+     "sha256": "f7926c42f7620d3425b8b1355d6b5dabc398d13a7d65c36be96a210aa68385ea"
+    }
+   }
+  },
+  {
+   "job": "W2-c017",
+   "subjob": "u10",
+   "job_id": "ad-W2-c017-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c017-u10/out.10.0.safetensors",
+     "sha256": "c535096ef75c994f682bc874b4e621567aa03502600b715a9bcacd88c5b4bbba"
+    }
+   }
+  },
+  {
+   "job": "W2-c018",
+   "subjob": "u10",
+   "job_id": "ad-W2-c018-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c018-u10/out.10.0.safetensors",
+     "sha256": "8e443bdb7f6e008ca48c33e9246a7b4728eb60e90510230b4680d845aad6d11c"
+    }
+   }
+  },
+  {
+   "job": "W2-c019",
+   "subjob": "u10",
+   "job_id": "ad-W2-c019-u10",
+   "sink": "10",
+   "sink_type": "KSampler",
+   "outputs": {
+    "out.10.0": {
+     "file": "outputs/ad-W2-c019-u10/out.10.0.safetensors",
+     "sha256": "2b8cf6235164cb7eb608797120df762cec2219e0589714806c10d89c395de45c"
+    }
+   }
+  }
+ ]
+}

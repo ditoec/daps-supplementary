@@ -1,0 +1,47 @@
+{
+ "calibrated_pairs": [
+  [
+   "spark",
+   "spark"
+  ],
+  [
+   "rtx3090",
+   "spark"
+  ],
+  [
+   "rtx4090",
+   "spark"
+  ],
+  [
+   "rtx5090",
+   "spark"
+  ],
+  [
+   "spark",
+   "rtx4090"
+  ],
+  [
+   "rtx3090",
+   "rtx4090"
+  ],
+  [
+   "rtx5090",
+   "rtx4090"
+  ]
+ ],
+ "p": {
+  "sampler": 0.1,
+  "default": 0.1
+ },
+ "k": 3,
+ "c0": 0.0,
+ "T": 30,
+ "rho": 1.0,
+ "v0": 0.0,
+ "settlement_fee": 0.0,
+ "value_of_time": 1.0,
+ "price_per_s": 1.0,
+ "base_bond": 0.0,
+ "replace_delay_s": 0.0,
+ "note": "wpD3 planning config: calibrated pairs and sampling rates from freeze_wpD.json 'verification'; k = 3, T = 30 (ESJ); the money parameters are not set by the freeze and stay at the model defaults (settlement fee 0, value of time 1, price 1). Verification is priced in the plan only: the testbed coordinator does not re-execute sub-jobs"
+}

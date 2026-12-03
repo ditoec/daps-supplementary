@@ -1,0 +1,345 @@
+{
+ "workflow_id": "W4",
+ "items": [
+  {
+   "job": "W4-p000",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p000-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p000-u21_3/out.3.0.safetensors",
+     "sha256": "c9e4cd432f1eb03c59e3047cedcb80d408217f3bd6dcc3ed4751e1ecdc02ec8d"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p000-u21_3/out.3.1.safetensors",
+     "sha256": "d85f58c241b49ab1baaca6facbd62e5c94e07f54e0c5fdd9bcf79b457d38954a"
+    }
+   }
+  },
+  {
+   "job": "W4-p001",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p001-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p001-u21_3/out.3.0.safetensors",
+     "sha256": "7ff11da4e59f206a5fb9564da508cc3694b5eeeaabf5af103674ed1de0e26ef5"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p001-u21_3/out.3.1.safetensors",
+     "sha256": "33a032d4f57ce5477c8e713f0df9730a069ab8563ff81bb2b3d6cadb771de26c"
+    }
+   }
+  },
+  {
+   "job": "W4-p002",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p002-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p002-u21_3/out.3.0.safetensors",
+     "sha256": "4f567f2941d6ccafb91b4c992d33430da3d5a5b433c530ae711f541cabb485e4"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p002-u21_3/out.3.1.safetensors",
+     "sha256": "2def575b867aefd41eefaa54cd758f79e5b308419a2db45bdfdcbee36ecbfa81"
+    }
+   }
+  },
+  {
+   "job": "W4-p003",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p003-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p003-u21_3/out.3.0.safetensors",
+     "sha256": "f36fa113cb7b9327dbeb5773eca8d3a409b14e99fddcbc868c50ddcb8a31ebec"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p003-u21_3/out.3.1.safetensors",
+     "sha256": "99a7de047ae94201a9ac1c81677b8ee58f5f425197a76387226749a4b9ae244b"
+    }
+   }
+  },
+  {
+   "job": "W4-p004",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p004-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p004-u21_3/out.3.0.safetensors",
+     "sha256": "97091ec0fb8f32648fef4d9cb8e2e9e80afb940ec1a14118b8579774ff7be361"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p004-u21_3/out.3.1.safetensors",
+     "sha256": "014b5546f05fb7adcb73fdcfc601b5d4e5ce9bf99bf437d3b284af5b0fa9eee3"
+    }
+   }
+  },
+  {
+   "job": "W4-p005",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p005-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p005-u21_3/out.3.0.safetensors",
+     "sha256": "fbde10612f2486295d57e7f53aaf582ee9929d30d3c31beb19ee6106a7d44040"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p005-u21_3/out.3.1.safetensors",
+     "sha256": "909dc51e4471ddf2b9dded6d06ce8203c7db291aaca840426229293eab570dfd"
+    }
+   }
+  },
+  {
+   "job": "W4-p006",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p006-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p006-u21_3/out.3.0.safetensors",
+     "sha256": "349784a31afc9ebdae438194a87e032f8d859c84ded06b06dc6119ecd3244524"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p006-u21_3/out.3.1.safetensors",
+     "sha256": "41da86bb3e74327c1d69663c41a1330033308446222f697f766f8ef54dd2c3c1"
+    }
+   }
+  },
+  {
+   "job": "W4-p007",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p007-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p007-u21_3/out.3.0.safetensors",
+     "sha256": "8db121c0bbb8dfc21e3867b3bcd1b215c661ad7b6cf8a44aa6a646270063eca6"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p007-u21_3/out.3.1.safetensors",
+     "sha256": "23aa0ab8894924a0bf47c073adacbd970b747f696605425698db06c2311800a9"
+    }
+   }
+  },
+  {
+   "job": "W4-p008",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p008-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p008-u21_3/out.3.0.safetensors",
+     "sha256": "6c49e8938f46e9f08eaacfb80fbb32f272b04ea7fbff398439e900e6148599e4"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p008-u21_3/out.3.1.safetensors",
+     "sha256": "05659a63857cc364a7e31aa02ffe3d9f5847d3fcac77630242d12766b2428529"
+    }
+   }
+  },
+  {
+   "job": "W4-p009",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p009-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p009-u21_3/out.3.0.safetensors",
+     "sha256": "8f76f042b03784747582f6b80b882ffceb04e65a74b8b29f4936cc9ec1a1c72d"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p009-u21_3/out.3.1.safetensors",
+     "sha256": "58cc0d752fc9c3e43e36877670449313baf8f63109e5b2538a4632bed4fe3b56"
+    }
+   }
+  },
+  {
+   "job": "W4-p010",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p010-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p010-u21_3/out.3.0.safetensors",
+     "sha256": "d5892f99e98120918dee209a741368f1babc79401bb32346a5c42921f55bab49"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p010-u21_3/out.3.1.safetensors",
+     "sha256": "0c8b4aef6fef16df9e9c0d9bd2c3ba86329ed281f17f6b02644f99464ed47202"
+    }
+   }
+  },
+  {
+   "job": "W4-p011",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p011-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p011-u21_3/out.3.0.safetensors",
+     "sha256": "c7176ea7069d574f535b21d2a6decc9ae45f1ca530b63b34281bf094634f6952"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p011-u21_3/out.3.1.safetensors",
+     "sha256": "f57175aa54e84232cb68bedb49596ba76ca6a6c291e1d2b179518ebbbea1932a"
+    }
+   }
+  },
+  {
+   "job": "W4-p012",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p012-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p012-u21_3/out.3.0.safetensors",
+     "sha256": "01d3abc94666d2a3213c1ffca0d2fca0bb38e5e4c27d7a3dd746f066c5239560"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p012-u21_3/out.3.1.safetensors",
+     "sha256": "b5d8d8016b2d89fd532655e92b53d4fd4733332bc72d13a783f09a168c8ca434"
+    }
+   }
+  },
+  {
+   "job": "W4-p013",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p013-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p013-u21_3/out.3.0.safetensors",
+     "sha256": "ede29b68b5a86cd258054fc436b70ebc318bb88952458ecd1e93d23de8e987f2"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p013-u21_3/out.3.1.safetensors",
+     "sha256": "7691ae4e47b3452fd9d30b1320f853e8593f61a9d4c8e898d4acae146b0251db"
+    }
+   }
+  },
+  {
+   "job": "W4-p014",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p014-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p014-u21_3/out.3.0.safetensors",
+     "sha256": "37c9f4533354190e09f195c4e58a338ccacf39db8a0879102ecf1393cb7beb7b"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p014-u21_3/out.3.1.safetensors",
+     "sha256": "94f7c674cfa15479e2382a5f85543b8ba899e5ae99bf4fef070c9248010994f2"
+    }
+   }
+  },
+  {
+   "job": "W4-p015",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p015-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p015-u21_3/out.3.0.safetensors",
+     "sha256": "2dfa2b65f539a8a9f4ac0838fd08702a801c53bc00d42258336e980cd875d104"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p015-u21_3/out.3.1.safetensors",
+     "sha256": "27dfcf2c2ec41f74ab0fed1e77e85cd8f52d08ffddaf4a6b591438b2dd01b336"
+    }
+   }
+  },
+  {
+   "job": "W4-p016",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p016-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p016-u21_3/out.3.0.safetensors",
+     "sha256": "79ff90c65ad9d59668c80cd46efa9d7fdda9e78e3704d7da2dd6cbd722aa7963"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p016-u21_3/out.3.1.safetensors",
+     "sha256": "c57521792a604ea5f15193b1fa12e3a9400c81ce843fbd034f4dc913b7e7e3c7"
+    }
+   }
+  },
+  {
+   "job": "W4-p017",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p017-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p017-u21_3/out.3.0.safetensors",
+     "sha256": "e8bbb7c42ea465cc9e57e3befd9c427b1f5cbc2016360886273107c04e5937e4"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p017-u21_3/out.3.1.safetensors",
+     "sha256": "4ed85836e6d129544989d2b06c5f5f5399e21d53d8ac5dae69402242a84b7758"
+    }
+   }
+  },
+  {
+   "job": "W4-p018",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p018-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p018-u21_3/out.3.0.safetensors",
+     "sha256": "020893a91068e4b6bee74126b0fdb581b58ae7ad9fadc7e5fddd3e1ae7c0444f"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p018-u21_3/out.3.1.safetensors",
+     "sha256": "6af58002200dba0529db525801d1a97d61f342c14a59099cf068fd8e5b58d648"
+    }
+   }
+  },
+  {
+   "job": "W4-p019",
+   "subjob": "u21+3",
+   "job_id": "ad-W4-p019-u21_3",
+   "sink": "3",
+   "sink_type": "KSamplerTrajectory",
+   "outputs": {
+    "out.3.0": {
+     "file": "outputs/ad-W4-p019-u21_3/out.3.0.safetensors",
+     "sha256": "199bc7fc271f7e505281091d2ffea3636cd9f2140967f6bb68474a876ba60626"
+    },
+    "out.3.1": {
+     "file": "outputs/ad-W4-p019-u21_3/out.3.1.safetensors",
+     "sha256": "887060b364fb80b66bf4ea6d44f61a1f6f8023f34aee62eca30afdf05c0cddde"
+    }
+   }
+  }
+ ]
+}

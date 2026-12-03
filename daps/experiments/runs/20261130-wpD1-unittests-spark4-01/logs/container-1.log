@@ -1,0 +1,15 @@
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+fatal: not a git repository (or any parent up to mount point /opt/esj)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+=========================== short test summary info ============================
+FAILED tests/unit/test_analysis_pipeline.py::test_capacity_and_placement_json_and_paper_sentences
+ERROR tests/unit/test_analysis.py::test_placeholder_when_missing_generated_when_present[attacks_nodes.json-attacks_sentence]
+ERROR tests/unit/test_analysis.py::test_placeholder_when_missing_generated_when_present[capacity.json-capacity_sentence]
+ERROR tests/unit/test_analysis.py::test_placeholder_when_missing_generated_when_present[economics.json-economics_sentence]
+ERROR tests/unit/test_analysis.py::test_placeholder_when_missing_generated_when_present[hv_nodes.json-hv_sentence]
+ERROR tests/unit/test_analysis.py::test_placeholder_when_missing_generated_when_present[placement.json-placement_sentence]
+ERROR tests/unit/test_analysis.py::test_placeholder_when_missing_generated_when_present[reclaim.json-reclaim_sentence]
+ERROR tests/unit/test_analysis.py::test_placeholder_when_missing_generated_when_present[simval.json-simval_sentence]
+ERROR tests/unit/test_analysis.py::test_sharing_and_settlement_need_their_files
+ERROR tests/unit/test_analysis.py::test_invalid_json_keeps_the_placeholder - ...
+1 failed, 312 passed, 2 skipped, 9 errors in 56.65s

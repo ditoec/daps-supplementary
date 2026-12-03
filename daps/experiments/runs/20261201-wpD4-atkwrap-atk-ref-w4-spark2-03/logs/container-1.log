@@ -1,0 +1,7 @@
+usage: attack_run.py provide [-h] --name NAME --device DEVICE --worker WORKER
+                             --handoff HANDOFF [--units UNITS] --inputs-run
+                             INPUTS_RUN
+                             [--attack {none,AD1,AD2,AD3,AD4,AD5,AD6,AD7,AD8,AD9}]
+                             [--variant VARIANT] [--role {provider,verifier}]
+                             [--seed SEED]
+attack_run.py provide: error: argument --inputs-run: expected one argument

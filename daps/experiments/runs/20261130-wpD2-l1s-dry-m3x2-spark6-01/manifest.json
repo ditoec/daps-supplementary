@@ -1,0 +1,63 @@
+{
+ "run_id": "20261130-wpD2-l1s-dry-m3x2-spark6-01",
+ "wp": "wpD2",
+ "purpose": "L1-S honest variation of W1 under GPU sharing",
+ "git_commit": "86e16bd63f51e6c0ff68e4432f9f1a67c07f0765",
+ "git_dirty": false,
+ "trajver_version": "0.1.0",
+ "comfyui_commit": "8b25bbc371b73e876996cf14c917d075d78de2ee",
+ "cli_flags": [],
+ "node": {
+  "hostname": "spark6-esj",
+  "os": "Linux-7.0.0-1019-nvidia-aarch64-with-glibc2.39",
+  "cpu_isa": "aarch64",
+  "cpu_model": "aarch64",
+  "python": "3.12.13",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu_name": "NVIDIA GB10",
+  "compute_capability": [
+   12,
+   1
+  ],
+  "gpu_uuid": "6b8dba45-a489-aa92-a4c8-960caabccf32",
+  "driver": "580.178.04"
+ },
+ "start_time": "2026-11-30T17:08:53.196691+00:00",
+ "sharing": {
+  "mode": "M3",
+  "slots": 2
+ },
+ "prompt_set": {
+  "file": "prompts_cal.txt",
+  "sha256": "1ced383d74d80225262279dff15db5982dd9241829e598d58efb66915b068b34",
+  "n": 2
+ },
+ "seed": 0,
+ "daps_commit": "86e16bd63f51e6c0ff68e4432f9f1a67c07f0765",
+ "trajver_commit": "10a800730714b4ff6c9b6cdf6295ff0801939081",
+ "policy": "none",
+ "policy_params": {
+  "sharing_mode": "M3",
+  "slots": 2
+ },
+ "workflow_id": "W1",
+ "workflow_sha256": "b810185710af31a265805de021f1de5e25212c56298f6bb35e21976d76db7837",
+ "profiles_sha256": null,
+ "links_sha256": null,
+ "link_profile": {},
+ "mem_cap_gb": {
+  "slot0": 24.0
+ },
+ "request_trace_sha256": null,
+ "arrival_rate": null,
+ "verification_config_sha256": null,
+ "checks_freeze_sha256": null,
+ "availability_trace_sha256": null,
+ "reclaim_source": "none",
+ "power_sampling_ms": null,
+ "power_log_sha256": null,
+ "evidence_level": "testbed",
+ "image_digest": "sha256:5a4781c0b6041dedc2ebf42c75c4ce91899b9e3c5aca968ada3a8e28e3814c7f",
+ "end_time": "2026-11-30T17:09:58.618602+00:00"
+}

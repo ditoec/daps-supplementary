@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "/opt/esj/code/daps-ws/daps/tools/worker_smoke.py", line 206, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/opt/esj/code/daps-ws/daps/tools/worker_smoke.py", line 201, in main
+    return mode_exec(run_dir, total, a.cap_gb, cmd)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/esj/code/daps-ws/daps/tools/worker_smoke.py", line 176, in mode_exec
+    r = subprocess.run(cmd, cwd=str(WS / "daps"))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/esj/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/esj/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/opt/esj/python/cpython-3.12.13-linux-aarch64-gnu/lib/python3.12/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: '--cap-gb'

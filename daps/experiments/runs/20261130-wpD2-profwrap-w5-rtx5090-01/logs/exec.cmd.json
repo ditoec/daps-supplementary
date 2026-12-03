@@ -1,0 +1,23 @@
+[
+ "/work/esj/venv-main/bin/python",
+ "-m",
+ "daps.profile",
+ "--worker",
+ "http://127.0.0.1:47101",
+ "--handoff",
+ "127.0.0.1:47103",
+ "--workflow",
+ "W5",
+ "--device",
+ "rtx5090",
+ "--cap",
+ "31",
+ "--name",
+ "prof-w5-rtx5090",
+ "--cold",
+ "2",
+ "--warm",
+ "4",
+ "--power-ms",
+ "100"
+]

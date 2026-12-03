@@ -1,0 +1,53 @@
+{
+ "purpose": "pre-registered confirmatory run (freeze_wpD.json 'confirmatory': H2 and H7; confirmatory split prompts_confirm200.txt, request trace seed 20261202, 5 repetitions), block: worker cap 12 GB. H2 cells P0 vs D, H7 cells D vs D-ver; same link profile and pool as wpD3; cell order randomized with the wpD3 order seed 20261201",
+ "cells": [
+  {
+   "name": "confirm-w2-c12-p0",
+   "workflow": "W2",
+   "policy": "P0",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 5
+  },
+  {
+   "name": "confirm-w2-c12-d",
+   "workflow": "W2",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 5
+  },
+  {
+   "name": "confirm-w2-c12-d-ver",
+   "workflow": "W2",
+   "policy": "D-ver",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 5
+  },
+  {
+   "name": "confirm-w4-c12-p0",
+   "workflow": "W4",
+   "policy": "P0",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 5
+  },
+  {
+   "name": "confirm-w4-c12-d",
+   "workflow": "W4",
+   "policy": "D",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 5
+  },
+  {
+   "name": "confirm-w4-c12-d-ver",
+   "workflow": "W4",
+   "policy": "D-ver",
+   "link_profile": "home100m40ms",
+   "mem_cap_gb": 12,
+   "reps": 5
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "run_id": "20261201-wpD3-h2x-w2-c12-dcal-01",
+ "wp": "wpD3",
+ "purpose": "testbed cell h2x-w2-c12-dcal: W2, policy D-cal, links fabric, 10 requests (closed loop)",
+ "git_commit": "6ebab92f1cb489023cc4fc24e76f9291a6002250",
+ "git_dirty": false,
+ "trajver_version": "0.1.0",
+ "comfyui_commit": "8b25bbc371b73e876996cf14c917d075d78de2ee",
+ "cli_flags": [],
+ "node": {
+  "hostname": "66856bc87551",
+  "os": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+  "cpu_isa": "x86_64",
+  "cpu_model": "x86_64",
+  "python": "3.12.13",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpu_name": "NVIDIA GeForce RTX 4090",
+  "compute_capability": [
+   8,
+   9
+  ],
+  "gpu_uuid": "75daa3c7-b9d6-5c66-828e-6e58b0a25da0",
+  "driver": "595.112.07"
+ },
+ "start_time": "2026-12-01T18:44:07.439343+00:00",
+ "prompt_set": {
+  "file": "prompts_dev.txt",
+  "sha256": "01548d99259781bb0cae4ef02802f55afa2eb7e5c456cce80190da7b6ac8c646"
+ },
+ "seed": 11,
+ "freeze_sha256": null,
+ "cell": {
+  "name": "h2x-w2-c12-dcal",
+  "workflow": "W2",
+  "policy": "D-cal",
+  "link_profile": "fabric",
+  "reps": 10,
+  "mem_cap_gb": 12
+ },
+ "grid": {
+  "file": "grid_h2_c12.json",
+  "sha256": "594bf3a15a23ee423b663341db19ca36e46ba30f2e817d26f3d2597c79581318",
+  "shuffle_seed": 20261202
+ },
+ "daps_commit": "6ebab92f1cb489023cc4fc24e76f9291a6002250",
+ "trajver_commit": "10a800730714b4ff6c9b6cdf6295ff0801939081",
+ "policy": "D-cal",
+ "policy_params": {},
+ "workflow_id": "W2",
+ "workflow_sha256": "98100ce447043c811911ee8fd42cce4ce8e50e14026b070b0a8ecd69afdbb6e2",
+ "profiles_sha256": "564005405546cd97d5a0c553e2fce4091ccb8660d5ecd04f34b7f4e7168805e5",
+ "links_sha256": "57816fafd0ebb0e7863e451c7d19b14bbe073a7b727c83909f5e78279b87bf79",
+ "link_profile": {
+  "pod1": "fabric",
+  "pod2": "fabric",
+  "pod3": "fabric",
+  "pod4": "fabric"
+ },
+ "mem_cap_gb": {
+  "pod1": 12.0,
+  "pod2": 12.0,
+  "pod3": 12.0,
+  "pod4": 12.0
+ },
+ "request_trace_sha256": "65ce8e09625c1d432795da663b5b6b6d72499bfb5298a9458d46e5bd605db2e6",
+ "arrival_rate": 0.0,
+ "verification_config_sha256": "533e09c7fea2e55329a79f75451028e57da0d1090616c552e5ccc37daa10da39",
+ "checks_freeze_sha256": null,
+ "availability_trace_sha256": null,
+ "reclaim_source": "none",
+ "power_sampling_ms": null,
+ "power_log_sha256": null,
+ "evidence_level": "testbed",
+ "end_time": "2026-12-01T18:45:34.946280+00:00"
+}

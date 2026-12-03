@@ -1,0 +1,18 @@
+2026-12-01T18:30:16Z [pod1] profile W2 cap=12
+2026-12-01T18:32:29Z [pod1] profile W2 rc=0
+2026-12-01T18:32:29Z [pod1] profile W4 cap=12
+2026-12-01T18:40:25Z [pod1] profile W4 rc=0
+2026-12-01T18:40:25Z [pod1] merge rc=0
+2026-12-01T18:40:25Z [pod1] put h2/profiles-c12-pod1.json
+2026-12-01T18:43:39Z [pod1] serve 20261201-h2ext-serve-c12-pod1-01 cap=12 bind=<private-ip> started (pid 1737)
+2026-12-01T18:44:06Z [pod1] coordinator c12 started (pid 1884)
+2026-12-01T19:15:08Z [pod1] serve 20261201-h2ext-serve-c16-pod1-01 cap=16 bind=<private-ip> started (pid 11173)
+2026-12-01T19:15:32Z [pod1] put h2/h2-runs-c12-pod1.tar (chunked)
+2026-12-01T19:15:42Z [pod1] coordinator c16 started (pid 11345)
+2026-12-01T19:44:43Z [pod1] put h2/h2-runs-c16-pod1.tar (chunked)
+2026-12-01T19:44:48Z [pod1] serve 20261201-h2ext-serve-c235-pod1-01 cap=23.5 bind=<private-ip> started (pid 22527)
+2026-12-01T19:45:22Z [pod1] coordinator c24 started (pid 22673)
+2026-12-01T19:55:29Z [pod1] put h2/h2-runs-c24-pod1.tar (chunked)
+2026-12-01T19:55:29Z [pod1] put h2/coord-c12.txt
+2026-12-01T19:55:29Z [pod1] put h2/coord-c16.txt
+2026-12-01T19:55:29Z [pod1] put h2/coord-c24.txt

@@ -1,0 +1,108 @@
+{
+ "run_id": "20261201-wpD3-d3-w3-c24-d-res-01",
+ "policy": "D-res",
+ "workflow": "W3",
+ "link_profile": "home100m40ms",
+ "evidence_level": "testbed",
+ "requests": [
+  {
+   "id": "j11-00000",
+   "workflow": "W3",
+   "status": "done",
+   "latency": 28.727920872624964,
+   "K": 9,
+   "est_makespan_s": 15.991562240757048,
+   "assign": {
+    "s0": "spark5",
+    "s1": "spark6",
+    "s2": "spark3",
+    "s3": "spark4",
+    "s4": "spark3",
+    "s5": "spark4",
+    "s6": "spark5",
+    "s7": "spark6",
+    "s8": "spark3"
+   }
+  },
+  {
+   "id": "j11-00001",
+   "workflow": "W3",
+   "status": "done",
+   "latency": 22.839466674253345,
+   "K": 9,
+   "est_makespan_s": 15.991562240757048,
+   "assign": {
+    "s0": "spark5",
+    "s1": "spark6",
+    "s2": "spark3",
+    "s3": "spark4",
+    "s4": "spark3",
+    "s5": "spark4",
+    "s6": "spark5",
+    "s7": "spark6",
+    "s8": "spark3"
+   }
+  },
+  {
+   "id": "j11-00002",
+   "workflow": "W3",
+   "status": "done",
+   "latency": 23.00543612986803,
+   "K": 9,
+   "est_makespan_s": 15.991562240757048,
+   "assign": {
+    "s0": "spark5",
+    "s1": "spark6",
+    "s2": "spark3",
+    "s3": "spark4",
+    "s4": "spark3",
+    "s5": "spark4",
+    "s6": "spark5",
+    "s7": "spark6",
+    "s8": "spark3"
+   }
+  },
+  {
+   "id": "j11-00003",
+   "workflow": "W3",
+   "status": "done",
+   "latency": 22.923010658938438,
+   "K": 9,
+   "est_makespan_s": 15.991562240757048,
+   "assign": {
+    "s0": "spark5",
+    "s1": "spark6",
+    "s2": "spark3",
+    "s3": "spark4",
+    "s4": "spark3",
+    "s5": "spark4",
+    "s6": "spark5",
+    "s7": "spark6",
+    "s8": "spark3"
+   }
+  },
+  {
+   "id": "j11-00004",
+   "workflow": "W3",
+   "status": "done",
+   "latency": 23.049817437771708,
+   "K": 9,
+   "est_makespan_s": 15.991562240757048,
+   "assign": {
+    "s0": "spark5",
+    "s1": "spark6",
+    "s2": "spark3",
+    "s3": "spark4",
+    "s4": "spark3",
+    "s5": "spark4",
+    "s6": "spark5",
+    "s7": "spark6",
+    "s8": "spark3"
+   }
+  }
+ ],
+ "n": 5,
+ "n_done": 5,
+ "latency_median_s": 23.00543612986803,
+ "closed_loop": true
+}

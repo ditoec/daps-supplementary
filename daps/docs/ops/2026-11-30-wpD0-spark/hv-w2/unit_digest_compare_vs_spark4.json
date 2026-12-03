@@ -1,0 +1,155 @@
+{
+ "reference": "spark4",
+ "pairs": {
+  "spark1": {
+   "EmptyLatentImage": {
+    "n": 30,
+    "equal": 30,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncode": {
+    "n": 60,
+    "equal": 60,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncodeSDXLRefiner": {
+    "n": 60,
+    "equal": 60,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "VAEDecode": {
+    "n": 30,
+    "equal": 30,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  },
+  "spark2": {
+   "EmptyLatentImage": {
+    "n": 30,
+    "equal": 30,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncode": {
+    "n": 60,
+    "equal": 60,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncodeSDXLRefiner": {
+    "n": 60,
+    "equal": 60,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "VAEDecode": {
+    "n": 30,
+    "equal": 30,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  },
+  "spark3": {
+   "EmptyLatentImage": {
+    "n": 30,
+    "equal": 30,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncode": {
+    "n": 60,
+    "equal": 60,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncodeSDXLRefiner": {
+    "n": 60,
+    "equal": 60,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "VAEDecode": {
+    "n": 30,
+    "equal": 30,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  },
+  "spark5": {
+   "EmptyLatentImage": {
+    "n": 30,
+    "equal": 30,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncode": {
+    "n": 60,
+    "equal": 60,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncodeSDXLRefiner": {
+    "n": 60,
+    "equal": 60,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "VAEDecode": {
+    "n": 30,
+    "equal": 30,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  },
+  "spark6": {
+   "EmptyLatentImage": {
+    "n": 30,
+    "equal": 30,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncode": {
+    "n": 60,
+    "equal": 60,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "CLIPTextEncodeSDXLRefiner": {
+    "n": 60,
+    "equal": 60,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   },
+   "VAEDecode": {
+    "n": 30,
+    "equal": 30,
+    "missing": 0,
+    "errors": 0,
+    "differs": []
+   }
+  }
+ }
+}

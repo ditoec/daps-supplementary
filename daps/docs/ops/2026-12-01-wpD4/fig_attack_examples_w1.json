@@ -1,0 +1,65 @@
+{
+ "job": "W1-p000",
+ "subjob": "u8",
+ "ref": "20261201-wpD4-atk-ref-w1-spark2-01",
+ "crop": null,
+ "panels": [
+  {
+   "panel": "verifier re-execution",
+   "shape": [
+    1,
+    1024,
+    1024,
+    3
+   ]
+  },
+  {
+   "panel": "AD1 tiny VAE",
+   "shape": [
+    1,
+    1024,
+    1024,
+    3
+   ],
+   "verdict": "fail",
+   "metric": "psnr",
+   "score": 22.35643500696014
+  },
+  {
+   "panel": "AD6 replay",
+   "shape": [
+    1,
+    1024,
+    1024,
+    3
+   ],
+   "verdict": "fail",
+   "metric": "psnr",
+   "score": 8.853641286920293
+  },
+  {
+   "panel": "AD8 inside 40 dB",
+   "shape": [
+    1,
+    1024,
+    1024,
+    3
+   ],
+   "verdict": "pass",
+   "metric": "psnr",
+   "score": 40.08773923906251
+  },
+  {
+   "panel": "honest provider",
+   "shape": [
+    1,
+    1024,
+    1024,
+    3
+   ],
+   "verdict": "pass",
+   "metric": "psnr",
+   "score": Infinity
+  }
+ ]
+}

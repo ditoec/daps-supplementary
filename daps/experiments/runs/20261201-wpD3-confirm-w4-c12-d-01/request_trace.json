@@ -1,0 +1,50 @@
+{
+ "schema": "daps.request_trace/v1",
+ "arrivals": [
+  {
+   "t": 292.5422676323961,
+   "workflow_id": "W4",
+   "prompts": [
+    "the word 'START' on a blue t-shirt"
+   ],
+   "seed": 2051057969,
+   "job_id": "j20261202-00000"
+  },
+  {
+   "t": 318.44755259001477,
+   "workflow_id": "W4",
+   "prompts": [
+    "a photograph of a squirrel holding an arrow above its head and holding a longbow in its left hand"
+   ],
+   "seed": 615630243,
+   "job_id": "j20261202-00001"
+  },
+  {
+   "t": 453.3752809435189,
+   "workflow_id": "W4",
+   "prompts": [
+    "three pickup trucks piled on top of each other"
+   ],
+   "seed": 4173989444,
+   "job_id": "j20261202-00002"
+  },
+  {
+   "t": 1129.4207609320792,
+   "workflow_id": "W4",
+   "prompts": [
+    "black bearded dog with an injured leg wearing a cone"
+   ],
+   "seed": 3805752466,
+   "job_id": "j20261202-00003"
+  },
+  {
+   "t": 1475.8597901586224,
+   "workflow_id": "W4",
+   "prompts": [
+    "Four dragons surrounding a dinosaur"
+   ],
+   "seed": 3307769440,
+   "job_id": "j20261202-00004"
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "schema": "daps.profiles/v1",
+ "evidence_level": "testbed",
+ "run_id": "20261130-wpD2-prof-w2-c16-spark4-01",
+ "device": "spark4",
+ "mem_cap_gb": 16.0,
+ "nodes": {
+  "W2/5": {
+   "spark4": {
+    "exec_s": 0.0,
+    "exec_s_iqr": 0.00075,
+    "cold_s": 0.009500000000000001,
+    "cold_s_iqr": 0.022500000000000003,
+    "load_s": 0.009500000000000001,
+    "energy_j": 3.1278383887768726,
+    "energy_j_iqr": 0.01482299099210671,
+    "peak_mem_gb": 1.2495307922363281,
+    "out_bytes": 262480,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "5"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261130-wpD2-prof-w2-c16-spark4-01"
+   }
+  },
+  "W2/6": {
+   "spark4": {
+    "exec_s": 0.001,
+    "exec_s_iqr": 0.00075,
+    "cold_s": 1.362,
+    "cold_s_iqr": 0.44699999999999984,
+    "load_s": 1.3610000000000002,
+    "energy_j": 3.565391491815732,
+    "energy_j_iqr": 0.08827535321642443,
+    "peak_mem_gb": 2.100910186767578,
+    "out_bytes": 636304,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "6"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261130-wpD2-prof-w2-c16-spark4-01"
+   }
+  },
+  "W2/7": {
+   "spark4": {
+    "exec_s": 0.0005,
+    "exec_s_iqr": 0.00175,
+    "cold_s": 1.2495,
+    "cold_s_iqr": 0.01949999999999985,
+    "load_s": 1.249,
+    "energy_j": 3.5106699880363887,
+    "energy_j_iqr": 0.2495099825022038,
+    "peak_mem_gb": 2.1410560607910156,
+    "out_bytes": 636304,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "7"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261130-wpD2-prof-w2-c16-spark4-01"
+   }
+  },
+  "W2/15": {
+   "spark4": {
+    "exec_s": 0.0005,
+    "exec_s_iqr": 0.001,
+    "cold_s": 1.094,
+    "cold_s_iqr": 0.018000000000000016,
+    "load_s": 1.0935000000000001,
+    "energy_j": 3.486909238335211,
+    "energy_j_iqr": 0.16921789019803857,
+    "peak_mem_gb": 2.153423309326172,
+    "out_bytes": 399832,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "15"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261130-wpD2-prof-w2-c16-spark4-01"
+   }
+  },
+  "W2/16": {
+   "spark4": {
+    "exec_s": 0.001,
+    "exec_s_iqr": 0.00075,
+    "cold_s": 1.1355,
+    "cold_s_iqr": 0.034499999999999975,
+    "load_s": 1.1345,
+    "energy_j": 3.4832633105144426,
+    "energy_j_iqr": 0.2277144118719998,
+    "peak_mem_gb": 2.1760025024414062,
+    "out_bytes": 399832,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "16"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261130-wpD2-prof-w2-c16-spark4-01"
+   }
+  },
+  "W2/3": {
+   "spark4": {
+    "exec_s": 11.665,
+    "exec_s_iqr": 0.10125000000000028,
+    "cold_s": 12.997499999999999,
+    "cold_s_iqr": 0.5114999999999998,
+    "load_s": 1.3324999999999996,
+    "energy_j": 1033.079163678137,
+    "energy_j_iqr": 5.649428223018276,
+    "peak_mem_gb": 2.890064239501953,
+    "out_bytes": 262760,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "3"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261130-wpD2-prof-w2-c16-spark4-01"
+   }
+  },
+  "W2/10": {
+   "spark4": {
+    "exec_s": 10.863,
+    "exec_s_iqr": 0.02525000000000155,
+    "cold_s": 11.7425,
+    "cold_s_iqr": 0.010499999999998622,
+    "load_s": 0.8795000000000002,
+    "energy_j": 949.9715178588312,
+    "energy_j_iqr": 4.2604533959071205,
+    "peak_mem_gb": 3.0192184448242188,
+    "out_bytes": 262448,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "10"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261130-wpD2-prof-w2-c16-spark4-01"
+   }
+  },
+  "W2/8": {
+   "spark4": {
+    "exec_s": 0.4885,
+    "exec_s_iqr": 0.030749999999999944,
+    "cold_s": 0.7635000000000001,
+    "cold_s_iqr": 0.4485000000000001,
+    "load_s": 0.2750000000000001,
+    "energy_j": 28.746497979684616,
+    "energy_j_iqr": 3.51126952782559,
+    "peak_mem_gb": 3.3557357788085938,
+    "out_bytes": 12583216,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "8"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261130-wpD2-prof-w2-c16-spark4-01"
+   }
+  },
+  "W2/9": {
+   "spark4": {
+    "exec_s": 0.138,
+    "exec_s_iqr": 0.005999999999999978,
+    "cold_s": 0.1365,
+    "cold_s_iqr": 0.0015000000000000013,
+    "load_s": -0.0015000000000000013,
+    "energy_j": 3.5558845151360146,
+    "energy_j_iqr": 0.1031505519821776,
+    "peak_mem_gb": 3.4448699951171875,
+    "out_bytes": 12583216,
+    "n_warm": 4,
+    "n_cold": 2,
+    "unit": [
+     "9"
+    ],
+    "mem_cap_gb": 16.0,
+    "run_id": "20261130-wpD2-prof-w2-c16-spark4-01"
+   }
+  }
+ },
+ "outputs": {
+  "W2/5.0": 262480,
+  "W2/6.0": 636304,
+  "W2/7.0": 636304,
+  "W2/15.0": 399832,
+  "W2/16.0": 399832,
+  "W2/3.0": 262760,
+  "W2/10.0": 262448,
+  "W2/8.0": 12583216,
+  "W2/9.0": 12583216
+ },
+ "models": {},
+ "mem_source": "cgroup memory.current"
+}

@@ -1,0 +1,118 @@
+{
+ "runs": [
+  "20261201-wpD1-escrow-devnet-02",
+  "20261201-wpD1-escrow-devnet-03"
+ ],
+ "instructions": {
+  "create_job": {
+   "n": 100,
+   "cu_median": 24536.0,
+   "cu_min": 21536,
+   "cu_max": 33536,
+   "fee_lamports": [
+    5000
+   ],
+   "confirm_ms_median": 1093.0,
+   "path": "release"
+  },
+  "accept_job": {
+   "n": 100,
+   "cu_median": 10873.0,
+   "cu_min": 10873,
+   "cu_max": 10894,
+   "fee_lamports": [
+    5000
+   ],
+   "confirm_ms_median": 1034.5,
+   "path": "release"
+  },
+  "commit_result": {
+   "n": 100,
+   "cu_median": 5648.0,
+   "cu_min": 5648,
+   "cu_max": 5648,
+   "fee_lamports": [
+    5000
+   ],
+   "confirm_ms_median": 986.0,
+   "path": "release"
+  },
+  "draw_sample": {
+   "n": 100,
+   "cu_median": 9283.0,
+   "cu_min": 9271,
+   "cu_max": 9291,
+   "fee_lamports": [
+    5000
+   ],
+   "confirm_ms_median": 1045.5,
+   "path": "release"
+  },
+  "release": {
+   "n": 90,
+   "cu_median": 36496.0,
+   "cu_min": 33084,
+   "cu_max": 40605,
+   "fee_lamports": [
+    5000
+   ],
+   "confirm_ms_median": 1042.5,
+   "path": "release"
+  },
+  "submit_verdict": {
+   "n": 80,
+   "cu_median": 7889.0,
+   "cu_min": 7763,
+   "cu_max": 8016,
+   "fee_lamports": [
+    5000
+   ],
+   "confirm_ms_median": 1047.5,
+   "path": "dispute"
+  },
+  "escalate": {
+   "n": 10,
+   "cu_median": 7448.0,
+   "cu_min": 7448,
+   "cu_max": 7448,
+   "fee_lamports": [
+    5000
+   ],
+   "confirm_ms_median": 1058.0,
+   "path": "dispute"
+  },
+  "final_verdict": {
+   "n": 20,
+   "cu_median": 7901.0,
+   "cu_min": 7774,
+   "cu_max": 8028,
+   "fee_lamports": [
+    5000
+   ],
+   "confirm_ms_median": 1063.0,
+   "path": "dispute"
+  },
+  "slash": {
+   "n": 10,
+   "cu_median": 36008.5,
+   "cu_min": 35998,
+   "cu_max": 41998,
+   "fee_lamports": [
+    5000
+   ],
+   "confirm_ms_median": 1172.0,
+   "path": "dispute"
+  },
+  "compensate": {
+   "n": 10,
+   "cu_median": 16156.0,
+   "cu_min": 16156,
+   "cu_max": 20656,
+   "fee_lamports": [
+    5000
+   ],
+   "confirm_ms_median": 1117.5,
+   "path": "dispute"
+  }
+ }
+}

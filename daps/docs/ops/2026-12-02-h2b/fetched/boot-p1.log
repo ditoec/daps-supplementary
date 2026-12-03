@@ -1,0 +1,10 @@
+2026-12-02T07:28:46Z [p1] boot role=lead card=rtx4090 cap=12 ram=16 lifetime=76
+2026-12-02T07:28:48Z [p1] relay up on :8000
+2026-12-02T07:29:18Z [p1] code available; starting gpu_pass.sh (PASS=h2)
+2026-12-02T07:29:19Z [p1] dns: ok
+2026-12-02T07:31:19Z [p1] environment ready
+2026-12-02T07:31:19Z [p1] addresses: 172.20.0.2 10.0.6.22  -> using 10.0.6.22
+2026-12-02T07:31:22Z [h2b] serve-one: 20261202-wpD7-h2b-serve-rtx4090-01 cap=12 ram=0G (limit=0) bind=10.0.6.22 shape=home100m40ms
+started 20261202-wpD7-h2b-serve-rtx4090-01 (RAM limit: 0)
+2026-12-02T07:31:42Z [p1] worker 20261202-wpD7-h2b-serve-rtx4090-01 ready on 10.0.6.22 (RAM limit 0 GB)
+2026-12-02T07:38:23Z [p1] DONE seen: packing

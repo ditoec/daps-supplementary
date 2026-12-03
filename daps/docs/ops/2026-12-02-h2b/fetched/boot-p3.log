@@ -1,0 +1,19 @@
+2026-12-02T07:08:14Z [p3] boot role=worker card=rtx4090 cap=12 ram=16 lifetime=100
+2026-12-02T07:08:26Z [p3] code available; starting gpu_pass.sh (PASS=h2)
+2026-12-02T07:08:27Z [p3] dns: ok
+2026-12-02T07:10:27Z [p3] environment ready
+2026-12-02T07:10:27Z [p3] addresses: 172.20.0.2 10.0.144.227  -> using 10.0.144.227
+2026-12-02T07:10:30Z [h2b] serve-one: 20261202-wpD7-h2b-serve-rtx4090-01 cap=12 ram=0G (limit=0) bind=10.0.144.227 shape=home100m40ms
+started 20261202-wpD7-h2b-serve-rtx4090-01 (RAM limit: 0)
+2026-12-02T07:10:50Z [p3] worker 20261202-wpD7-h2b-serve-rtx4090-01 ready on 10.0.144.227 (RAM limit 0 GB)
+curl: (22) The requested URL returned error: 502
+curl: (22) The requested URL returned error: 502
+curl: (22) The requested URL returned error: 502
+curl: (22) The requested URL returned error: 502
+curl: (22) The requested URL returned error: 404
+curl: (22) The requested URL returned error: 502
+curl: (22) The requested URL returned error: 502
+curl: (22) The requested URL returned error: 502
+curl: (22) The requested URL returned error: 502
+curl: (22) The requested URL returned error: 404
+2026-12-02T07:38:22Z [p3] DONE seen: packing

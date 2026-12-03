@@ -1,0 +1,10 @@
+[
+ "python",
+ "/opt/esj/code/daps-ws/daps/tools/hv_pair.py",
+ "/runs/ref-rtx4090/20261130-wpD2-hv-w5-rtx4090-01",
+ "/runs/20261201-wpD2-hv-w5-spark4-01",
+ "--label-a",
+ "rtx4090",
+ "--label-b",
+ "spark4"
+]
