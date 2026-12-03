@@ -81,4 +81,4 @@ Code (`daps/daps/`, `daps/comfyui_daps/`, `daps/tools/`, `daps/tests/`, `daps/pr
 
 ## Citation
 
-Please cite the paper and this archive. The DOI of this archive is given on its Zenodo record.
+Please cite the paper and this archive: Maradita, A. R., & Yugopuspito, P. (2026). *Supplementary material for "Per-Node Verification and Fair Settlement of Partitioned Diffusion Workflows on Untrusted Idle GPUs"* (v1.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.24768233
